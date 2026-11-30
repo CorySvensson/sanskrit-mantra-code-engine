@@ -69,7 +69,8 @@ Found in a source-by-source check of the code tables against their e-texts (scri
     10 rows), table 8 (the kośa line "aḥ śrīkaṇṭhaḥ ..." is the letter a in the nominative, not visarga; 4 rows).
   - Rows that were not code words: tables 75-79 (placeholder position labels instead of letters; the same names with
     their letters are table 84) withheld; in table 8 three names of substances (camphor, saffron) and in table 82 a
-    misprint and debris; table 98 "tattvaga" (a mis-split of "yat tvagātmane pāline": the name is pālin).
+    misprint and debris, and the entries from p. 45 of the volume, where the edition swaps the ṣa and sa labels of
+    Mādhava's Mātṛkānighaṇṭu vv. 47-48 (the Rudrayāmala's parallel has them the right way): 9 corrected, 7 duplicates; table 98 "tattvaga" (a mis-split of "yat tvagātmane pāline": the name is pālin).
   - Names restored to the source's reading: table 1 (five misprints in the editor's printed table, replaced by the
     readings of Mahīdāsa's verse; "halā" is "ilā grāsaḥ", two names), table 11 (ilā = ḻa), table 88 (akrūreśa, not
     "amakrūreśa"), table 98 (khaḍgīśa), and a few others.
@@ -80,7 +81,7 @@ Found in a source-by-source check of the code tables against their e-texts (scri
   - Effect on the benchmarks (same items, same thresholds): gold set A with the item's own tables excluded is
     unchanged (top-1 0.357, top-5 0.589); with them included top-1 0.661, top-5 0.768; set B support 0.808, rank-1
     0.726 (was 0.781, 0.699); holdout v2 letter channel top-1 0.710 (was 0.677); prose false-positive rate 0.035.
-    Tables: 99 -> 94; entries 10,682 (v0.1.0) -> 10,360.
+    Tables: 99 -> 94; entries 10,682 (v0.1.0) -> 10,353.
 - **Documentation**: LICENSES.md said every code-table row carries its e-text line; most rows do not, and table 99's
   numbers are verse numbers. Now described exactly.
 - **Effect on the benchmarks**: with the corrected tables the decoder scores a little lower on gold set A: top-1
