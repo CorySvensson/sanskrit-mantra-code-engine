@@ -7,7 +7,7 @@ decoders benchmarked on stated-plaintext gold sets and a composer that writes me
 
 What is in it:
 
-- **The codes.** 99 code tables (10,672 entries) that map code words to letters: the mantroddhāra code words of
+- **The codes.** 99 code tables (10,646 entries) that map code words to letters: the mantroddhāra code words of
   the Tantrābhidhāna, Śāradātilaka, Śrīvidyārṇava, Devīrahasya, Mātṛkārṇanighaṇṭu, Uddhārakośa, Prāṇatoṣiṇī and
   others; element and number tables; a reversed-alphabet table; herb and mineral codes; bīja compounds. Each table names its source
   text, its e-text and that e-text's licence.
