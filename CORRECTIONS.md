@@ -24,6 +24,8 @@ Found in a source-by-source check of the code tables against their e-texts (scri
   (Sanderson 2014: 89); Ahirbudhnya Saṃhitā after c. 1000, not 3rd-5th c. (Sanderson 2009: 70); Prāṇatoṣiṇī AD 1820,
   Tattvacintāmaṇi AD 1577, Devīrahasya late medieval Kashmir (Sanderson 2014: 81); Setubandha 18th c. (Bhāskararāya
   AD 1690-1785, Sanderson 2014: 72); Tantrābhidhāna lexicons: date unknown.
+- **Documentation**: LICENSES.md said every code-table row carries its e-text line; most rows do not, and table 99's
+  numbers are verse numbers. Now described exactly.
 - **Effect on the benchmarks**: none on the decoder's accuracy (P3 sets A and B unchanged); the shuffled-phrase null's
   false-positive rate moved from 0.476 to 0.487. Entries: 10,682 -> 10,646.
 
