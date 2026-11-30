@@ -12,9 +12,9 @@ digits,name,description
 1732,sqrt3_4,sqrt(3) to 4 digits
 2236,sqrt5_4,sqrt(5) to 4 digits
 355113,pi_frac,355/113 Zu Chongzhi approximation
-25920,precession,axial precession period in years
+25920,precession,"traditional round figure for the precession cycle in years (72 x 360); the measured period is about 25,770 years"
 432000,kali_yuga,Kali Yuga in years
-10800,rgveda,Rgveda verse count
+10800,rgveda,"muhurtas in a year and the rows into which the Rgveda is rearranged (Satapatha Brahmana 10.4.2.20, 23); not the Rgveda verse count"
 86400,day_sec,seconds per day
 108,sacred_108,sacred number 108
 1008,sacred_1008,sacred number 1008

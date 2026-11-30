@@ -90,6 +90,9 @@ Found in a source-by-source check of the code tables against their e-texts (scri
 - **Stated code words (codeword_cribs.csv), re-read 2026-12-01**: 71 of 73 confirmed in the commentary passages;
   bhūmi = va corrected to ba (the commentary writes va for ba: the seed is blūṃ, and it glosses bhūmi = ba elsewhere);
   vāta = o withheld (inferred from a decoded syllable, never stated). Gold set B therefore has 72 items.
+- **Numeric constants**: two descriptions were wrong. 25,920 is the traditional round figure for the precession cycle
+  (72 x 360), not the measured period (about 25,770 years); 10,800 is the number of muhūrtas in a year and of the rows
+  into which the Śatapatha Brāhmaṇa (10.4.2.20, 23) rearranges the Ṛgveda, not the Ṛgveda's verse count.
 - **Documentation**: LICENSES.md said every code-table row carries its e-text line; most rows do not, and table 99's
   numbers are verse numbers. Now described exactly.
 - **Effect on the benchmarks**: with the corrected tables the decoder scores a little lower on gold set A: top-1
