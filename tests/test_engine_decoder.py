@@ -18,7 +18,7 @@ def test_p3_set_a(p3):
     assert a["n_nonleaky"] == 56
     assert (r3(a["top1"]), r3(a["top5"])) == (0.357, 0.589)   # v0.1.1: 0.393 -> 0.357 after the table corrections (CORRECTIONS.md)
     assert (r3(b["top1"]), r3(b["top5"])) == (0.679, 0.786)   # v0.1.1: top-5 0.821 -> 0.786
-    assert r3(p3["fp_prose"]) == 0.035 and r3(p3["fp_shuffled"]) == 0.492   # v0.1.1: 0.476 -> 0.492 after the table fixes listed in CORRECTIONS.md
+    assert r3(p3["fp_prose"]) == 0.030 and r3(p3["fp_shuffled"]) == 0.497   # v0.1.1: 0.476 -> 0.497 after the table fixes listed in CORRECTIONS.md
 
 
 def test_p3_set_b(p3):
@@ -38,11 +38,11 @@ def test_p3_gate_fails_as_preregistered(p3):
 def test_holdout_v2_letter_channel():
     r = holdout_v2.evaluate()
     assert (r["n"], r3(r["top1"]), r3(r["top5"])) == (31, 0.677, 1.0)
-    assert (r3(r["null_top1"]), r3(r["null_top5"])) == (0.019, 0.090)   # v0.1.1: unchanged after all corrections
+    assert (r3(r["null_top1"]), r3(r["null_top5"])) == (0.026, 0.077)   # v0.1.1 (v0.1.0: 0.019, 0.090)
 
 
 def test_seed_sequence_holdouts():
     r = seq_holdouts.evaluate()
     assert (r3(r["v3_final"]["recall"]), r3(r["v3_final"]["precision"]), r["v3_final"]["coded"]) == (0.302, 0.613, 189)
-    assert (r3(r["v5"]["recall"]), r3(r["v5"]["precision"]), r["v5"]["coded"]) == (0.286, 0.656, 140)
+    assert (r3(r["v5"]["recall"]), r3(r["v5"]["precision"]), r["v5"]["coded"]) == (0.286, 0.635, 140)   # v0.1.1 (v0.1.0 precision 0.656)
     assert (r3(r["v3_dev"]["recall"]), r3(r["v3_test"]["recall"])) == (0.434, 0.377)

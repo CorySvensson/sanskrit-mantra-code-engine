@@ -7,7 +7,7 @@ decoders benchmarked on stated-plaintext gold sets and a composer that writes me
 
 What is in it:
 
-- **The codes.** 99 code tables (10,692 entries) that map code words to letters: the mantroddhāra code words of
+- **The codes.** 99 code tables (10,482 entries) that map code words to letters: the mantroddhāra code words of
   the Tantrābhidhāna, Śāradātilaka, Śrīvidyārṇava, Devīrahasya, Mātṛkārṇanighaṇṭu, Uddhārakośa, Prāṇatoṣiṇī and
   others; element and number tables; a reversed-alphabet table; herb and mineral codes; bīja compounds. Each table names its source
   text, its e-text and that e-text's licence.
@@ -88,13 +88,13 @@ tables (and any table copied from the same book) are removed before its items ar
 |---|---|---|---|
 | P1 method round-trip: 300 random plaintexts per method, top-3 encodings, plaintext must be in the decoded readings | 37 / 37 methods; stated exemplars 25 / 26 | exactness test | `test_engine_methods.py::test_roundtrip`, `::test_exemplars` |
 | method chains: one substitution method followed by up to 3 structural methods, decoded right to left | 500 / 500 | exactness test | `test_engine_methods.py::test_chains` |
-| P3 blind bīja decoder, gold set A (56 stated derivations, own excluded) | top-1 0.357, top-5 0.589 (v0.1.0: 0.393, 0.607, before the table corrections) | prose false-positive rate 0.035 at the prose-calibrated threshold | `test_engine_decoder.py::test_p3_set_a` |
+| P3 blind bīja decoder, gold set A (56 stated derivations, own excluded) | top-1 0.357, top-5 0.589 (v0.1.0: 0.393, 0.607, before the table corrections) | prose false-positive rate 0.030 at the prose-calibrated threshold (v0.1.0: 0.035) | `test_engine_decoder.py::test_p3_set_a` |
 | P3, same items, own tables included | top-1 0.679, top-5 0.786 (v0.1.0: 0.821) | | `::test_p3_set_a` |
 | P3 set B: 73 code words whose letter the text states (own source excluded) | support 0.781, rank-1 0.699 | | `::test_p3_set_b` |
 | P3 set C: 7 structural cases with printed plaintext, method unnamed | 7 / 7 | structural false-positive rate 0.05 on prose | `::test_p3_set_c` (needs MW) |
-| letter channel, holdout v2 (31 Prāṇatoṣiṇī letter-name blocks, frozen before tuning) | top-1 0.677, top-5 1.000 | names shuffled across blocks: top-1 0.019, top-5 0.090 | `::test_holdout_v2_letter_channel` |
+| letter channel, holdout v2 (31 Prāṇatoṣiṇī letter-name blocks, frozen before tuning) | top-1 0.677, top-5 1.000 | names shuffled across blocks: top-1 0.026, top-5 0.077 | `::test_holdout_v2_letter_channel` |
 | seed-sequence decoder, Merutantra editor's brackets, final split (52 never-inspected items, 189 coded seeds) | recall 0.302, precision 0.613 | | `::test_seed_sequence_holdouts` |
-| seed-sequence decoder, Phetkāriṇī editor's parentheses (a second book, 23 items, 140 coded seeds) | recall 0.286, precision 0.656 | | `::test_seed_sequence_holdouts` |
+| seed-sequence decoder, Phetkāriṇī editor's parentheses (a second book, 23 items, 140 coded seeds) | recall 0.286, precision 0.635 (v0.1.0: 0.656) | | `::test_seed_sequence_holdouts` |
 | P4 metre: śloka rule + vidyut weights on the first 600 Viṣṇu Purāṇa verses (573 śloka-shaped) | 571 recognised (0.997) | weights shuffled within each verse: 0.002 | `test_engine_grammar.py::test_p4_meter` |
 | P4 sandhi, exact sentences: 1,000 epic sentences re-joined from DCS's separated words | 0.752 | plain concatenation 0.037 | `::test_p4_sandhi_sentences` (needs DCS) |
 | P4 sandhi, junctions: 11,266 junctions of 2,000 epic sentences | 0.994 (changed junctions 0.993, n = 5,200) | no sandhi 0.538 | `::test_p4_sandhi_junctions` (needs DCS) |
@@ -111,9 +111,9 @@ tables (and any table copied from the same book) are removed before its items ar
   gain came from correcting mislabelled gold items (an errata file, applied without editing the frozen set) and
   part from decoder changes made after seeing the misses. Both are disclosed in the gold files. The test
   `test_p3_gate_fails_as_preregistered` keeps this visible.
-- **Shuffled code-word phrases are not a fair null for the bīja channel** (false-positive rate 0.492): any
+- **Shuffled code-word phrases are not a fair null for the bīja channel** (false-positive rate 0.497): any
   arrangement of code words is itself a valid encoding of some letter string, so a "salad" decodes. Prose is the
-  fair null (0.035). The pre-registered shuffled-phrase criterion is reported as failed, not redefined.
+  fair null (0.030; v0.1.0: 0.035). The pre-registered shuffled-phrase criterion is reported as failed, not redefined.
 - **Seed-sequence decoder: the dev split overfit.** Dev recall 0.434 against final 0.302. Most remaining misses
   are not recoverable from the verse alone (the mantra continues in the next verse; Vedic mantras named by their
   opening words).

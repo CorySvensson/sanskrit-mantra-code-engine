@@ -41,6 +41,9 @@ Found in a source-by-source check of the code tables against their e-texts (scri
   (the Tārā list, for a 63-sound alphabet with a lacuna) is marked uncertain and its 14 "ext-NN" rows, which were not
   letters, are withheld. Table 14 relabelled: its source is a manuscript compilation (Kuladīpikā, then the
   Tripurāsārasamuccaya with the Saṃpradāyadīpikā), and most rows come from the latter.
+- **Table 81 (Prakārāntara-Mantrābhidhāna)**: checked row by row against the letter sections of the e-text (M00366);
+  210 of 1,606 rows were not in their letter's section (179 of them filed under ā: function words, seed syllables and
+  names from other sections) and are withheld.
 - **Table 2**: provenance traced (the Manoramā's decodes, Muktabodha M00122).
 - **Dates** replaced with sourced ones: Śāradātilaka probably 12th c. (Sanderson 2014: 82); Kāmikāgama after the 12th c.
   (Sanderson 2014: 89); Ahirbudhnya Saṃhitā after c. 1000, not 3rd-5th c. (Sanderson 2009: 70); Prāṇatoṣiṇī AD 1820,
@@ -51,8 +54,10 @@ Found in a source-by-source check of the code tables against their e-texts (scri
 - **Effect on the benchmarks**: with the corrected tables the decoder scores a little lower on gold set A: top-1
   0.357 and top-5 0.589 with the item's own tables excluded (v0.1.0: 0.393, 0.607), top-5 0.786 with them included
   (0.821). No single correction accounts for the drop (removing any one corrected table moves set A by at most two of
-  its 56 items); the v0.1.0 figures were measured on tables that contained the errors listed here. The shuffled-phrase
-  null's false-positive rate for the bīja channel moved from 0.476 to 0.492. Entries: 10,682 -> 10,692.
+  its 56 items); the v0.1.0 figures were measured on tables that contained the errors listed here. Other figures:
+  prose false-positive rate 0.030 (0.035); seed-sequence v5 precision 0.635 (0.656); letter-channel shuffled null on
+  holdout v2 0.026 / 0.077 (0.019 / 0.090); shuffled-phrase rate for the bīja channel 0.497 (0.476).
+  Entries: 10,682 -> 10,482.
 
 References: A. Sanderson, "The Śaiva Age", in S. Einoo (ed.), *Genesis and Development of Tantrism* (Tokyo 2009);
 A. Sanderson, "The Śaiva Literature", *Journal of Indological Studies* (2012-2013), pp. 1-113; T. Goudriaan and
