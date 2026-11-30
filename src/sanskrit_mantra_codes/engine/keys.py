@@ -24,10 +24,16 @@ def _entries_by_tradition():
     for tid, term, letter, conf in _data.cipher_entries(): out[tid].append((term, letter, conf))
     return dict(out)
 
+# Family keys read the code words differently from the common key (register R001) and lower the pooled benchmarks
+# when mixed in (v0.2-dev, tests 156-157); they are left out of the common pool and used only when asked for.
+FAMILY_KEYS = frozenset({"pancaratra", "vidyapitha_sakta"})
+
 @functools.lru_cache(None)
-def traditions(method_type=None):
+def traditions(method_type=None, family=None):
     rows = _data.traditions()   # (id, key, name, entry_count, method_type, text_id)
-    return [r for r in rows if method_type is None or r[4] == method_type]
+    fam = _data.tradition_families()
+    keep = (lambda f: f == family) if family else (lambda f: f not in FAMILY_KEYS)
+    return [r for r in rows if (method_type is None or r[4] == method_type) and keep(fam.get(r[0], ""))]
 
 @functools.lru_cache(None)
 def pooled_term_index(method_type="mantroddhara"):

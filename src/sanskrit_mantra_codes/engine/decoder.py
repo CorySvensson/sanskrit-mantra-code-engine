@@ -48,12 +48,18 @@ def stem_forms(tok):
             b = tok[: -len(e)]; out |= {b, b + "a", b + "ā", b + "ī", b + "in"}
     return out
 
-@functools.lru_cache(None)
 def index(exclude=frozenset()):
     """normalised term -> {letter: weight} pooled over every mantroddhāra / bīja table,
-    excluding the given tradition ids."""
+    excluding the given tradition ids. Family keys (keys.FAMILY_KEYS, e.g. the Pāñcarātra list) stay out of the common
+    pool; set KEY_FAMILY to decode with one family's tables alone."""
+    return _index(exclude, KEY_FAMILY)
+
+KEY_FAMILY = None
+
+@functools.lru_cache(None)
+def _index(exclude, family):
     cnt = collections.defaultdict(collections.Counter)
-    tables = [(r[0], K.tradition_table(r[0])) for r in K.traditions() if r[0] not in exclude]
+    tables = [(r[0], K.tradition_table(r[0])) for r in K.traditions(family=family) if r[0] not in exclude]
     if INLINE:
         books, _ = K.inline_codebooks()
         tables += [(kid, b) for kid, b in books.items() if kid not in exclude]
@@ -66,6 +72,7 @@ def index(exclude=frozenset()):
                 for f in {t} | stem_forms(t):
                     if len(f) >= 3: cnt[f][L] += 1
     return {t: {L: n / sum(c.values()) for L, n in c.items()} for t, c in cnt.items()}
+index.cache_clear = _index.cache_clear
 
 def letter_name(tok):
     if tok in P.MATRKA51 and tok not in ("a",): return tok

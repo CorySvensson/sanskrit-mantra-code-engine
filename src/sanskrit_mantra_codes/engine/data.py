@@ -81,6 +81,12 @@ def traditions():
 
 
 @functools.lru_cache(None)
+def tradition_families():
+    """id -> family (e.g. 'pancaratra'); empty string when not recorded."""
+    return {int(r["id"]): (r.get("family") or "") for r in rows("traditions.csv")}
+
+
+@functools.lru_cache(None)
 def cipher_entries():
     """(tradition_id, term, letter, confidence) in file order."""
     return tuple((int(r["tradition_id"]), r["term"], r["letter"], _float(r["confidence"])) for r in rows("cipher_entries.csv"))

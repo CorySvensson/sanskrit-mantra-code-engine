@@ -25,3 +25,14 @@ def test_ordinary_words_left_alone():
 
 def test_flag_off_by_default():
     assert D.ANTA is False
+
+
+def test_family_key_lakshmitantra():
+    """The Pāñcarātra family key (Jayākhya 6 / Lakṣmītantra 25) is used only when asked for."""
+    from sanskrit_mantra_codes.engine import keys as K
+    assert 101 not in {r[0] for r in K.traditions()}
+    D.KEY_FAMILY = "pancaratra"
+    try:
+        assert 0 < len(D.index()) < len(D._index(frozenset(), None))
+    finally:
+        D.KEY_FAMILY = None

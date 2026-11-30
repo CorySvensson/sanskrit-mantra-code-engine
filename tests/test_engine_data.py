@@ -5,8 +5,10 @@ from sanskrit_mantra_codes.engine import data, keys as K, gold as Gd
 
 
 def test_tables_load():
-    assert len(data.traditions()) == 94   # v0.1.1: tables 75-79 (placeholder labels) withheld
-    assert len(data.cipher_entries()) == 10353   # v0.1.1 (CORRECTIONS.md)
+    assert len(data.traditions()) == 97          # v0.1.1's 94 common-pool tables + 3 family keys (v0.2)
+    assert len(data.cipher_entries()) == 10665
+    assert len(K.traditions()) == 94              # the common pool leaves the family keys out
+    assert {r[0] for r in K.traditions(family="pancaratra")} == {101, 102}
     assert len(data.method_keys()) == 37
     assert len(data.codeword_cribs()) == 72   # v0.1.1: one inferred row withheld
     assert data.known_constants()["314159"] == "pi to 6 digits"
