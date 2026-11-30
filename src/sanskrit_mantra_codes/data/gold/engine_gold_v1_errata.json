@@ -1,0 +1,61 @@
+{
+ "applies_to": "engine_gold_v1.json (frozen; not edited)",
+ "date": "2026-11-28",
+ "found_by": "audit of the decoder's misses: in the Kaṅkālamālinī edition (text 567) each bīja label FOLLOWS its derivation verse ('... dhūmrabhairavyalaṅkṛtaḥ || nādabindusamāyuktaṃ lakṣmībījaṃ prakīrtitam | śrīṃ |'); the harvest attached each label to the derivation that follows it (off by one), and several labels are OCR-garbled (dhrīṃ for krīṃ, krī/ for klīṃ, dū/ for hūṃ). Each correction is checked two ways: the derivation's own letters, and the independent Bījanighaṇṭu key (text 380, inline key table: vyomāsya/vyomavaktra = ha, kṣataja = ra, vidārī = ū, ḍākinī = au, krodhīśa = ka, balabhid = la, dhūmrabhairavī = ī; 'hrauṃ = ha + ra + ḍākinī(au) + ṃ (the jyotir-mantra)').",
+ "confirmed_by": "Bījanighaṇṭu (GRETIL, from Rai 1984) quotes the same verses with each label at the end of its own verse: v8 hūṃ (MD7), v12 svāhā (MD10), v13 klīṃ (MD6), v14 huṃ (MD8), v15 hrauṃ (MD9).",
+ "corrections": {
+  "MD6": {
+   "was": [
+    "dhrīṃ"
+   ],
+   "now": [
+    "klīṃ"
+   ],
+   "why": "krodhīśa (ka) + valabhṛd/balabhid (la) + dhūmrabhairavī (ī) + nāda-bindu; the next line names it 'trimūrtir manmathaḥ kāmabījaṃ trailokyamohanam' = klīṃ"
+  },
+  "MD7": {
+   "was": [
+    "krīṃ"
+   ],
+   "now": [
+    "hūṃ"
+   ],
+   "why": "vyomāsya (ha) + vidārī (ū) + nāda-bindu; next line 'kūrcakālaṃ krodhabījaṃ' = hūṃ; Bījanighaṇṭu: hūṃ = vidārī(ū) + vyomāsya(ha) + ṃ"
+  },
+  "MD9": {
+   "was": [
+    "dūṃ"
+   ],
+   "now": [
+    "hrauṃ"
+   ],
+   "why": "vyomāsya (ha) + kṣataja (ra) + ḍākinī (au) + nāda-bindu; next line 'jyotirmantraṃ samākhyātam'; Bījanighaṇṭu: hrauṃ = the jyotir-mantra"
+  },
+  "MD10": {
+   "was": [
+    "krauṃ"
+   ],
+   "now": [
+    "svāhā"
+   ],
+   "why": "dviṭha, vahni-jāyā ('fire's wife'), jvalana-vallabhā ('fire's beloved') are names of svāhā; the krau/ label belongs to the preceding aṅkuśa verse"
+  },
+  "MD11": {
+   "was": [
+    "drīṃ"
+   ],
+   "now": null,
+   "why": "the label after this verse is OCR-garbled ('dū/'); the answer cannot be fixed from this edition: dropped from the errata score"
+  },
+  "MD8": {
+   "was": [
+    "hūṃ"
+   ],
+   "now": [
+    "huṃ",
+    "hūṃ"
+   ],
+   "why": "Bījanighaṇṭu v14 (the same verse, label at its end): 'vyomāsyaḥ kālarātryārḍhyo varma bindīndusaṃyutaḥ / kathitaṃ kavacaṃ bījaṃ ... huṃ' = the kavaca seed huṃ (short u); hūṃ kept as acceptable because this edition's label is garbled"
+  }
+ }
+}

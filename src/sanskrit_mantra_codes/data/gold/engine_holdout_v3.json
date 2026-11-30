@@ -1,0 +1,2066 @@
+{
+ "version": "holdout_v3",
+ "frozen": "2026-11-28",
+ "source": "Merutantra, Venkateshwar edition (Muktabodha M00195), editor's brackets",
+ "n": 149,
+ "sha256": "e720eace40b96c95b181d9c99074f01f038762ec35314214aba8e8f09d9ddaf1",
+ "rule": "scored once per decoder version; never used for tuning; Merutantra files excluded from learned tables",
+ "metric": "per item: CODED seeds = answer seeds not written literally in the input (multiset); recall = coded seeds the decoder outputs (multiset intersection) / coded seeds; precision = decoder outputs that are coded seeds / decoder outputs (seeds written in the input are not counted as outputs); micro-averaged over items; items with no coded seed are skipped",
+ "harvest": "every Merutantra [ ] whose content holds >= 1 seed other than namaḥ/svāhā; no hand selection",
+ "items": [
+  {
+   "id": "MT0",
+   "line": 2412,
+   "input": "karaśuddhiṃ vidhāyātha brūyāttāratrayantathā",
+   "answer": "tāraḥ praṇavaḥ  śaro huṃ phaṭtena oṃ oṃ oṃ huphaṭ iti paṭhitvā digbandhaṃ kuryāt  ||",
+   "seeds": [
+    "huṃ",
+    "oṃ",
+    "oṃ",
+    "oṃ"
+   ]
+  },
+  {
+   "id": "MT1",
+   "line": 3533,
+   "input": "ajyena cāgnimanunā pañcaviṃśatisaṅkhyakam",
+   "answer": "pūrvamuktognimantraḥ oṃ viśvānara jātaveda ihāvahetyādi ||",
+   "seeds": [
+    "oṃ"
+   ]
+  },
+  {
+   "id": "MT2",
+   "line": 3708,
+   "input": "pade pade smaredastrandūre yāyād dvijālayāt",
+   "answer": "phaṭ iti mantram |",
+   "seeds": [
+    "phaṭ"
+   ]
+  },
+  {
+   "id": "MT3",
+   "line": 3736,
+   "input": "krīmuktvā kāmadevāya sarvajanapriyāya ca",
+   "answer": "krīṃ kāmadevāya sarvapriyāya namaḥ |",
+   "seeds": [
+    "krīṃ",
+    "namaḥ"
+   ]
+  },
+  {
+   "id": "MT4",
+   "line": 3792,
+   "input": "atha hrāṃ hrīṃ hrūṃ hraiṃ hrauṃ hraḥ sarvānandamaye padam",
+   "answer": "hrāṃ hrīṃ hrūṃ hraiṃ hrauṃ hraḥ sarvānandamaye  tīrthaśakte hili hili svāhā |",
+   "seeds": [
+    "hrāṃ",
+    "hrīṃ",
+    "hrūṃ",
+    "hraiṃ",
+    "hrauṃ",
+    "hraḥ",
+    "svāhā"
+   ]
+  },
+  {
+   "id": "MT5",
+   "line": 3809,
+   "input": "gaṅgāmantroyamākhyātastripañcāśadbhirakṣaraiḥ bhuvaneśyāḥ samāloḍyāmṛtīkṛtya sudhāṇunā",
+   "answer": "oṃ vaṃ bhūrbhuvaḥ svaḥ ityādi mantraiḥ hrīṃ mantreṇa  sudhāṇunā vaṃ bījena ||",
+   "seeds": [
+    "oṃ",
+    "vaṃ",
+    "svaḥ",
+    "hrīṃ",
+    "vaṃ"
+   ]
+  },
+  {
+   "id": "MT6",
+   "line": 3902,
+   "input": "yadvā dvijātibhasmetthaṃ sadyenānīya gomayam",
+   "answer": "oṃ sadyojātaṃ prapadyāmi  sadyojātāya vai namaḥ bhavebhavenātibhave bhavasva māṃ  bhavodbhavāya namaḥ ||",
+   "seeds": [
+    "oṃ",
+    "namaḥ",
+    "māṃ",
+    "namaḥ"
+   ]
+  },
+  {
+   "id": "MT7",
+   "line": 3908,
+   "input": "pātre saṃyojyāghoramantreṇa nirdahet",
+   "answer": "oṃ aghorebhyothaghorebhyo  ghoraghoratarebhyaḥ sarvatassarvasarvebhyo namastestu rudrarūpebhyaḥ  ||",
+   "seeds": [
+    "oṃ"
+   ]
+  },
+  {
+   "id": "MT8",
+   "line": 3912,
+   "input": "puruṣeṇa samuddhṛtya īśānena",
+   "answer": "oṃ tatpuruṣāya vidmahe mahādevāya dhīmahi tanno rudraḥ  pracodayāt ||",
+   "seeds": [
+    "oṃ"
+   ]
+  },
+  {
+   "id": "MT9",
+   "line": 3921,
+   "input": "  yāterudreti yajuṣā mantrayedudrasañjñayā",
+   "answer": "oṃ yā te rudraśivā tanūraghorāṃ  pāpakāśinī | tayā nastanvā śantamayā giriśantābhicākaśīhi  ||",
+   "seeds": [
+    "oṃ"
+   ]
+  },
+  {
+   "id": "MT10",
+   "line": 4292,
+   "input": "paritastāraṃ japannāghrāya tatpunaḥ",
+   "answer": "oṃ mantraṃ japan ||",
+   "seeds": [
+    "oṃ"
+   ]
+  },
+  {
+   "id": "MT11",
+   "line": 4658,
+   "input": "  aṅguṣṭhādikaniṣṭhāntaṃ hastayugmepi vinyaset",
+   "answer": "punaḥ ṣaṃ saṃ haṃ laṃ kṣaṃ namo  dakṣahaste ṣaṃ saṃ haṃ laṃ kṣaṃ namo vāmahaste",
+   "seeds": [
+    "ṣaṃ",
+    "saṃ",
+    "haṃ",
+    "laṃ",
+    "kṣaṃ",
+    "ṣaṃ",
+    "saṃ",
+    "haṃ",
+    "laṃ",
+    "kṣaṃ"
+   ]
+  },
+  {
+   "id": "MT12",
+   "line": 4950,
+   "input": "dviruktaiḥ śaktiśrīkāmaiḥ ṣaḍaṅgāni samācaret",
+   "answer": "hrīṃ hṛdayāya namaḥ śrīṃ śirase svāhā klīṃ śikhāyai  vaṣaṭ hrīṃ kavacāya hum śrīṃ netrābhyāṃ vāṣaiṭ klīṃ  astrāya phaṭ |",
+   "seeds": [
+    "hrīṃ",
+    "namaḥ",
+    "śrīṃ",
+    "svāhā",
+    "klīṃ",
+    "vaṣaṭ",
+    "hrīṃ",
+    "śrīṃ",
+    "klīṃ",
+    "phaṭ"
+   ]
+  },
+  {
+   "id": "MT13",
+   "line": 6104,
+   "input": "oṃ aṃ haṃ ha midamidaṃ gṛhāṇa ṭhadvayam",
+   "answer": "oṃ aṃ haṃ haṃ idamidamidaṃ gṛhāṇa svāhā |",
+   "seeds": [
+    "oṃ",
+    "aṃ",
+    "haṃ",
+    "haṃ",
+    "svāhā"
+   ]
+  },
+  {
+   "id": "MT14",
+   "line": 6403,
+   "input": "tāro jayadhvanipadaṃ mantramānegnigehinī",
+   "answer": "oṃ jayadhvani mantramāne svāhā",
+   "seeds": [
+    "oṃ",
+    "svāhā"
+   ]
+  },
+  {
+   "id": "MT15",
+   "line": 7962,
+   "input": "gāyatryādāya gomūtraṃ gandhadvāreti",
+   "answer": "oṃ tatsaviturvareṇyambhargo devasya dhīmahi | dhīyo  yo naḥ pracodayāt ||",
+   "seeds": [
+    "oṃ"
+   ]
+  },
+  {
+   "id": "MT16",
+   "line": 7977,
+   "input": "kṣālayetpañcagavyādyaiḥ sadyojātādimantrataḥ candanāgurugandhādyairvāmadevena",
+   "answer": "sadyojātaṃ  prapadyāmi sadyojātāya vai namonamaḥ | bhavebhave nātibhave  bhavasva māṃ bhavodbhavāya namaḥ |",
+   "seeds": [
+    "māṃ",
+    "namaḥ"
+   ]
+  },
+  {
+   "id": "MT17",
+   "line": 8347,
+   "input": "mahāmāyāṃ ca hṛdaye svātmānaṃ gurupādayoḥ",
+   "answer": "atra mantre oṃ māmiti pūrvaṃ paṭhet || chando  bhaṅgabhayādiha tadanuktiḥ ||",
+   "seeds": [
+    "oṃ"
+   ]
+  },
+  {
+   "id": "MT18",
+   "line": 9006,
+   "input": "tāraḥ klīṃ kāmadevāya namaśceti navākṣaraḥ",
+   "answer": "oṃ klīṃkāmadevāya namaḥ ||",
+   "seeds": [
+    "oṃ",
+    "namaḥ"
+   ]
+  },
+  {
+   "id": "MT19",
+   "line": 9007,
+   "input": "śrīṃśrīṃśrīṃkromiti procya ratyai hṛccāṣṭavarṇakaḥ",
+   "answer": "śrīṃ śrīṃ śrīṃ  kroṃ ratyai namaḥ ||",
+   "seeds": [
+    "śrīṃ",
+    "śrīṃ",
+    "śrīṃ",
+    "kroṃ",
+    "namaḥ"
+   ]
+  },
+  {
+   "id": "MT20",
+   "line": 9412,
+   "input": "praṇavādicaturthyantā namasā ca samanvitāḥ",
+   "answer": "oṃ brahmaṇe namaḥ oṃ vidhātre namaḥ  ityādi |",
+   "seeds": [
+    "oṃ",
+    "namaḥ",
+    "oṃ",
+    "namaḥ"
+   ]
+  },
+  {
+   "id": "MT21",
+   "line": 10107,
+   "input": "paścālliṅgāni kurvīta yatheṣṭāni samāni ca",
+   "answer": "hrauṃ |",
+   "seeds": [
+    "hrauṃ"
+   ]
+  },
+  {
+   "id": "MT22",
+   "line": 10185,
+   "input": "tato japaṃ prakurvīta oṃ hrauṃ hrīṃ hrūṃ samuccaret",
+   "answer": "oṃ hrauṃ hrīṃ hrūṃ oṃ namaḥ śivāya  prasannāya pārijātāya svāhā |",
+   "seeds": [
+    "oṃ",
+    "hrauṃ",
+    "hrīṃ",
+    "hrūṃ",
+    "oṃ",
+    "namaḥ",
+    "svāhā"
+   ]
+  },
+  {
+   "id": "MT23",
+   "line": 10196,
+   "input": "ṣaṣṭhīyuktaṃ ca tannāma patnīṃ ṅentāṃ namonvitām",
+   "answer": "oṃ anantadevasya patnyai namaḥ",
+   "seeds": [
+    "oṃ",
+    "namaḥ"
+   ]
+  },
+  {
+   "id": "MT24",
+   "line": 11411,
+   "input": "oṃ klīṃ hrauṃ jūṃ sa ityuktvā amṛte amṛtodbhave",
+   "answer": "oṃṁ klīṃ hrauṃ jūṃsaḥ amṛte amṛtodbhave amṛteśvari  amṛtavarṣiṇi amṛtaṃ srāvayasrāvaya svāhā |",
+   "seeds": [
+    "klīṃ",
+    "hrauṃ",
+    "svāhā"
+   ]
+  },
+  {
+   "id": "MT25",
+   "line": 11561,
+   "input": "tāratrayaṃ vadetsarvabhūtebhyaḥ sarvameva ca",
+   "answer": "oṃ oṃ oṃ sarvabhūtebhyaḥ sarvabhūtapatibhyo namaḥ ||",
+   "seeds": [
+    "oṃ",
+    "oṃ",
+    "oṃ",
+    "namaḥ"
+   ]
+  },
+  {
+   "id": "MT26",
+   "line": 14050,
+   "input": "tāramuktvā vajranakhadaṃṣṭrāya ca mahā tataḥ",
+   "answer": "oṃ vajranakhadaṃṣṭrāya mahāsiṃhāya huṃ phaṭ  namaḥ iti siṃhapūjanamantraḥ ||",
+   "seeds": [
+    "oṃ",
+    "huṃ",
+    "phaṭ",
+    "namaḥ"
+   ]
+  },
+  {
+   "id": "MT27",
+   "line": 14101,
+   "input": "evamagrepi jānīhi pūrvoktārṇavilomataḥ",
+   "answer": "tidaṣaripanaḥ sa śikhāyai vaṣaṭ ||",
+   "seeds": [
+    "vaṣaṭ"
+   ]
+  },
+  {
+   "id": "MT28",
+   "line": 14721,
+   "input": "sarvaśatruvināśāya triṣṭubādyaṃ japedimam",
+   "answer": "oṃ jātavedase iti mantrasya  prathamakathanamucitam |",
+   "seeds": [
+    "oṃ"
+   ]
+  },
+  {
+   "id": "MT29",
+   "line": 14764,
+   "input": "pūjāpārthivaliṅgasya prāgvannityaṃ samācaret",
+   "answer": "pārthivapūjāyāṃ yatkāmanāyai yā  pūjoktā tāṃ tatra tathaiva rītyā vidadhīta ||",
+   "seeds": [
+    "tāṃ"
+   ]
+  },
+  {
+   "id": "MT30",
+   "line": 14981,
+   "input": "tāraṃ ciṭidvayaṃ paścāccāṇḍāli tadanantaram",
+   "answer": "samantra ucyate oṃ ciṭi ciṭi cāṇḍāli mahalyahali amukaṃ  mevaśamānayasvāhā iti mantraḥ |",
+   "seeds": [
+    "oṃ"
+   ]
+  },
+  {
+   "id": "MT31",
+   "line": 16346,
+   "input": "tāro namo bhagavate rudrāyeti daśākṣaraḥ",
+   "answer": "oṃ |",
+   "seeds": [
+    "oṃ"
+   ]
+  },
+  {
+   "id": "MT32",
+   "line": 17664,
+   "input": "punaḥ ṣaḍviṃśakāvṛttyā vakratuṇḍaḥ ṣaḍakṣaraḥ",
+   "answer": "oṃ vakratuṇḍāya hum  itimantraḥ |",
+   "seeds": [
+    "oṃ"
+   ]
+  },
+  {
+   "id": "MT33",
+   "line": 19018,
+   "input": "tāramāyāpuṭāḥ sarve japtavyāḥ kevalā na hi",
+   "answer": "1- oṃ | 2. hrīṃ |",
+   "seeds": [
+    "oṃ",
+    "hrīṃ"
+   ]
+  },
+  {
+   "id": "MT34",
+   "line": 25900,
+   "input": "ṣaḍdīrghayukcakāreṇa ṣaḍaṅgaṃ samprakīrtatam",
+   "answer": "cāṃ hṛdayāya namaḥ cīṃ śirase svāhā  cūṃ śikhāyai vaṣaṭ caiṃ kavacāya hum cauṃ netratrayāya  vauṣaṭ caḥ astrāya phaṭ",
+   "seeds": [
+    "cāṃ",
+    "namaḥ",
+    "cīṃ",
+    "svāhā",
+    "cūṃ",
+    "vaṣaṭ",
+    "caiṃ",
+    "cauṃ",
+    "vauṣaṭ",
+    "phaṭ"
+   ]
+  },
+  {
+   "id": "MT35",
+   "line": 25905,
+   "input": "vidhuśreṣṭhāmauṃ vakṣye vidhuśreṣṭhe vipadgate",
+   "answer": "oṃ vidhuśreṣṭhe  vipadgate mānaṃ pūraya karṇatāṭaṅkaṃ dehidehi thaṃ śrīṃ  svāhā",
+   "seeds": [
+    "oṃ",
+    "thaṃ",
+    "śrīṃ",
+    "svāhā"
+   ]
+  },
+  {
+   "id": "MT36",
+   "line": 26140,
+   "input": "ādau tāraṃ tato nārīṃ ramyā kamalavāsinīm",
+   "answer": "oṃ nāri  ramye kamalavāsini tvaṃ nārīṃ mohayamohaya klīṃ svāhā iti  mantraḥ",
+   "seeds": [
+    "oṃ",
+    "klīṃ",
+    "svāhā"
+   ]
+  },
+  {
+   "id": "MT37",
+   "line": 26240,
+   "input": "ninādini ca guṭikāṃ dehi strīṃ vahnigehinīm",
+   "answer": "ninādini  guṭikāṃ dehidehi strīṃ svāhā iti mantraḥ",
+   "seeds": [
+    "strīṃ",
+    "svāhā"
+   ]
+  },
+  {
+   "id": "MT38",
+   "line": 26457,
+   "input": "vāṅmāye kamalāṃ sarvaśaktyante kamalāpadam",
+   "answer": "aiṃ hrīṃ śrīṃ sarvaśaktikamalāsanāya namaḥ iti  mantraḥ",
+   "seeds": [
+    "aiṃ",
+    "hrīṃ",
+    "śrīṃ",
+    "namaḥ"
+   ]
+  },
+  {
+   "id": "MT39",
+   "line": 26643,
+   "input": "kabhrūkaṇṭheṣu mūle ca mantreṇa vyāpakaṃ caret",
+   "answer": "kaṃ śiraḥ",
+   "seeds": [
+    "kaṃ"
+   ]
+  },
+  {
+   "id": "MT40",
+   "line": 26916,
+   "input": "māyāṃ hrīṃ klīṃ devadevi mahādevi tato vadet",
+   "answer": "śrīṃ",
+   "seeds": [
+    "śrīṃ"
+   ]
+  },
+  {
+   "id": "MT41",
+   "line": 27141,
+   "input": "tāro māyā vāgramā ca namo bhagavatīti ca",
+   "answer": "oṃ hrīṃ aiṃ śrīṃ namo bhagavati ucchiṣṭacāṇḍāli  śrīmātaṃgīśvari sarvajanavaśaṃkari svāhā | iti mantraḥ",
+   "seeds": [
+    "oṃ",
+    "hrīṃ",
+    "aiṃ",
+    "śrīṃ",
+    "svāhā"
+   ]
+  },
+  {
+   "id": "MT42",
+   "line": 27168,
+   "input": "  sarvaśaktikamantrānte cāsanāya hṛdantakaḥ",
+   "answer": "oṃ hrīṃ aiṃ śrīṃ  sarvaśaktikamalāsanāya namaḥ",
+   "seeds": [
+    "oṃ",
+    "hrīṃ",
+    "aiṃ",
+    "śrīṃ",
+    "namaḥ"
+   ]
+  },
+  {
+   "id": "MT43",
+   "line": 27326,
+   "input": "tāro namo bhagavate ekadaṃṣṭrāya hasti ca",
+   "answer": "oṃ namo bhagavate ekadaṃṣṭrāya hastimukhalambodarāya  ucchiṣṭamahātmane krauṃkḷṃhrauṃhraṃ gheghe svāhā",
+   "seeds": [
+    "oṃ",
+    "svāhā"
+   ]
+  },
+  {
+   "id": "MT44",
+   "line": 27344,
+   "input": "  tāro namocchiṣṭagaṇeśāya daśākṣaro manuḥ",
+   "answer": "oṃ namaḥ ucchiṣṭagaṇeśāya ||",
+   "seeds": [
+    "oṃ",
+    "namaḥ"
+   ]
+  },
+  {
+   "id": "MT45",
+   "line": 27352,
+   "input": "dvayagadvitridvidvibhiśca mantrārṇaiḥ syātṣaḍaṅgakam",
+   "answer": "oṃ hastimukhāya lambodarāya  ucchiṣṭamahātmane āṃkroṃhrīṃklīṃ  hrīṃhuṃgheghe-ucchiṣṭāya svāhā",
+   "seeds": [
+    "oṃ",
+    "svāhā"
+   ]
+  },
+  {
+   "id": "MT46",
+   "line": 27863,
+   "input": "hṛnmantraḥ satyapūrvoyaṃ brahmapūrva",
+   "answer": "satyatejojvālāmaṇe huṃ phaṭ svāhā hṛdayāya namaḥ ||",
+   "seeds": [
+    "huṃ",
+    "phaṭ",
+    "svāhā",
+    "namaḥ"
+   ]
+  },
+  {
+   "id": "MT47",
+   "line": 27865,
+   "input": "viṣṇupūrva śikhāmantro varmāṇū",
+   "answer": "viṣṇutejojvālāmaṇe huṃphaṭ svāhā śikhāyai vaṣaṭ",
+   "seeds": [
+    "svāhā",
+    "vaṣaṭ"
+   ]
+  },
+  {
+   "id": "MT48",
+   "line": 27866,
+   "input": "  agnipūrvo netramanurastraṃ",
+   "answer": "agnitejojvālāmaṇe huṃphaṭ netratrayāya vauṣaṭ",
+   "seeds": [
+    "vauṣaṭ"
+   ]
+  },
+  {
+   "id": "MT49",
+   "line": 27866,
+   "input": "netramanurastraṃ sarvapadairbhavet",
+   "answer": "sarvatejovālāmaṇe huṃphaṭsvāhā astrāya phaṭ | iti ṣaḍaṅgaṃ vidhāya mūrtinyāsaṃ vidadhīta sa yathā ||",
+   "seeds": [
+    "phaṭ"
+   ]
+  },
+  {
+   "id": "MT50",
+   "line": 27990,
+   "input": "mantravarṇaiḥ ṣaḍaṅgaṃsyāddhyānamasyocyatedhunā",
+   "answer": "ha khaṃ khaḥkholkāya ayaṃ ṣaḍakṣaro mantraḥ svāhāntaḥ syādgajākṣaraḥ ||  tathātārayutoṣṭārṇo navārṇopi prajāyate ||",
+   "seeds": [
+    "khaṃ"
+   ]
+  },
+  {
+   "id": "MT51",
+   "line": 28656,
+   "input": "vastraṃ me dehi śukrāya hṛdayāntaḥ śumādikaḥ",
+   "answer": "vastraṃ me dehi śuṃ śukrāya namaḥ | iti ekādaśākṣaro mantraḥ |",
+   "seeds": [
+    "śuṃ",
+    "namaḥ"
+   ]
+  },
+  {
+   "id": "MT52",
+   "line": 28682,
+   "input": "oṃ hrāṃ hrīṃ hrauṃ sabindussaśukrāyetyagnigehinī",
+   "answer": "oṃ hrāṃ hrīṃ hrauṃsaḥ śukrāya svāhā iti daśākṣaramantraḥ ||",
+   "seeds": [
+    "oṃ",
+    "hrāṃ",
+    "hrīṃ",
+    "svāhā"
+   ]
+  },
+  {
+   "id": "MT53",
+   "line": 28688,
+   "input": "śanaiścarāya hṛdayaṃ samādyaścāṣṭavarṇakaḥ",
+   "answer": "śaṃ śanaiścarāya namaḥ ||",
+   "seeds": [
+    "śaṃ",
+    "namaḥ"
+   ]
+  },
+  {
+   "id": "MT54",
+   "line": 28757,
+   "input": "dīrghaṣaṭkayujā pūrvabījenaiva ṣaḍaṃgakam",
+   "answer": "kṣāṃ kṣīṃ kṣūṃ kṣaiṃ kṣauṃ kṣaḥ | ebhirakṣaraiḥ ṣaḍaṃganyāsaṃ caret ||",
+   "seeds": [
+    "kṣāṃ",
+    "kṣaiṃ",
+    "kṣauṃ",
+    "kṣaḥ"
+   ]
+  },
+  {
+   "id": "MT55",
+   "line": 28806,
+   "input": "māyādyo vahnijāyānto maṅgale maṅgalālaye",
+   "answer": "hrīṃ maṃgale maṃgalālayai svāhā ||",
+   "seeds": [
+    "hrīṃ",
+    "svāhā"
+   ]
+  },
+  {
+   "id": "MT56",
+   "line": 28868,
+   "input": "śrīṃ dhanade samuccāryya dhānye svāhāṣṭavarṇakaḥ",
+   "answer": "śrīṃ dhanade dhānye svāhā iti mantraḥ ||",
+   "seeds": [
+    "śrīṃ",
+    "svāhā"
+   ]
+  },
+  {
+   "id": "MT57",
+   "line": 28880,
+   "input": "hrīṃ siddhide sarvaṃ mama samuktvā sādhayadvayam",
+   "answer": "hrīṃ siddhide sarvaṃ mama sādhayasādhaya namaḥ ||",
+   "seeds": [
+    "hrīṃ",
+    "namaḥ"
+   ]
+  },
+  {
+   "id": "MT58",
+   "line": 28919,
+   "input": "tāro namo bhagavati vikaṭe vīrapālike",
+   "answer": "oṃ namo bhagavati vikaṭe vīrapālike prasīdaprasīda ||",
+   "seeds": [
+    "oṃ"
+   ]
+  },
+  {
+   "id": "MT59",
+   "line": 28983,
+   "input": "tāraṃ māyāṃ ca hasarānaikārāḍhyānsabindukān",
+   "answer": "oṃ hrīṃ hraiṃ hrīṃ oṃ sarasvatyai namaḥ iti ekādaśākṣaramantraḥ ||",
+   "seeds": [
+    "oṃ",
+    "hrīṃ",
+    "hraiṃ",
+    "hrīṃ",
+    "oṃ",
+    "namaḥ"
+   ]
+  },
+  {
+   "id": "MT60",
+   "line": 29101,
+   "input": "tāto lakṣmīśca hṛllekhā hasāvoṃṅkārasaṃyutau",
+   "answer": "oṃ śrīṃ hrīṃ shrauṃ huṃ phaṭ nīlasarasvatyai svāhā | iti caturdaśākṣaro mantraḥ ||",
+   "seeds": [
+    "oṃ",
+    "śrīṃ",
+    "hrīṃ",
+    "shrauṃ",
+    "huṃ",
+    "phaṭ",
+    "svāhā"
+   ]
+  },
+  {
+   "id": "MT61",
+   "line": 29248,
+   "input": "namaḥ padmāsane padmarūpe vāgbhuvaneśvarī",
+   "answer": "oṃ namaḥ padmāsane padmarūpe aiṃ hrīṃ klīṃ vadavada vāgvādini svāhā | iti mantraḥ ||",
+   "seeds": [
+    "oṃ",
+    "namaḥ",
+    "aiṃ",
+    "hrīṃ",
+    "klīṃ",
+    "svāhā"
+   ]
+  },
+  {
+   "id": "MT62",
+   "line": 29260,
+   "input": "vāgbījaṃ kulaje vākca sarasvatyanalāṅganā",
+   "answer": "aiṃ kulaje aiṃ sarasvati svāhā iti mantraḥ ||",
+   "seeds": [
+    "aiṃ",
+    "aiṃ",
+    "svāhā"
+   ]
+  },
+  {
+   "id": "MT63",
+   "line": 29263,
+   "input": "vāṅmāyāśrīṃ vadadvandvaṃ kīrttīśvaryyanalapriyā",
+   "answer": "aiṃ hrīṃ śrīṃ vadavada kīrttīśvari svāhā |",
+   "seeds": [
+    "aiṃ",
+    "hrīṃ",
+    "śrīṃ",
+    "svāhā"
+   ]
+  },
+  {
+   "id": "MT64",
+   "line": 29266,
+   "input": "paścādyajecca pūrvoktāmantarikṣasarasvatīm",
+   "answer": "aiṃ hrīṃ antarikṣasarasvati svāhā iti ||  mantraḥ ||",
+   "seeds": [
+    "aiṃ",
+    "hrīṃ",
+    "svāhā"
+   ]
+  },
+  {
+   "id": "MT65",
+   "line": 29270,
+   "input": "īśāne pūjayetpūrvaproktāṃ kinisarasvatīm",
+   "answer": "blūṃ veṃ vadavada trīṃhuṃphaṭsvāhā iti maṃtraḥ ||",
+   "seeds": [
+    "blūṃ"
+   ]
+  },
+  {
+   "id": "MT66",
+   "line": 29271,
+   "input": "paṃcamyāvṛttimārādhya kṣobhamudāṃ pradarśayet",
+   "answer": "aiṃ heṃ hīṃ kiṇi kiṇi vicce kiṇi sarasvatyāṃ ayaṃ navākṣaro mantraḥ ||",
+   "seeds": [
+    "aiṃ",
+    "hīṃ"
+   ]
+  },
+  {
+   "id": "MT67",
+   "line": 29400,
+   "input": "sabindavo dvādaśaiva svarāḥ prathamabījakam",
+   "answer": "aṃ āṃ iṃ īṃ uṃ ūṃ eṃ aiṃ oṃ auṃ aṃ aḥ klīṃ sauḥ ||",
+   "seeds": [
+    "aṃ",
+    "āṃ",
+    "iṃ",
+    "īṃ",
+    "uṃ",
+    "ūṃ",
+    "eṃ",
+    "aiṃ",
+    "oṃ",
+    "auṃ",
+    "aṃ",
+    "aḥ",
+    "klīṃ",
+    "sauḥ"
+   ]
+  },
+  {
+   "id": "MT68",
+   "line": 29405,
+   "input": "oṃ vāṃśrīṃhrīṃ samuccāryya sphreṃsauṃ svāhāntako manuḥ",
+   "answer": "oṃ vāṃ śrīṃ hrīṃ sphreṃsauṃ svāhā ||",
+   "seeds": [
+    "oṃ",
+    "vāṃ",
+    "śrīṃ",
+    "hrīṃ",
+    "svāhā"
+   ]
+  },
+  {
+   "id": "MT69",
+   "line": 29472,
+   "input": "prakuryyānmāyayāṅgāni dhyānamasyā nirūpyate",
+   "answer": "hrīṃ bījena ṣaḍaṃganyāsaṃ kuryyāt",
+   "seeds": [
+    "hrīṃ"
+   ]
+  },
+  {
+   "id": "MT70",
+   "line": 29485,
+   "input": "tāramuktvā tathā caihi parameśvaryyagnigehinīm",
+   "answer": "oṃ ehi parameśvari svāhā | iti mantraḥ ||",
+   "seeds": [
+    "oṃ",
+    "svāhā"
+   ]
+  },
+  {
+   "id": "MT71",
+   "line": 29512,
+   "input": "tārādiratha māyā dirayamekādaśārṇakaḥ",
+   "answer": "oṃ hrīṃ ehi parameśvari svāhā ||",
+   "seeds": [
+    "oṃ",
+    "hrīṃ",
+    "svāhā"
+   ]
+  },
+  {
+   "id": "MT72",
+   "line": 29563,
+   "input": "athānyatsampravakṣyāmi vākkāmausaussamuccaret",
+   "answer": "aiṃ klīṃ sauṃḥ bālatripure svāhā",
+   "seeds": [
+    "aiṃ",
+    "klīṃ",
+    "svāhā"
+   ]
+  },
+  {
+   "id": "MT73",
+   "line": 30150,
+   "input": "kṣaṃhruṃhaṃvajradeheti kṣiṃ coktvātha kurudvayam",
+   "answer": "kṣaṃhuṃ haṃ vajradeha kṣiṃ kurukuru garjagarja huṃhuṃchāṃ pañcānanāya namaḥ ||",
+   "seeds": [
+    "haṃ",
+    "namaḥ"
+   ]
+  },
+  {
+   "id": "MT74",
+   "line": 30768,
+   "input": "hūṃ sthānakṣetrapāleśa sarvakāmaṃ ca pūraya",
+   "answer": "āṃ īṃ ūṃ aiṃ auṃ aḥ kṣeṃ hūṃ sthānakṣetrapāleśa sarvakāmaṃ pūraya svāhā ||",
+   "seeds": [
+    "āṃ",
+    "īṃ",
+    "ūṃ",
+    "aiṃ",
+    "auṃ",
+    "aḥ",
+    "kṣeṃ",
+    "hūṃ",
+    "svāhā"
+   ]
+  },
+  {
+   "id": "MT75",
+   "line": 30772,
+   "input": "gāṃgīṃgūṃgamiti procya ṅentaṃ gaṇapatiṃ tathā",
+   "answer": "gāṃ gīṃ gūṃ gaṃ gaṇapataye varavarada sarvajanaṃ me vaśamānaya sarvopacārasahitaṃ baliṃ gṛhṇagṛhṇa svāhā ||",
+   "seeds": [
+    "gāṃ",
+    "gīṃ",
+    "gaṃ",
+    "svāhā"
+   ]
+  },
+  {
+   "id": "MT76",
+   "line": 30819,
+   "input": "oṃ hrīṃ namaśca vārāhi ghore svapnaṃ visargayuk",
+   "answer": "oṃ hrīṃ namo vārāhighore svapnaṃ ṭhaḥṭhaḥ svāhā ||",
+   "seeds": [
+    "oṃ",
+    "hrīṃ",
+    "svāhā"
+   ]
+  },
+  {
+   "id": "MT77",
+   "line": 30901,
+   "input": "stambhayetipadaṃ jihvāṃ kīlayeti tataḥ param",
+   "answer": "oṃhrīṃ bagalāmukhi sarvaduṣṭānāṃ vācaṃ mukhaṃ stambhaya jihvā kīlaya buddhiṃ vināśaya hrīṃ oṃ svāhā ||",
+   "seeds": [
+    "hrīṃ",
+    "oṃ",
+    "svāhā"
+   ]
+  },
+  {
+   "id": "MT78",
+   "line": 31038,
+   "input": "  praṇavaśca ramā lajjābījadvandvañca vāgbhavam",
+   "answer": "oṃ śrīṃ hrīṃ hrīṃ aiṃ vajravairocanīye hrīṃ hrīṃ phaṭ svāhā ||",
+   "seeds": [
+    "oṃ",
+    "śrīṃ",
+    "hrīṃ",
+    "hrīṃ",
+    "aiṃ",
+    "hrīṃ",
+    "hrīṃ",
+    "phaṭ",
+    "svāhā"
+   ]
+  },
+  {
+   "id": "MT79",
+   "line": 31064,
+   "input": "sarvabuddhiprade varṇanīye sarvapadaṃ tataḥ",
+   "answer": "oṃ sarvabuddhiprade varṇanīye sarvasiddhiprade ḍākinīye oṃ vajravairācanīye ehyehi namaḥ iti mantraḥ ||",
+   "seeds": [
+    "oṃ",
+    "oṃ",
+    "namaḥ"
+   ]
+  },
+  {
+   "id": "MT80",
+   "line": 31082,
+   "input": "ḍākinī varṇinī tāravāgbhyāṃ tatpārśvayoryajet",
+   "answer": "oṃ aiṃ ḍākinyai namaḥ ||  oṃ aiṃ varṇinyai namaḥ iti mantraḥ ||",
+   "seeds": [
+    "oṃ",
+    "aiṃ",
+    "namaḥ",
+    "oṃ",
+    "aiṃ",
+    "namaḥ"
+   ]
+  },
+  {
+   "id": "MT81",
+   "line": 31156,
+   "input": "śrīṃhrīṃhrūṃ-aiṃ vajravairocanīye hrīṃ ca hrūṃ priyā",
+   "answer": "śrīṃ hrīṃ eṃ aiṃ vajravairocanīye hrīṃ hrūṃ svāhā ayaṃ mantraḥ pañcadaśākṣaraḥ ||",
+   "seeds": [
+    "śrīṃ",
+    "hrīṃ",
+    "eṃ",
+    "aiṃ",
+    "hrīṃ",
+    "hrūṃ",
+    "svāhā"
+   ]
+  },
+  {
+   "id": "MT82",
+   "line": 31157,
+   "input": "dahanasya tithirvarṇo lakṣmībījādiko dhane",
+   "answer": "śrīṃ bījamādau saṃyojya pūrvoktamantro dhanāptikara iti bhāvaḥ ||",
+   "seeds": [
+    "śrīṃ"
+   ]
+  },
+  {
+   "id": "MT83",
+   "line": 31159,
+   "input": "lajjābījādiko vaśye hrūmādyenāghanāśanam",
+   "answer": "hrīṃ śrīṃ hrūṃ aiṃ vatravairocanīye hrīṃ hrūṃ svāhā ayaṃ vaśīkaraṇamantraḥ ||",
+   "seeds": [
+    "hrīṃ",
+    "śrīṃ",
+    "hrūṃ",
+    "aiṃ",
+    "hrīṃ",
+    "hrūṃ",
+    "svāhā"
+   ]
+  },
+  {
+   "id": "MT84",
+   "line": 31333,
+   "input": "ādhāre kāmarūpākhyaṃ bījahrasvārṇapūrvakam",
+   "answer": "hrīṃ trīṃ huṃ aṃ iṃ uṃ ṛṃ ḷṃ eṃ oṃ aṃ kāmarūpapīṭhāya nama ādhāre ||",
+   "seeds": [
+    "hrīṃ",
+    "trīṃ",
+    "huṃ",
+    "aṃ",
+    "iṃ",
+    "uṃ",
+    "ṛṃ",
+    "ḷṃ",
+    "eṃ",
+    "oṃ",
+    "aṃ"
+   ]
+  },
+  {
+   "id": "MT85",
+   "line": 31334,
+   "input": "hṛdi jālandharaṃ pīṭha dīrghapūrvaṃ pravinyaset",
+   "answer": "hrīṃ trīṃ huṃ āṃ īṃ ūṃ ṛṃ ḷṃ aiṃ auṃ aḥ jālandharapīṭhāya namaḥ hṛdi ||",
+   "seeds": [
+    "hrīṃ",
+    "trīṃ",
+    "huṃ",
+    "āṃ",
+    "īṃ",
+    "ūṃ",
+    "ṛṃ",
+    "ḷṃ",
+    "aiṃ",
+    "auṃ",
+    "aḥ",
+    "namaḥ"
+   ]
+  },
+  {
+   "id": "MT86",
+   "line": 31336,
+   "input": "lalāṭe pūrṇagiryyākhyaṃ kavargādyaṃ nyasetsudhīḥ",
+   "answer": "hrīṃ trīṃ huṃ kaṃ khaṃ gaṃ ghaṃ ṅaṃ pūrṇagiripīṭhāya namaḥ lalāṭe ||",
+   "seeds": [
+    "hrīṃ",
+    "trīṃ",
+    "huṃ",
+    "kaṃ",
+    "khaṃ",
+    "gaṃ",
+    "ghaṃ",
+    "ṅaṃ",
+    "namaḥ"
+   ]
+  },
+  {
+   "id": "MT87",
+   "line": 31337,
+   "input": "uḍḍiyānaṃ cavargāhyaṃ keśasandhau pravinyaset",
+   "answer": "hrīṃ trīṃ huṃ caṃ chaṃ jaṃ jhaṃ ñaṃ uḍḍiyānapīṭhāya namaḥ keśasandhau ||",
+   "seeds": [
+    "hrīṃ",
+    "trīṃ",
+    "huṃ",
+    "caṃ",
+    "chaṃ",
+    "jaṃ",
+    "jhaṃ",
+    "ñaṃ",
+    "namaḥ"
+   ]
+  },
+  {
+   "id": "MT88",
+   "line": 31339,
+   "input": "bhruvorvārāṇasīpīṭhaṃ ṭavargādyaṃ samāhitam",
+   "answer": "hrīṃ trīṃ huṃ ṭaṃ ṭhaṃ ḍaṃ ḍhaṃ ṇaṃ vārāṇasīpīṭhāya namaḥ bhruvoḥ ||",
+   "seeds": [
+    "hrīṃ",
+    "trīṃ",
+    "huṃ",
+    "ṭaṃ",
+    "ṭhaṃ",
+    "ḍaṃ",
+    "ḍhaṃ",
+    "ṇaṃ",
+    "namaḥ"
+   ]
+  },
+  {
+   "id": "MT89",
+   "line": 31340,
+   "input": "tavargapūrvikāṃ nyasyedavantīṃ nayanadvaye",
+   "answer": "hrīṃ trīṃ huṃ taṃ thaṃ daṃ dhaṃ naṃ avantīpīṭhāya namaḥ nayanadvaye ityādi ||",
+   "seeds": [
+    "hrīṃ",
+    "trīṃ",
+    "huṃ",
+    "thaṃ",
+    "daṃ",
+    "dhaṃ",
+    "naṃ",
+    "namaḥ"
+   ]
+  },
+  {
+   "id": "MT90",
+   "line": 31380,
+   "input": "tāraṃ vajrodake huṃphaṭ saptārṇoyañjalagrahe",
+   "answer": "oṃ vajrodake huṃ phaṭ ||",
+   "seeds": [
+    "oṃ",
+    "huṃ",
+    "phaṭ"
+   ]
+  },
+  {
+   "id": "MT91",
+   "line": 31384,
+   "input": "tāraṃ māyāṃ suviśuddhadharmmasarvapadaṃ vadet",
+   "answer": "oṃ hrīṃ suviśuddhadharmmasarvapāpāniśāmyāśeṣavikalpānayanāya svāhā ||",
+   "seeds": [
+    "oṃ",
+    "hrīṃ",
+    "svāhā"
+   ]
+  },
+  {
+   "id": "MT92",
+   "line": 31389,
+   "input": "tataḥ kuryyācchikhābandhammantreṇānena oṃ maṇi",
+   "answer": "oṃ maṇidhari vajriṇi śikhariṇi sarvavaśaṅkariṇi huṃphaṭ svāhā ||",
+   "seeds": [
+    "oṃ",
+    "svāhā"
+   ]
+  },
+  {
+   "id": "MT93",
+   "line": 31395,
+   "input": "oṃrakṣarakṣa huṃ cāstraṃ svāhā mantronavākṣaraḥ",
+   "answer": "oṃ rakṣarakṣa huṃ phaṭ svāhā ||",
+   "seeds": [
+    "oṃ",
+    "huṃ",
+    "phaṭ",
+    "svāhā"
+   ]
+  },
+  {
+   "id": "MT94",
+   "line": 31398,
+   "input": "oṃsarvavighnānutsāraya huṃphaṭ jvalanapriyā",
+   "answer": "oṃ sarvavighnānutsāraya huṃphaṭ svāhā ||",
+   "seeds": [
+    "oṃ",
+    "svāhā"
+   ]
+  },
+  {
+   "id": "MT95",
+   "line": 31413,
+   "input": "pavitravajra bhūme huṃsvāhā mantro bhavākṣaraḥ",
+   "answer": "oṃ pavitravajrabhūme huṃphaṭsvāhā ||",
+   "seeds": [
+    "oṃ"
+   ]
+  },
+  {
+   "id": "MT96",
+   "line": 31416,
+   "input": "āsure khe vajrarekhe huṃsvāhāpraṇavādikaḥ",
+   "answer": "oṃ āsurekhe vajrarekhe huṃ svāhā ||",
+   "seeds": [
+    "oṃ",
+    "huṃ",
+    "svāhā"
+   ]
+  },
+  {
+   "id": "MT97",
+   "line": 31419,
+   "input": "yathāgatābhiṣeketi sāmagrī me padaṃ vadet",
+   "answer": "oṃ yathābhiṣekasāmagrī me huṃphaṭsvāhā ||",
+   "seeds": [
+    "oṃ"
+   ]
+  },
+  {
+   "id": "MT98",
+   "line": 31423,
+   "input": "oṃ āṃ hrīṃ vahnigṛhiṇī pañcārṇaścittaśodhane",
+   "answer": "oṃ oṃ hrīṃ svāhā ||",
+   "seeds": [
+    "oṃ",
+    "oṃ",
+    "hrīṃ",
+    "svāhā"
+   ]
+  },
+  {
+   "id": "MT99",
+   "line": 31432,
+   "input": "ādhāraṃ pūjayettatra vaṃ vahnimaṇḍalāya ca",
+   "answer": "oṃ vaṃ vahnimaṇḍalāya namaḥ ||",
+   "seeds": [
+    "oṃ",
+    "vaṃ",
+    "namaḥ"
+   ]
+  },
+  {
+   "id": "MT100",
+   "line": 31444,
+   "input": "hrāṃhrīṃhrūṃ procya nīlakapālāya nama ityayam",
+   "answer": "hrāṃ hrīṃ hraṃ nīlākapālāya namaḥ ||",
+   "seeds": [
+    "hrāṃ",
+    "hrīṃ",
+    "hraṃ",
+    "namaḥ"
+   ]
+  },
+  {
+   "id": "MT101",
+   "line": 31463,
+   "input": "mūlamantraṃ paṭhaṃstasminsudhābuddhyā surāṃ kṣipet",
+   "answer": "oṃ hrīṃ trīṃ huṃ phaṭ ||",
+   "seeds": [
+    "oṃ",
+    "hrīṃ",
+    "trīṃ",
+    "huṃ",
+    "phaṭ"
+   ]
+  },
+  {
+   "id": "MT102",
+   "line": 31471,
+   "input": "tatastasyāṃ surāyāntu pūjayeccandramaṇḍalam",
+   "answer": "oṃ somamaṇḍalāya namaḥ ||  ayaṃ candramaṇḍalārcanamantraḥ ||",
+   "seeds": [
+    "oṃ",
+    "namaḥ"
+   ]
+  },
+  {
+   "id": "MT103",
+   "line": 31474,
+   "input": "hrīṃśrīṃhraumoṃ samuccāryya hrīṃtrīṃhuṃphaṭ samuccaret",
+   "answer": "aiṃ hrīṃ śrīṃ hrauṃ oṃ hrīṃ trīṃ huṃ phaṭ hsau humityekādaśākṣaro mantraḥ ||",
+   "seeds": [
+    "aiṃ",
+    "hrīṃ",
+    "śrīṃ",
+    "hrauṃ",
+    "oṃ",
+    "hrīṃ",
+    "trīṃ",
+    "huṃ",
+    "phaṭ"
+   ]
+  },
+  {
+   "id": "MT104",
+   "line": 31528,
+   "input": "āgneyādikapatreṣu lāmakāṃ māmakāntathā",
+   "answer": "oṃ lāṃlāmake vajrapuṣpaṃ pratīccha svāhā, oṃ māṃ māmake vajra0, oṃ pāṃ pāṇḍure vajra0, oṃ tāṃ tārake vajrapuṣpaṃ pra0 |",
+   "seeds": [
+    "oṃ",
+    "oṃ",
+    "māṃ",
+    "oṃ",
+    "pāṃ",
+    "oṃ",
+    "tāṃ"
+   ]
+  },
+  {
+   "id": "MT105",
+   "line": 31616,
+   "input": "oṃ trīṃ hrīṃ hrūṃ samuccāryahrīṃhuṃphaṭ saptavarṇakaḥ",
+   "answer": "oṃ trīṃhrīṃhrūṃhrīṃhuṃ phaṭ ||",
+   "seeds": [
+    "oṃ",
+    "phaṭ"
+   ]
+  },
+  {
+   "id": "MT106",
+   "line": 31634,
+   "input": "vācaṃ lajjāṃ ramāṃ kāmaṃ hsaurhuṃ cogramuccaret",
+   "answer": "aiṃ hrīṃ śrīṃ klīṃ hsauḥ ugratāre huṃphaṭ ||",
+   "seeds": [
+    "aiṃ",
+    "hrīṃ",
+    "śrīṃ",
+    "klīṃ",
+    "hsauḥ"
+   ]
+  },
+  {
+   "id": "MT107",
+   "line": 31640,
+   "input": "praṇavaṃ kavacaṃ māyāṃ klīṃ prākkūṭaṃ ca pañcamam",
+   "answer": "oṃ hruṃ hrīṃ hrīṃ klīṃ sauḥ huṃphaṭ ||",
+   "seeds": [
+    "oṃ",
+    "hruṃ",
+    "hrīṃ",
+    "hrīṃ",
+    "klīṃ",
+    "sauḥ"
+   ]
+  },
+  {
+   "id": "MT108",
+   "line": 31646,
+   "input": "upāsitā brahmaṇā yā tasyāḥ kūṭe tu pañcame",
+   "answer": "aiṃ hrīṃ śrīṃ klīṃ sauḥ huṃ ugratāre huṃphaṭ ||",
+   "seeds": [
+    "aiṃ",
+    "hrīṃ",
+    "śrīṃ",
+    "klīṃ",
+    "sauḥ",
+    "huṃ"
+   ]
+  },
+  {
+   "id": "MT109",
+   "line": 31652,
+   "input": "athātaḥ sampravakṣyāmi saptārṇāṃ rāmasevitām",
+   "answer": "oṃ huṃ hrīṃ klīṃ sauḥ huṃ phaṭ ||",
+   "seeds": [
+    "oṃ",
+    "huṃ",
+    "hrīṃ",
+    "klīṃ",
+    "sauḥ",
+    "huṃ",
+    "phaṭ"
+   ]
+  },
+  {
+   "id": "MT110",
+   "line": 31679,
+   "input": "trīṃ huṃ māyāṃ huṃphaḍiti manuḥ pañcākṣaro mataḥ",
+   "answer": "trīṃ huṃ phaṭ klīṃ aiṃ ||",
+   "seeds": [
+    "trīṃ",
+    "huṃ",
+    "phaṭ",
+    "klīṃ",
+    "aiṃ"
+   ]
+  },
+  {
+   "id": "MT111",
+   "line": 31703,
+   "input": "trīṃ hrīṃ hrāṃ huṃ namastārāyai mahāpadamuccaret",
+   "answer": "trīṃ hrīṃ hrāṃ huṃ namastārāyai mahātārāyai sakaladustarāt tāraya tāraya tara tara svāhā ||",
+   "seeds": [
+    "trīṃ",
+    "hrīṃ",
+    "hrāṃ",
+    "huṃ",
+    "svāhā"
+   ]
+  },
+  {
+   "id": "MT112",
+   "line": 31710,
+   "input": "krīṃ krīṃ krīṃ huṃ dviruccāryya lajjābījadvayaṃ tathā",
+   "answer": "krīṃ krīṃ krīṃ huṃ huṃ hrīṃ hrīṃ dakṣiṇe kālike krīṃ krīṃ krīṃ huṃ huṃ hrīṃ hrīṃ svāhā ||",
+   "seeds": [
+    "krīṃ",
+    "krīṃ",
+    "krīṃ",
+    "huṃ",
+    "huṃ",
+    "hrīṃ",
+    "hrīṃ",
+    "krīṃ",
+    "krīṃ",
+    "krīṃ",
+    "huṃ",
+    "huṃ",
+    "hrīṃ",
+    "hrīṃ",
+    "svāhā"
+   ]
+  },
+  {
+   "id": "MT113",
+   "line": 31718,
+   "input": "dīrghaṣaṭkayutādyena bindunā saṃyutena ca",
+   "answer": "krāṃ krīṃ krūṃ kraiṃ kauṃ kraḥ ebhirbījaiḥ ṣaḍaṅgaṃ vidadhīta | yathā krāṃ hṛdayāya namaḥ, krī śirase svāhā ityādi ||",
+   "seeds": [
+    "krīṃ",
+    "svāhā"
+   ]
+  },
+  {
+   "id": "MT114",
+   "line": 32194,
+   "input": "hrauṃ kālīti mahākāli dviḥ kiṇiḥ phaḍ vasupriyā",
+   "answer": "hrauṃ kāli mahākāli kiṇikiṇi phaṭ svāhā iti caturdaśākṣaro mantraḥ ||",
+   "seeds": [
+    "hrauṃ",
+    "phaṭ",
+    "svāhā"
+   ]
+  },
+  {
+   "id": "MT115",
+   "line": 32335,
+   "input": "oṃ aṃ kaṃ caṃ tathā ṭaṃ paṃ yaṃ śaṃ hrāṃ hrīṃ samuccaret",
+   "answer": "oṃ aṃ kaṃ caṃ ṭaṃ taṃ paṃ yaṃ śaṃ hrāṃ hrīṃ hrūṃ saḥ huṃ phaṭsvāhā ||  iti ṣoḍaśākṣaramantraḥ ||",
+   "seeds": [
+    "oṃ",
+    "aṃ",
+    "kaṃ",
+    "caṃ",
+    "ṭaṃ",
+    "paṃ",
+    "yaṃ",
+    "śaṃ",
+    "hrāṃ",
+    "hrīṃ",
+    "hrūṃ",
+    "huṃ"
+   ]
+  },
+  {
+   "id": "MT116",
+   "line": 32442,
+   "input": "vāglajjākāmabījāni cāmuṇḍāyai padaṃ vadet",
+   "answer": "aiṃ hrīṃ klīṃ cāmuṇḍāyai vicce ||",
+   "seeds": [
+    "aiṃ",
+    "hrīṃ",
+    "klīṃ"
+   ]
+  },
+  {
+   "id": "MT117",
+   "line": 32475,
+   "input": "māyābījādikā brāhmī pūrvataḥ pātu māṃ sadā",
+   "answer": "hlīṃ brāhmī māṃ pūrvataḥ pātu, hrīṃ māheśvarī āgneyyāṃ pātu evamanyatranyasyet ||",
+   "seeds": [
+    "hlīṃ",
+    "māṃ",
+    "hrīṃ"
+   ]
+  },
+  {
+   "id": "MT118",
+   "line": 33174,
+   "input": "tāro ramā śakti lakṣmi kamale kamalālaye",
+   "answer": "oṃ śrīṃ hrīṃ śrīṃ kamale kamalālaye prasīda prasīda śrīṃ hrīṃ śrīṃ mahālakṣmi namaḥ ||",
+   "seeds": [
+    "oṃ",
+    "śrīṃ",
+    "hrīṃ",
+    "śrīṃ",
+    "śrīṃ",
+    "hrīṃ",
+    "śrīṃ",
+    "namaḥ"
+   ]
+  },
+  {
+   "id": "MT119",
+   "line": 33276,
+   "input": "ādau śrībījamuccāryya sahakalaharāstataḥ",
+   "answer": "śrīṃ sh klhrīṃ śrīmititryakṣaramantraḥ ||",
+   "seeds": [
+    "śrīṃ"
+   ]
+  },
+  {
+   "id": "MT120",
+   "line": 33285,
+   "input": "ṣaḍbhirdīrghaiḥ svarairvidvānṣaḍaṅgāni pravinyaset",
+   "answer": "āṃ īṃ ūṃ aiṃ auṃ aḥ ebhiḥ ṣaḍakṣaraiḥ ṣaḍaṅgaṃ kuryāt | yathā āṃ hṛdayāya namaḥ īṃśirase svāhā ityādi ||",
+   "seeds": [
+    "āṃ",
+    "īṃ",
+    "ūṃ",
+    "aiṃ",
+    "auṃ",
+    "aḥ",
+    "āṃ",
+    "namaḥ",
+    "svāhā"
+   ]
+  },
+  {
+   "id": "MT121",
+   "line": 33320,
+   "input": "oṃhrīṃśrīmādilakṣmīti padamuktvā svayambhuve",
+   "answer": "oṃ hrīṃ śrīṃ ādilakṣmi svayambhuve hrīṃ jyeṣṭhāyai namaḥ ||",
+   "seeds": [
+    "oṃ",
+    "hrīṃ",
+    "śrīṃ",
+    "hrīṃ",
+    "namaḥ"
+   ]
+  },
+  {
+   "id": "MT122",
+   "line": 33711,
+   "input": "oṃ-kroṃ-hrīṃ-āṃ ca tadbījaṃ ṅentaṃ vaivasvataṃ vadet",
+   "answer": "oṃ-kroṃ hrīṃ āṃ vaiṃ vaivasvatāya dharmarājāya bhaktānugrahakṛte namaḥ ||",
+   "seeds": [
+    "hrīṃ",
+    "āṃ",
+    "vaiṃ",
+    "namaḥ"
+   ]
+  },
+  {
+   "id": "MT123",
+   "line": 33887,
+   "input": "omaiṃ hrīṃ śrīṃ kāmabījamoṃ maṃ ca maṇikarṇike",
+   "answer": "oṃ aiṃ hrīṃ śrīṃ klīṃ oṃ maṃ maṇikarṇike namaḥ oṃ ||",
+   "seeds": [
+    "oṃ",
+    "aiṃ",
+    "hrīṃ",
+    "śrīṃ",
+    "klīṃ",
+    "oṃ",
+    "maṃ",
+    "namaḥ",
+    "oṃ"
+   ]
+  },
+  {
+   "id": "MT124",
+   "line": 33925,
+   "input": "  tāro namo bhagavati vāgbījaṃ ca hilidvayam",
+   "answer": "oṃ namo bhagavati aiṃ hilihili milimili gaṅge māṃ pāvayapāvaya svāhā svāhā ||",
+   "seeds": [
+    "oṃ",
+    "aiṃ",
+    "māṃ",
+    "svāhā",
+    "svāhā"
+   ]
+  },
+  {
+   "id": "MT125",
+   "line": 33977,
+   "input": "ṣaḍaṅgāni ca mantrārṇaiḥ prajapedvarṇasaṅkhyayā",
+   "answer": "ekaikākṣarairhṛdayādinyāsāḥ yathā-nahṛdayāya namaḥ rmaśirase svāhā, dā śikhāyai vaṣaṭ ityādi ||",
+   "seeds": [
+    "namaḥ",
+    "vaṣaṭ"
+   ]
+  },
+  {
+   "id": "MT126",
+   "line": 34010,
+   "input": "tāraṃ yaṃ vāyave prāṇādhipataye padaṃ vadet",
+   "answer": "oṃ yaṃ vāyave prāṇādhipataye kṛṣṇavarṇāyāṃkuśahastāya mṛgavāhanāya namaḥ ||",
+   "seeds": [
+    "oṃ",
+    "yaṃ",
+    "namaḥ"
+   ]
+  },
+  {
+   "id": "MT127",
+   "line": 34028,
+   "input": "māyā mahāyoginīti gaurīti bhuvaneti ca",
+   "answer": "hrīṃ mahāyogini gauri bhuvanabhayaṅkari hum ||",
+   "seeds": [
+    "hrīṃ"
+   ]
+  },
+  {
+   "id": "MT128",
+   "line": 34182,
+   "input": "atha mantrāntaraṃ vakṣye oṃ-klīṃ-hrīṃ-śrīṃ samuccaret",
+   "answer": "oṃ klīṃ hrīṃ śrīṃ śrīṃ hrīṃ klīṃ oṃ viṃ vitteśvarāya namaḥ ||",
+   "seeds": [
+    "oṃ",
+    "klīṃ",
+    "hrīṃ",
+    "śrīṃ",
+    "śrīṃ",
+    "hrīṃ",
+    "klīṃ",
+    "oṃ",
+    "viṃ",
+    "namaḥ"
+   ]
+  },
+  {
+   "id": "MT129",
+   "line": 34582,
+   "input": "tāro namo bhagavate maṃ matsyāya ramāṃ vadet",
+   "answer": "oṃ namo bhagavate maṃ matsyāya śrīm itidvādaśākṣaramantraḥ ||",
+   "seeds": [
+    "oṃ",
+    "maṃ"
+   ]
+  },
+  {
+   "id": "MT130",
+   "line": 34645,
+   "input": "tāro namo bhagavate kuṃ kūrmāya dharādhara",
+   "answer": "oṃ namo bhagavate kuṃ kurmāya dharādharadhurandharāya namaḥ ||",
+   "seeds": [
+    "oṃ",
+    "namaḥ"
+   ]
+  },
+  {
+   "id": "MT131",
+   "line": 34901,
+   "input": "oṃ-mahīṃ glauṃ namaḥ procya bhagavatyai padaṃ vadet",
+   "answer": "oṃ glauṃ namaḥ bhagavatyai dharāyai dharaṇi dharedhare svāhā glauṃ hrīṃ oṃ m ||",
+   "seeds": [
+    "oṃ",
+    "glauṃ",
+    "namaḥ",
+    "svāhā",
+    "glauṃ",
+    "hrīṃ",
+    "oṃ"
+   ]
+  },
+  {
+   "id": "MT132",
+   "line": 35332,
+   "input": "oṃ śrīṃ hrīṃ śrīṃ jaya lakṣmīpriyāya nityaśabdataḥ",
+   "answer": "oṃ śrīṃ hrīṃ śrīṃ jaya lakṣmīpriyāya nityapramuditacetase lakṣmīśritārdhadehāya śrīṃ hrīṃ śrīṃ namaḥ ||",
+   "seeds": [
+    "oṃ",
+    "śrīṃ",
+    "hrīṃ",
+    "śrīṃ",
+    "śrīṃ",
+    "hrīṃ",
+    "śrīṃ",
+    "namaḥ"
+   ]
+  },
+  {
+   "id": "MT133",
+   "line": 35608,
+   "input": "oṃ namo viṣṇave brūyātsurānte pataye mahā",
+   "answer": "oṃ namo viṣṇave surapataye mahābalāya svāhā ||",
+   "seeds": [
+    "oṃ",
+    "svāhā"
+   ]
+  },
+  {
+   "id": "MT134",
+   "line": 37413,
+   "input": "ṣaḍdīrghānvitabījena ṣaḍaṅgāni ca pūjanam",
+   "answer": "klīṃmitibījena ṣaḍaṅganyāsaḥ yathā-klīṃ hṛdayāya namaḥ klīṃ śirase svāhetyādi ||",
+   "seeds": [
+    "namaḥ",
+    "klīṃ"
+   ]
+  },
+  {
+   "id": "MT135",
+   "line": 37445,
+   "input": "devakīputrāya huṃphaṭsvāhā ṣoḍaśavarṇakaḥ",
+   "answer": "oṃ namaḥ kṛṣṇāya devakīputrāya huṃ phaṭ svāhā ||",
+   "seeds": [
+    "oṃ",
+    "namaḥ",
+    "huṃ",
+    "phaṭ",
+    "svāhā"
+   ]
+  },
+  {
+   "id": "MT136",
+   "line": 37637,
+   "input": "śrīmāyākāmabījāni ṅentaṃ kṛṣṇamudīrayet",
+   "answer": "śrīṃ hrīṃ klīṃ kṛṣṇāya govindāya svāhā ||",
+   "seeds": [
+    "śrīṃ",
+    "hrīṃ",
+    "klīṃ",
+    "svāhā"
+   ]
+  },
+  {
+   "id": "MT137",
+   "line": 38608,
+   "input": "atho goṣaṭkalau mantrastārādirayameva hi",
+   "answer": "oṃ uttiṣṭha kṛṣṇāya svāhā ||",
+   "seeds": [
+    "oṃ",
+    "svāhā"
+   ]
+  },
+  {
+   "id": "MT138",
+   "line": 39754,
+   "input": "tāraṃ lakṣmīṃ ca hṛllekhāṃ jayalakṣmīpriyāya ca",
+   "answer": "oṃ śrīṃ hrīṃ jayalakṣmīpriyāya nityapramuditacetase lakṣmīśritārdhadehāya śrīṃ śrīṃ namonamaḥ |",
+   "seeds": [
+    "oṃ",
+    "śrīṃ",
+    "hrīṃ",
+    "śrīṃ",
+    "śrīṃ"
+   ]
+  },
+  {
+   "id": "MT139",
+   "line": 39887,
+   "input": "praṇavaṃ cāpi hṛllekhā hoṃbījaṃ śaṃkareti ca",
+   "answer": "oṃ hrīṃ hoṃ śaṃkaranārāyaṇāya namo hoṃ hrīṃ oṃ ||",
+   "seeds": [
+    "oṃ",
+    "hrīṃ",
+    "hrīṃ",
+    "oṃ"
+   ]
+  },
+  {
+   "id": "MT140",
+   "line": 40422,
+   "input": "tāro namo bhagavate mahāsudarśanaṃ vadet",
+   "answer": "oṃ namo bhagavate mahāsudarśanāya huṃ phaṭ ||",
+   "seeds": [
+    "oṃ",
+    "huṃ",
+    "phaṭ"
+   ]
+  },
+  {
+   "id": "MT141",
+   "line": 40440,
+   "input": "tāro namo bhagavate mahāpūrvapadatrayam",
+   "answer": "namo bhagavate mahāsudarśanāya mahācakrāya mahājvālāya dīptarūpāya sarvanātha rakṣarakṣa māmahābalāya svāhā huṃ phaṭ ||",
+   "seeds": [
+    "svāhā",
+    "huṃ",
+    "phaṭ"
+   ]
+  },
+  {
+   "id": "MT142",
+   "line": 40475,
+   "input": " tāro māraḥ khaḍga tīkṣṇa bhindhibhindhīti huṃ ca phaṭ",
+   "answer": "oṃ klīṃ khaḍga tīkṣṇa bhindhibhindhi huṃ phaṭ ||",
+   "seeds": [
+    "oṃ",
+    "klīṃ",
+    "huṃ",
+    "phaṭ"
+   ]
+  },
+  {
+   "id": "MT143",
+   "line": 40485,
+   "input": "śārṅgāya saśarāyeti huṃphaṭ japyo navāyutam",
+   "answer": "śārṅgāya saśarāya huṃ phaṭ ||",
+   "seeds": [
+    "huṃ",
+    "phaṭ"
+   ]
+  },
+  {
+   "id": "MT144",
+   "line": 40491,
+   "input": "atha vakṣye gadāmantraṃ tāraṃ kāmaṃ samuccaret",
+   "answer": "oṃ klī kaumodaki mahāsarvabale mahāsurāntake prasīda prasīda huṃ phaṭ svāhā ||",
+   "seeds": [
+    "oṃ",
+    "huṃ",
+    "phaṭ",
+    "svāhā"
+   ]
+  },
+  {
+   "id": "MT145",
+   "line": 40504,
+   "input": "kāmasaṃvarttakapadaṃ musalaṃ pothayadvayam",
+   "answer": "kāmasaṃvarttaka musala pothaya pothaya huṃ phaṭ svāhā ||",
+   "seeds": [
+    "huṃ",
+    "phaṭ",
+    "svāhā"
+   ]
+  },
+  {
+   "id": "MT146",
+   "line": 41635,
+   "input": "oṃṅkāramāyābījābhyāṃ puṭaṃ ṣaṭtriṃśadakṣaram",
+   "answer": "oṃ hrīṃ dakṣiṇāmūrttaye tubhyaṃ vaṭamūlanivāsine || dhyānaikaniratāṃgāya namo rudrāya śambhave oṃ hrīṃ ||",
+   "seeds": [
+    "oṃ",
+    "hrīṃ",
+    "oṃ",
+    "hrīṃ"
+   ]
+  },
+  {
+   "id": "MT147",
+   "line": 42049,
+   "input": "athāsya bhedaṃ vakṣyāmi paśvante patiśabdayuk",
+   "answer": "oṃ śrīṃ paśupatiḥ huṃ phaṭ ||",
+   "seeds": [
+    "oṃ",
+    "śrīṃ",
+    "huṃ",
+    "phaṭ"
+   ]
+  },
+  {
+   "id": "MT148",
+   "line": 42416,
+   "input": "praṇavādyaramābhyāṃ tu sampuṭo navavarṇakaḥ",
+   "answer": "oṃ śrīṃnamaḥ śivāya oṃśrīṃ iti navākṣaramantraḥ |",
+   "seeds": [
+    "oṃ"
+   ]
+  }
+ ],
+ "split": {
+  "dev": [
+   "MT0",
+   "MT1",
+   "MT2",
+   "MT3",
+   "MT4",
+   "MT5",
+   "MT6",
+   "MT7",
+   "MT8",
+   "MT9",
+   "MT10",
+   "MT11",
+   "MT12",
+   "MT13",
+   "MT14",
+   "MT15",
+   "MT16",
+   "MT17",
+   "MT18",
+   "MT19",
+   "MT20",
+   "MT21",
+   "MT22",
+   "MT23",
+   "MT24",
+   "MT25",
+   "MT26",
+   "MT27",
+   "MT28",
+   "MT29",
+   "MT30",
+   "MT31",
+   "MT32",
+   "MT33",
+   "MT34",
+   "MT35",
+   "MT36",
+   "MT37",
+   "MT38",
+   "MT39",
+   "MT40",
+   "MT41",
+   "MT42",
+   "MT43",
+   "MT44"
+  ],
+  "test": [
+   "MT45",
+   "MT46",
+   "MT47",
+   "MT48",
+   "MT49",
+   "MT50",
+   "MT51",
+   "MT52",
+   "MT53",
+   "MT54",
+   "MT55",
+   "MT56",
+   "MT57",
+   "MT58",
+   "MT59",
+   "MT60",
+   "MT61",
+   "MT62",
+   "MT63",
+   "MT64",
+   "MT65",
+   "MT66",
+   "MT67",
+   "MT68",
+   "MT69",
+   "MT70",
+   "MT71",
+   "MT72",
+   "MT73",
+   "MT74",
+   "MT75",
+   "MT76",
+   "MT77",
+   "MT78",
+   "MT79",
+   "MT80",
+   "MT81",
+   "MT82",
+   "MT83",
+   "MT84",
+   "MT85",
+   "MT86",
+   "MT87",
+   "MT88",
+   "MT89",
+   "MT90",
+   "MT91",
+   "MT92",
+   "MT93",
+   "MT94",
+   "MT95",
+   "MT96",
+   "MT97",
+   "MT98",
+   "MT99",
+   "MT100",
+   "MT101",
+   "MT102",
+   "MT103",
+   "MT104",
+   "MT105",
+   "MT106",
+   "MT107",
+   "MT108",
+   "MT109",
+   "MT110",
+   "MT111",
+   "MT112",
+   "MT113",
+   "MT114",
+   "MT115",
+   "MT116",
+   "MT117",
+   "MT118",
+   "MT119",
+   "MT120",
+   "MT121",
+   "MT122",
+   "MT123",
+   "MT124",
+   "MT125",
+   "MT126",
+   "MT127",
+   "MT128",
+   "MT129",
+   "MT130",
+   "MT131",
+   "MT132",
+   "MT133",
+   "MT134",
+   "MT135",
+   "MT136",
+   "MT137",
+   "MT138",
+   "MT139",
+   "MT140",
+   "MT141",
+   "MT142",
+   "MT143",
+   "MT144",
+   "MT145",
+   "MT146",
+   "MT147",
+   "MT148"
+  ],
+  "why": "2026-11-28: items MT0-MT44 were viewed while designing seqdecode v1/v2, so they become the DEV split (tuning allowed); MT45-MT148 were not viewed and are the TEST split, scored once at the end.",
+  "test_sha256": "08804102979e49f3b614e13f740ec36c299ee034dca8b7dfe57d0994ebd1d032",
+  "inspect2": [
+   "MT45",
+   "MT46",
+   "MT47",
+   "MT48",
+   "MT49",
+   "MT50",
+   "MT51",
+   "MT52",
+   "MT53",
+   "MT54",
+   "MT55",
+   "MT56",
+   "MT57",
+   "MT58",
+   "MT59",
+   "MT60",
+   "MT61",
+   "MT62",
+   "MT63",
+   "MT64",
+   "MT65",
+   "MT66",
+   "MT67",
+   "MT68",
+   "MT69",
+   "MT70",
+   "MT71",
+   "MT72",
+   "MT73",
+   "MT74",
+   "MT75",
+   "MT76",
+   "MT77",
+   "MT78",
+   "MT79",
+   "MT80",
+   "MT81",
+   "MT82",
+   "MT83",
+   "MT84",
+   "MT85",
+   "MT86",
+   "MT87",
+   "MT88",
+   "MT89",
+   "MT90",
+   "MT91",
+   "MT92",
+   "MT93",
+   "MT94",
+   "MT95",
+   "MT96"
+  ],
+  "final": [
+   "MT97",
+   "MT98",
+   "MT99",
+   "MT100",
+   "MT101",
+   "MT102",
+   "MT103",
+   "MT104",
+   "MT105",
+   "MT106",
+   "MT107",
+   "MT108",
+   "MT109",
+   "MT110",
+   "MT111",
+   "MT112",
+   "MT113",
+   "MT114",
+   "MT115",
+   "MT116",
+   "MT117",
+   "MT118",
+   "MT119",
+   "MT120",
+   "MT121",
+   "MT122",
+   "MT123",
+   "MT124",
+   "MT125",
+   "MT126",
+   "MT127",
+   "MT128",
+   "MT129",
+   "MT130",
+   "MT131",
+   "MT132",
+   "MT133",
+   "MT134",
+   "MT135",
+   "MT136",
+   "MT137",
+   "MT138",
+   "MT139",
+   "MT140",
+   "MT141",
+   "MT142",
+   "MT143",
+   "MT144",
+   "MT145",
+   "MT146",
+   "MT147",
+   "MT148"
+  ],
+  "final_sha256": "18e72d4c50c061e5631e95ba9f0bbe43161076c6252fcf4257a647c240f9f7e0",
+  "note2": "2026-11-28: after scoring TEST once (aggregate only, no item viewed), TEST is split: MT45-MT96 may be inspected for a second tuning round; MT97-MT148 is the FINAL split, scored once."
+ }
+}

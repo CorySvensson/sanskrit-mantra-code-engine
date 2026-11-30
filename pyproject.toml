@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sanskrit-mantra-codes"
+version = "0.1.0"
+description = "Letter codes and concealment methods of Sanskrit mantra literature: executable methods, benchmarked decoders and a metrical verse composer"
+readme = "README.md"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.10"
+authors = [{ name = "Cory Svensson", email = "C.J.Svensson@proton.me" }]
+dependencies = []
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: Apache Software License",
+    "Topic :: Text Processing :: Linguistic",
+    "Natural Language :: Sanskrit",
+]
+
+[project.optional-dependencies]
+grammar = ["vidyut==0.4.0"]
+test = ["pytest>=7"]
+
+[project.urls]
+"Author ORCID" = "https://orcid.org/0009-0007-1628-6065"
+
+[project.scripts]
+smc-decode = "sanskrit_mantra_codes.decode:main"
+smc-scan = "sanskrit_mantra_codes.scanners.corpus:main"
+smc-suitability = "sanskrit_mantra_codes.suitability:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+sanskrit_mantra_codes = ["data/*.csv", "data/*.md", "data/gold/*.json", "data/nulls/*.csv", "data/unverified/*.csv", "data/*.sqlite"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-p no:cacheprovider --basetemp=.pytest_tmp"
+markers = ["slow: long benchmark (minutes); run with -m slow or SMC_SLOW=1"]

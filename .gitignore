@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.cache/
+.pytest_tmp/
+.pytest_tmp_slow/
+.cache_none/
+.cache_fetchtest/

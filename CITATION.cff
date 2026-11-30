@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "sanskrit-mantra-code-engine: letter codes and concealment methods of Sanskrit mantra literature"
+version: 0.1.0
+license: Apache-2.0
+authors:
+  - family-names: Svensson
+    given-names: Cory
+    orcid: "https://orcid.org/0009-0007-1628-6065"
+    email: C.J.Svensson@proton.me
+abstract: >-
+  A Python library of the letter codes and concealment methods described in Sanskrit mantra literature
+  (mantroddhāra code words, letter grids, saṃpuṭa, vidarbha, grathana, viparīta, acrostics, numerals), with a
+  blind decoder and a seed-sequence decoder benchmarked on stated-plaintext gold sets against shuffled nulls,
+  and a composer that writes metrical, sandhi-correct verse carrying a payload.
+keywords:
+  - Sanskrit
+  - mantra
+  - mantroddhāra
+  - cryptography
+  - prosody
+  - sandhi

@@ -1,0 +1,16 @@
+id,text_id,text_title,chapter,verse_start,verse_end,line_start,line_end,key_type,status,mappings_count,checked_against
+245,546,"Jayākhya-saṃhitā (M00123, Pāñcarātra ratnatraya)",Pāṭala 6,6.32,6.58,2010,2070,aksara_abhidha_codebook,verified,50,checked against its verses 2026-11-29
+420,15,"Svacchandatantra (GRETIL IAST; Bhairava-srotas root-tantra, 15 paṭalas)",paṭala 1 (mantroddhāra) + paṭala 15 (chummakā),,,150,163,mantroddhara,identified,10,"verified: 8 varga rows against SvaT 1.32-36; 2 extraction rows marked open (1.66 hānta = kṣa?, 1.83 label)"
+422,102,Rasasaṃketakalikā of Cāmuṇḍa (colophon: saṃvat 1531),rsk_4.78-80 (recipe proportions) + rsk_5.5 + rsk_5.40 (colophon date),,,537,1050,bhutasamkhya,identified,4,"verified all 4 rows; 4.78 corrected (ku = 1); 5.40 date = 1531, not c. 1490 CE"
+473,382,Ekākṣarakośa,,,,5879,6012,ekaksarakosa_lexicon,identified,185,"re-transcribed in full (38 verses, 98 forms, 185 letter-meaning pairs) from the Tantrābhidhāna copy; GRETIL e-text stops at v.27"
+568,386,Kubjikamatatantra,18,18.55,22.16,5807,5808,vyatyasta_krama,verified,50,"verified 50/50 against the printed grid KubjT 18.55 (3 columns: letter, substitute, seed syllable)"
+569,386,Kubjikamatatantra,10,10.120,24.20,7831,7880,mantroddhara,verified,50,"verified 50/50 against KubjT 24.4-20 (stated letter by letter, kṣa to a)"
+570,386,Kubjikamatatantra,4,4.81,17.109,5538,5583,positional_grid,verified,45,"re-transcribed from KubjT 17.94-109 (old rows merged groups, dropped sa and visarga, had name-rows as letters); stated vs inferred marked in verified/notes"
+571,386,Kubjikamatatantra,4,4.32,4.49,1092,1144,mantroddhara,verified,6,re-transcribed from KubjT 4.41-49 with placements and uses in Sanskrit
+572,386,Kubjikamatatantra,25,25.222,25.231,9079,9106,herb_cipher,verified,12,verified: cover names for ritual substances; groups as printed (KubjT 25.222-231 (divyabhāṣā))
+573,386,Kubjikamatatantra,23,23.152,23.152,7756,7756,bija_compound,verified,10,"verified 10/10 against L7756: māraṇe hūṃ ... stambhe hlūṃ (KubjT 23.152 (prose, third cakra))"
+574,386,Kubjikamatatantra,23,23.140,23.140,7688,7695,mantroddhara,verified,7,verified 7/7: tissue -> yoginī with seeds (KubjT 23.140 (seven mantras))
+575,386,Kubjikamatatantra,24,24.70,24.78,8030,8054,positional_grid,verified,9,"verified 9/9: letter pairs ā-kṣā ... aḥ-hlā, kṣa; varga assignments (ādinā, kādinā ...) not yet in the table (KubjT 24.70-78)"
+576,386,Kubjikamatatantra,21,21.16,21.114,6710,7004,acrostic_extraction,verified,6,"verified on sampled verses 21.22, 21.28, 21.87 (letter -> dvīpa, kṣetrapāla, yoginīs) (KubjT 21.x)"
+834,957,"Prakāśa-saṃhitā (Pāñcarātra, GRETIL)","adhyāya 1, mātṛkā-mantra (L287-321)",,,299,312,ps_matrika_varna_devata,identified,49,re-transcribed from PS 1.1.86-91 (51-letter name-initial list; 6 cells flagged corrupt)
+1252,1058,"Saṅgītaratnākara of Śārṅgadeva, the MŪLA (root verses, no commentary)",1.3 (svaragatādhyāya),,,20234,20235,nada_etymology_letter_code,verified,2,verified against SR 1.3.6 (Wikisource e-text L20234)

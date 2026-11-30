@@ -1,0 +1,380 @@
+{
+ "version": 2,
+ "frozen": "2026-11-27",
+ "sha256": "98a30aa03590c7456bda1a0d1a7a218031d7e0831200dcc13c48d9636542ea88",
+ "note": "frozen BEFORE decoder v2; never used to tune",
+ "items": [
+  {
+   "id": "PT0",
+   "set": "H",
+   "kind": "letter_names",
+   "input": "śrīkaṇṭhaḥ sureśaśca lalāṭañcaikamātrikaḥ pūrṇodarī sṛṣṭimedhau sārasvataḥ priyaṃvadaḥ mahābrāhmī vāsudevo dhaneśaḥ keśavo'mṛtam kīrtirnivṛttirvāgīśo narakārirharo marut brahmā vāmādyajo hrasvaḥ karasūḥ praṇavādyakaḥ praṇavādyāvayava ityarthaḥ brahmāṇī kāmarūpaśca kāmeśī vāśinī viyat viśveśaḥ śrīviṣṇukaṇṭhau pratipattithiraṃśinī arkamaṇḍalavarṇādyau brāhmaṇaḥ kāmakarṣiṇī",
+   "accept": [
+    "a"
+   ],
+   "leak": false,
+   "text_id": 724,
+   "source": "Prāṇatoṣiṇī M00070 L7244-7261"
+  },
+  {
+   "id": "PT1",
+   "set": "H",
+   "kind": "letter_names",
+   "input": "vijayānanto dīrghacchāyo vināyakaḥ kṣīrodadhiḥ payodaśca pāśo dīrghāsyavṛttakau pracaṇḍa ekajo rudro nārāyaṇa iteśvaraḥ pratiṣṭhā mānadā kānto viśvāntakagajāntakaḥ pitāmaho dviṭhānto bhūḥ kriyā kāntiśca sambhavaḥ dvitīyā mānadā kāśī vighnarājaḥ kujo viyat svarāntakaśca hṛdayamaṅguṣṭho bhagamālinī",
+   "accept": [
+    "ā"
+   ],
+   "leak": false,
+   "text_id": 724,
+   "source": "Prāṇatoṣiṇī M00070 L7262-7275"
+  },
+  {
+   "id": "PT2",
+   "set": "H",
+   "kind": "letter_names",
+   "input": "sūkṣmā śālmalī vidyā candraḥ pūṣā suguhyakaḥ sumitraṃ sundaro vīraḥ koṭaraḥ kāṭaraḥ payaḥ bhrūmadhyo mādhavastuṣṭirdakṣanetraśca nāsikā śāntaḥ kāntaḥ kāminī ca kāmo vighnavināyakaḥ nepālo bharaṇī rudro nityā klinnā ca pāvakaḥ īstrimūrtirmahāmāyā lolākṣī vamalocanam govindaḥ śekharaḥ puṣṭiḥ subhadrā ratnasaṃjñakaḥ viṣṇurlakṣmīḥ prahāsaśca vāyviśuddhaḥ parāparaḥ kalottarīyo bheruṇḍā ratiśca pauṇḍravarddhanaḥ śivottamaḥ śivā tuṣṭiścaturthī bindumālinī vaiṣṇavī vaindavī jihvā kāmakalasanādakā pāvakaḥ koṭaraḥ kīrtirmohinī kālakārikā kucadvandvaṃ tarjanī ca śāntistripurasundarī",
+   "accept": [
+    "i"
+   ],
+   "leak": false,
+   "text_id": 724,
+   "source": "Prāṇatoṣiṇī M00070 L7276-7301"
+  },
+  {
+   "id": "PT3",
+   "set": "H",
+   "kind": "letter_names",
+   "input": "śaṅkaro varttulākṣo bhūtaḥ kalyāṇavācakaḥ amareśo dakṣakarṇaḥ ṣaḍvaktro mohanaḥ śivaḥ ugraprabhurdhṛtirviṣṇarviśvakarmā maheśvaraḥ śatrughnaśceṭikā puṣṭiḥ pañcamī vahnivāsinī kāmaghnaḥ kāmanā ceśo mohinī vighnahṛnmahī ḍaṭasūḥ kuṭilā śrotraṃ pāradvīpo vṛṣo haraḥ",
+   "accept": [
+    "u"
+   ],
+   "leak": false,
+   "text_id": 724,
+   "source": "Prāṇatoṣiṇī M00070 L7302-7313"
+  },
+  {
+   "id": "PT4",
+   "set": "H",
+   "kind": "letter_names",
+   "input": "kaṇṭhako ratiḥ śāntiḥ kṣodhano madhusūdanaḥ kāmarājaḥ kujeśaśca maheśo vāmakarṇakaḥ arghīśo bhairavaḥ sūkṣmo dīrghaghoṇā sarasvatī vilāsinī vighnakartā lakṣmaṇo rūpakarṣiṇī mahāvidyeśvarī ṣaṣṭhī ṣaṇḍo bhūḥ kānyakubjakaḥ",
+   "accept": [
+    "ū"
+   ],
+   "leak": false,
+   "text_id": 724,
+   "source": "Prāṇatoṣiṇī M00070 L7314-7323"
+  },
+  {
+   "id": "PT5",
+   "set": "H",
+   "kind": "letter_names",
+   "input": "purdīrghamukhī rudro devamātā trivikramaḥ bhāvabhūtiḥ kriyā krūrā recikā nāsikādhṛtaḥ ekapādaśiromālā maṇḍalā śāntinī jalam karṇaḥ kāmalabhā medho nivṛttirgaṇanāyakaḥ rohiṇī śivadūtī ca pūrṇagiriśca saptamī",
+   "accept": [
+    "ṛ"
+   ],
+   "leak": false,
+   "text_id": 724,
+   "source": "Prāṇatoṣiṇī M00070 L7324-7333"
+  },
+  {
+   "id": "PT6",
+   "set": "H",
+   "kind": "letter_names",
+   "input": "krodho'tithiśo vāṇī vāmano go'tha śrīdhṛtiḥ ūrddhvamukhī niśānāthaḥ padmamālāvinaṣṭadhīḥ śaśinī mocikā śreṣṭhā daityamātā pratiṣṭhitā ekadantāhvayo mātā haritā mithuno dayā komalaḥ śyāmalā medhī pratiṣṭhā patiraṣṭamī brahmaṇyamiva kīlāle pāvako gandhakarṣiṇī",
+   "accept": [
+    "ṝ"
+   ],
+   "leak": false,
+   "text_id": 724,
+   "source": "Prāṇatoṣiṇī M00070 L7334-7345"
+  },
+  {
+   "id": "PT7",
+   "set": "H",
+   "kind": "letter_names",
+   "input": "sthāṇuḥ śrīdharaḥ śuddho medhadhūmro vako viyat devayonirdakṣagaṇḍo vaheśaḥ kauntarudrakau viśveśvaro dīrghajihvā mahendro lāṅgaliḥ parā candrikā pārthivo dhūmrā dvidantaḥ kāmavarddhanaḥ śucismitā ca navamī kāntirāyātakeśvaraḥ cittākarṣiṇī kāśaśca tṛtīyakulasundarī",
+   "accept": [
+    "ḷ"
+   ],
+   "leak": false,
+   "text_id": 724,
+   "source": "Prāṇatoṣiṇī M00070 L7346-7357"
+  },
+  {
+   "id": "PT8",
+   "set": "H",
+   "kind": "letter_names",
+   "input": "kamalā harṣā hṛṣīkeśo madhuvrataḥ sūkṣmā kāntirvāmagaṇḍo rudraḥ kāmodarī surā śāntikṛt svastikā śakro māyāvī lolupo viyat kuśamī susthiro mātā nīlapīto gajānanaḥ kāminī viśvayā kālo nityāśuddhaḥ śuciḥ kṛtī sūryo dhairyyo'karṣaṇī ca ekākī danujaprasūḥ",
+   "accept": [
+    "ḹ"
+   ],
+   "leak": false,
+   "text_id": 724,
+   "source": "Prāṇatoṣiṇī M00070 L7358-7369"
+  },
+  {
+   "id": "PT9",
+   "set": "H",
+   "kind": "letter_names",
+   "input": "vāstavaḥ śaktirjhīṇṭīśoṣṭho bhagaṃ marut sūkṣmābhūto'rddhakeśī ca jyotsnā śraddhā pramardanaḥ bhayaṃ jñānaṃ kṛpā dhīrā jaṅghā sarvasamudbhavaḥ vahnirviṣṇurbhagavatī kuṇḍalī mohinī vasaḥ yoṣidādhāraśaktiśca trikoṇā īśasaṃjñakaḥ sandhirekādaśī bhadrā padmanābhaḥ kulācalaḥ airlajjā bhautikaḥ kāntā vāyavī mohinī vibhuḥ dakṣā dāmodaraḥ prajño'dharo vikṛtamukhyapi kṣamātmako jagadyoniḥ paraḥ paranibodhakṛt jñānāmṛtā kapardiśrīḥ pīṭheśo'gniḥ samātṛkaḥ tripurā lohitā rājñī vāgbhavo bhautikāsanaḥ maheśvaro dvādaśī ca vimalaśca sarasvatī kāmakoṭo vāmajānuraṃśumān vijayā jaṭā",
+   "accept": [
+    "e"
+   ],
+   "leak": false,
+   "text_id": 724,
+   "source": "Prāṇatoṣiṇī M00070 L7370-7395"
+  },
+  {
+   "id": "PT10",
+   "set": "H",
+   "kind": "letter_names",
+   "input": "satyapīyūṣau paścimāsyaḥ śrutiḥ sthirā sadyojāto vāsudevo gāyatrī dīrghajaṅghakaḥ āpyāyanī corddhvadanto lakṣmīrvāṇīmukhī dvijaḥ uddeśyadarśakastīvraḥ kailāso vasudhākṣaraḥ praṇavāṃśo brahmasūtramajeśaḥ sarvamaṅgalā trayodaśī dīrghanāsā ratinātho digambarā trailokyavijayā prajñā prītirvījādikarṣiṇī",
+   "accept": [
+    "o"
+   ],
+   "leak": false,
+   "text_id": 724,
+   "source": "Prāṇatoṣiṇī M00070 L7396-7409"
+  },
+  {
+   "id": "PT11",
+   "set": "H",
+   "kind": "letter_names",
+   "input": "śaktiko nādastejaso vāmajaṅghakaḥ manubaddhagraheṇaśca śaṅkukarṇaḥ sadāśivaḥ adhodantaśca kaṇṭhoṣṭhau saṅkarṣaṇaḥ sarasvatī ājñā corddhvamukhī śānto vyāpinī prakṛtaḥ paraḥ anantā jvālinī vyomā caturdaśī ratiḥ priyaḥ netramātmā karṣaṇi ca jvālāmālinikā bhṛguḥ aṅkāraścakṣuṣo danto ghaṭikā samaguhyakaḥ pradyumnaḥ śrīmukhī prītirvījayonirvṛṣadhvajaḥ paraṃ śaśī pramāṇīśaḥ somabinduḥ kalānidhiḥ akrūraścetanā nādapūrṇā duḥkhaharaḥ śivaḥ śiraḥśambhurnareśaśca sukhaduḥkhapravarttakaḥ pūrṇimā revatī śuddhaḥ kanyācaraviyadraviḥ amṛtā karṣiṇī śūnyaṃ vicitrā vyomarūpiṇī kedāro rātrināśaśca kubjikā caiva vudbudaḥ",
+   "accept": [
+    "au"
+   ],
+   "leak": false,
+   "text_id": 724,
+   "source": "Prāṇatoṣiṇī M00070 L7410-7437"
+  },
+  {
+   "id": "PT12",
+   "set": "H",
+   "kind": "letter_names",
+   "input": "kaṇṭhako mahāsenaḥ kālā pūrṇāmṛtā hariḥ iccahā bhadrā gaṇeśaśca ratividyāmukhī sukham dvibindurasanā somo'nibaddho duḥkhasūcakaḥ dvijihvaḥ kuṇḍalaṃ vaktraḥ sargaḥ śaktirniśākaraḥ sundarī suyaśānantā gaṇanātho maheśvaraḥ",
+   "accept": [
+    "aḥ"
+   ],
+   "leak": false,
+   "text_id": 724,
+   "source": "Prāṇatoṣiṇī M00070 L7438-7447"
+  },
+  {
+   "id": "PT13",
+   "set": "H",
+   "kind": "letter_names",
+   "input": "krodhīśo mahākālī kāmadeva prakāśakaḥ kapālī tejasaḥ śāntirvāsudevo jayānalaḥ cakrī prajāpatiḥ sṛṣṭirdakṣaskandho viśāmpatiḥ anantaḥ pārthivo bindustāpinī paramātmakaḥ vargādyaśca mukhī brahmā sa khādyo'mbhaḥ śivo jalam māheśvarī tulā puṣpā maṅgalaścaraṇaṃ karaḥ nityā kāmeśvarī mukhyaḥ kāmarūpo gajendrakaḥ śrīpuraṃ ramaṇo vaṅgakusumā paramātmakaḥ",
+   "accept": [
+    "ka"
+   ],
+   "leak": false,
+   "text_id": 724,
+   "source": "Prāṇatoṣiṇī M00070 L7448-7463"
+  },
+  {
+   "id": "PT14",
+   "set": "H",
+   "kind": "letter_names",
+   "input": "pracaṇḍaḥ kāmarūpī ṛddhirvahniḥ sarasvatī ākāśamindriyaṃ durgā caṇḍīśastāpinī guruḥ śikhaṇḍī dantajātīśaḥ kaphoṇirgaruto yadi śūnyaṃ kapālī kalyāṇī sūrpakarṇo jarāmaraḥ śubhrāgneyā caṇḍaliṅgo janāvyāṅgārakhaḍgakau go gaurī gauravo gaṅgā gaṇeśo gokuleśvaraḥ śārṅgī pañcāntako gāthā gandharvaḥ sarvagaḥ smṛtiḥ sarvasiddhiḥ prabhā dhūmrā dvijākhyaḥ śivadarśanaḥ viśvātmā gauḥ pṛthagrūpā bālabaddhastrilocanaḥ gītaṃ sarasvatī vidyā bhoginī nandano dharā bhogavatī ca hṛdayaṃ jñānaṃ jālandharo lavaḥ",
+   "accept": [
+    "kha"
+   ],
+   "leak": false,
+   "text_id": 724,
+   "source": "Prāṇatoṣiṇī M00070 L7464-7485"
+  },
+  {
+   "id": "PT15",
+   "set": "H",
+   "kind": "letter_names",
+   "input": "khaḍgī ghurghuro ghaṇṭī ghaṇṭīśastripurāntakaḥ vāyuḥ śivottamaḥ satyā kiṅkiṇī ghoranāyakaḥ marīcirvaruṇo medhā kālarūpī ca dāmbhikaḥ lambodarā jvālamūlaṃ nandeśo hananaṃ dhvaniḥ trailokyavidyāsaṃhartā kāmākhyamanaghāmayaḥ",
+   "accept": [
+    "gha"
+   ],
+   "leak": false,
+   "text_id": 724,
+   "source": "Prāṇatoṣiṇī M00070 L7486-7495"
+  },
+  {
+   "id": "PT16",
+   "set": "H",
+   "kind": "letter_names",
+   "input": "śaṅkhī bhairavaścaṇḍo bindūttaṃsaḥ śiśupriyaḥ ekarudro dakṣanakhaḥ kharparo viṣayaspṛhā kāntiḥ śvetāhvayo dhīro dvijātmā jvālinī viyat mantraśaktiśca vadano vighneśī cātmanāyakaḥ ekanetro mahānando durddharaścandramā yatiḥ śivayoṣā nīlakaṇṭhaḥ kāmeśī ca mayāṃśukau ca puṣkaro halī vāṇī cātmaśaktiḥ sudarśanaḥ carmamuṇḍadharo bhūtvā mahiṣācārasandhinī ekarūpo ruciḥ kūrmaścāmuṇḍā dīrghavālukaḥ vāmabāhurmūlamāyā caturmūrtisvarūpiṇī dayitaśca dvinetraśca lakṣmīstritayalocanaḥ candanaṃ candramā daivaścetanovṛściko budhaḥ devī keṭamukhecchātmā kaumārī pūrvaphalgunī anaṅgamekhalā vāyurmodinī ca mulāvatī chaśchandanaṃ suṣumnā ca paśuḥ patimṛtiḥ nirmalaṃ taralaṃ vahnirbhūtamātrā vilāsinī ekanetraśca vṛṣalī dviśirā vāmakūrparaḥ gokarṇā lāṅgalī vāmaḥ kāmamattā sadāśivaḥ mātā niśācaraḥ pāyurvikṣataḥ sthitiśabdakaḥ",
+   "accept": [
+    "ṅa"
+   ],
+   "leak": false,
+   "text_id": 724,
+   "source": "Prāṇatoṣiṇī M00070 L7496-7533"
+  },
+  {
+   "id": "PT17",
+   "set": "H",
+   "kind": "letter_names",
+   "input": "śavo vānaraḥ śūlī bhogadā vijayā sthirā laladevo jayo jetā dhātakī sumukhī vibhuḥ lambodarī smṛtiḥ śākhā suprabhā kartṛkā dharā dīrgharūpo bahurucirhaṃso nandīṃ tejāḥ surādhipaḥ javano vegito vāmo mānavākṣaḥ sadātmakaḥ hṛnmāruteśvaro vegī cāmodo madavihvalaḥ jho jhaṅkārī guho jhajjhāvāyuḥ satyaḥ ṣaḍunnataḥ ajeśo drāviṇī nādaḥ pāśī jihvā jalaṃ sthitiḥ virājendro dhanurhastaḥ karkaśo nādajaḥ kujaḥ dīrghabāhubalo rūpamākanditaḥ sucañcalaḥ durmukho naṣṭa ātmavān vikaṭākucamaṇḍalaḥ kalahaṃsapriyā vāmā aṅgulīmadhyaparvakaḥ dakṣahāsāṣṭahāsaśca pāthātmā vyañjanaḥ svaraḥ",
+   "accept": [
+    "ja"
+   ],
+   "leak": false,
+   "text_id": 724,
+   "source": "Prāṇatoṣiṇī M00070 L7534-7559"
+  },
+  {
+   "id": "PT18",
+   "set": "H",
+   "kind": "letter_names",
+   "input": "bodhinī viśvā kuṇḍalī mathado viyat kaumārī nāgavijñānī savyāṅgulanatharo vakaḥ sarveśacūrṇitā buddhiḥ svargātmā ghargharadhvaniḥ dharmaikapādau sumukhau virajā candaneśvarī gāyanaḥ puṣpadhanvā ca rāgātmā ca varākṣiṇī ṭaṣṭaṅkāraḥ kapālī ca somavāḥ khecarī dhvaniḥ mukundo vinadā pṛthvī vaiṣṇavī vāruṇī navaḥ dakṣāṅgakārddhacandraśca jarā bhūtiḥ punarbhavaḥ vṛhaspatidhanuścitrā pramodā vimalā kaṭiḥ rājā girirmahādhanurghrāṇātmā sumukho marut",
+   "accept": [
+    "ña"
+   ],
+   "leak": false,
+   "text_id": 724,
+   "source": "Prāṇatoṣiṇī M00070 L7560-7579"
+  },
+  {
+   "id": "PT19",
+   "set": "H",
+   "kind": "letter_names",
+   "input": "śūnyo mañjarī vījaḥ pāṇinī lāṅgalī kṣayā vanajo nandano jihvā sunañjaghūrṇakaḥ sudhā varttulaḥ kuṇḍalo vahniramṛtaṃ candramaṇḍalaḥ dakṣajānūrubhāvaśca devabhakṣo vṛhaddhvaniḥ ekapādo vibhūtiśca lalāṭaṃ sarvamitrakaḥ vṛṣaghno nalinī viṣṇurmaheśo grāmaṇīḥ śaśī",
+   "accept": [
+    "ṭha"
+   ],
+   "leak": false,
+   "text_id": 724,
+   "source": "Prāṇatoṣiṇī M00070 L7580-7591"
+  },
+  {
+   "id": "PT20",
+   "set": "H",
+   "kind": "letter_names",
+   "input": "smṛtirdāruko nandirūpiṇī yoginīpriyaḥ kaumārī śaṅkarastrāsastrivakro nadako dhvaniḥ durūho jaṭilī bhīmā dvijihvaḥ pṛthivī satī koragiriḥ kṣamā kāntirnābhiḥ svātī ca locanam ḍho ḍhakkānirṇayaḥ pūrvo yajñeśādanadeśvaraḥ arddhanārīśvarastoyamiśvarī triśikhī navaḥ dakṣapādāṅgulermūlaṃ siddhidaṇḍā vināyakaḥ prahāsā trivarā ṛddhirnirguṇo nidhano dhvaniḥ vighneśaḥ pālinī tvakkadhāriṇī kroḍapucchakaḥ elāpūraṃ tvagātmā ca viśākhā śrīmano ratiḥ ṇo nirguṇaṃ ratijñānaṃ jambhanaḥ pakṣivāhanaḥ jayā śambho narakajit niṣkalā yīginīpriyaḥ dvimukhaṃ koṭavī śrotraṃ samṛddhirbodhanī matā treinetro mānuṣī vyoma dakṣapādāṅgulermukhaḥ bādhavaḥ śaṅkhinī vīro nārāyaṇaśca nirṇayaḥ",
+   "accept": [
+    "ḍa"
+   ],
+   "leak": false,
+   "text_id": 724,
+   "source": "Prāṇatoṣiṇī M00070 L7592-7621"
+  },
+  {
+   "id": "PT21",
+   "set": "H",
+   "kind": "letter_names",
+   "input": "pūtanā hariḥ śuddhiḥ śaktī śaktirjaṭī dhvajā vāmasphikvāmakaṭyau ca kāminī madhyakarṇakaḥ āṣāḍhī taṇḍatunnaśca kāmikāpṛṣṭhapucchakaḥ ratnakaśca śyāmamukhī vārāhī makaro'ruṇā sugato'rddhamukhā buddhajānuśca kroḍapucchakaḥ gandho visvā marucchatraścānurādhā ca saurakaḥ jayanti pulako bhrāntiranaṅgamadanāturā",
+   "accept": [
+    "ta"
+   ],
+   "leak": false,
+   "text_id": 724,
+   "source": "Prāṇatoṣiṇī M00070 L7622-7635"
+  },
+  {
+   "id": "PT22",
+   "set": "H",
+   "kind": "letter_names",
+   "input": "sthirāmī mahāgranthirgranthirgrāho bhayānakaḥ śilī śirasijo daṇḍī bhadrakālī śiloccayaḥ kṛṣṇo buddhirvikarmā ca dakṣanāsādhipo'maraḥ varadā bhogadā keśo vāmajānuraso'nalaḥ lolau jarjayinī guhyaḥ śaraccandro divākaraḥ do'drīśodhātakirdhātā dātā dalaṃ kalatrakam dīnaṃ jñānañca dānañca bhaktirāhavanī dharā suṣumnā yoginī sadyaḥ kuṇḍalī vāmagulphakaḥ kātyāyanī śivā durgā laṅghanānā trikaṇḍakī svastikaḥ kuṭilārūpaḥ kṛṣṇaścomājitendriyaḥ dharmahṛdvāmadevaśca bhramā bahusucañcalā haridrāpuramatrau ca dakṣapāṇistrirekhakaḥ dho dhanārtho ruciḥ sthāṇuḥ sāttvato yoginīpriyaḥ mīneśaḥ śaṅkhinī toyaṃ nāgeśo viśvapāvanī dhiṣaṇā dharaṇā cintā netrayugmaṃ priyo matiḥ pītavāsā trivarṇā ca dhātā dharmaplavaṅgamaḥ sandarśo mohano lajjā vajratuṇḍādharaṃ dharā vāmapādāṅgulermūlaṃ jeṣṭhā surapurambhavaḥ sparśātmā dīrghajaṅghā ca dhaneśo dhanasañcayaḥ no garjinī kṣamā saurirvāruṇī viśvapāvanī meṣaśca savitā netraṃ danturo nārado'ñjanaḥ ūrddhacāmī dviraṇḍaśca vāmapādāṅgulermukhaḥ vainateyastutirvatmastvaraṇirbālirāgamaḥ vāmano jvālinī dīrgho nirīhaḥ sugatirviyat śabdātmā dīrghaghoṇā ca hastināpuramecakau girināyakanīlau ca śivo nādirmahāmatiḥ",
+   "accept": [
+    "tha"
+   ],
+   "leak": false,
+   "text_id": 724,
+   "source": "Prāṇatoṣiṇī M00070 L7636-7687"
+  },
+  {
+   "id": "PT23",
+   "set": "H",
+   "kind": "letter_names",
+   "input": "pūrapriyatā tīkṣṇā lohitaḥ pañcamo ramā guhyakarttā nidhiḥ śeṣaḥ kālarātriḥ suvāhitā tapanaḥ pālanaḥ pātā padmareṇurnirañjanaḥ sāvitrī pātinī pānaṃ vīratattvo dhanurdharaḥ dakṣapārśvaśca senānī marīciḥ pavanāśaniḥ uḍḍīśaṃ jayinī kumbho'lasaṃ rekhā ca mohakaḥ mūlā dvitīyamindrāṇī lokākṣī mana ātmanaḥ",
+   "accept": [
+    "pa"
+   ],
+   "leak": false,
+   "text_id": 724,
+   "source": "Prāṇatoṣiṇī M00070 L7688-7701"
+  },
+  {
+   "id": "PT24",
+   "set": "H",
+   "kind": "letter_names",
+   "input": "sakhaī durgiṇī dhūmrā vāmapārśvo janārdanaḥ jayā pādaḥ śikhā raudrī phetkāraḥ śākhinīpriyaḥ umāvihaṅgamaḥ kālaḥ kubjinī priyapāvakau pralayāgnirnīlapādo'kṣaraḥ paśupatiḥ śaśī phutkāro yāminī vyaktā pāvano mohavarddhanaḥ niṣphalavāgahaṅkāraḥ prayāgo grāmaṇīḥ phalam bo'vanībhūdharo mārgo ghargharī locanapriyaḥ pracetāḥ kalasaḥ pakṣī sthalagaṇḍaḥ kapardinī pṛṣṭhavaṃśobhayāmāttaḥ śikhivāho yugandharaḥ mukhabindurbalī ghaṇṭā yoddhā trilocanapriyaḥ kledinī tāpitā bhūmisugaṇindrabalipriyaḥ surabhirmukhaviṣṇuśca saṃhāro vasudhādhipaḥ ṣaṣṭhī puraṃ capeṭā ca modako gaganaṃ prati pūrvāṣāḍhāmadhyaliṅgau śaniḥ kumbhatṛtīyakau",
+   "accept": [
+    "pha"
+   ],
+   "leak": false,
+   "text_id": 724,
+   "source": "Prāṇatoṣiṇī M00070 L7702-7729"
+  },
+  {
+   "id": "PT25",
+   "set": "H",
+   "kind": "letter_names",
+   "input": "klinnā bhramaro bhīmo viśvamūrtirniśā bhayam dviraṇḍo bhūṣaṇo mūlaṃ yajñasūtrastha vācakaḥ nakṣatraṃ bhramaṇā dīptirvayo bhūmiḥ payo nabhaḥ nābhirbhadraṃ mahābāhurviśvamūrtirvitāṇḍakaḥ prāṇātmā tāpinī vajrā viśvarūpī ca candrikā bhīmasenaḥ sudhāsenaḥ mukho māyāpuraṃ haraḥ",
+   "accept": [
+    "bha"
+   ],
+   "leak": false,
+   "text_id": 724,
+   "source": "Prāṇatoṣiṇī M00070 L7730-7741"
+  },
+  {
+   "id": "PT26",
+   "set": "H",
+   "kind": "letter_names",
+   "input": "kālī kleśitaḥ kālo mahākālo mahāntakaḥ vaikuṇṭho vasudhā candro raviḥ puruṣarājakaḥ kālabhadro jayā medhā viśvadā dīptasaṃjñakaḥ jaṭharañca bhramā mānaṃ lakṣmīrmātograbandhanau viṣaṃ śivo mahā mahāvīraḥ śaśiprabhā janeśvaraḥ pramattaḥ priyasūrudraḥ sarvāṅgo vahnimaṇḍalam mātaṅgamālinī binduḥ śravaṇābharatho viyat yo vāṇī vasudhā vāyuvikṛtiḥ puruṣottamaḥ yugāntaḥ śvasanaḥ śīghro dhūmārcciḥ prāṇisevakaḥ śaṅkhā bhramo jaṭī lolā vāyuvegīyaśaṅkarī saṅkarṣaṇaḥ kṣapā bālo hṛdayaṃ kapilā prabhā āgneyo vyāpakastyāgo homo yānaṃ pramā sukham caṇḍaḥ sarveśvarī dhūmaścāmuṇḍā sumukheśvarī tena maḥ śoṣako mīno dhaniṣṭhānaṅgavedinī meṣṭhaḥ somaṃ paktināmā pāpahā prāṇasaṃjñakaḥ ro raktaḥ krodhinī rephaḥ pāvakastvojaso mataḥ prakāśā darśano dīpo ratakṛṣṇā paraṃ balī bhujaṅgeśo matiḥ sūryo dhāturaktaḥ prakāśakaḥ vyāpako revatī dāsaṃ kukṣyaṃśo vahnimaṇḍalam ugrarekhā sthūladaṇḍo vedakaṇṭhapalā purā prakṛtiḥ mugalo brahmaśabdaśca gāyako dhanam śrīkaṇṭha uṣmā hṛdayaṃ muṇḍī tripurasundarī savinduyonijo jvālā śrīśailo viśvatomukhī laścandraḥ putanā pṛthvī mādhavaḥ śatruvācakaḥ balānujaḥ pinākīśo vyāpako māṃsasaṃjñakaḥ khaḍgī nādo'mṛtaṃ devī lavaṇaṃ vāruṇīpatiḥ śikhā vāṇī kriyā mātā bhāminī kāminī priyā jvālinī veginī nādaḥ pradyumnaḥ śoṣaṇo hariḥ viśvātmamandrau balī ceto merurgiriḥ kalā rasaḥ vo bālo vāruṇī sūkṣmā varuṇo medasaṃjñakaḥ khaḍgīśo jvālinī vaṅkaḥ kalasadhvanivācakaḥ utkārīśastu nāvīto vajrā sphik sāgaraḥ śuciḥ tridhātuḥ śaṅkaraḥ śreṣṭho viśeṣo yamasādanam",
+   "accept": [
+    "ma"
+   ],
+   "leak": false,
+   "text_id": 724,
+   "source": "Prāṇatoṣiṇī M00070 L7742-7809"
+  },
+  {
+   "id": "PT27",
+   "set": "H",
+   "kind": "letter_names",
+   "input": "savyaśca kāmarūpakāmarūpau mahāmatiḥ saukhyanāmā kumāro'sti śrīkaṇṭho vṛṣaketanaḥ vṛṣaghnaḥ śayanaṃ śāntā subhagā visphuliṅginī mṛtyurdevo mahālakṣmīrmahendraḥ kulakaulinī bāhurhaṃso viyadvaktraṃ hṛdanaṅgāṅkuśaḥ khalaḥ vāmoruḥ puṇḍarīkātmā kāntiḥ kalyāṇavācakaḥ",
+   "accept": [
+    "śa"
+   ],
+   "leak": false,
+   "text_id": 724,
+   "source": "Prāṇatoṣiṇī M00070 L7810-7821"
+  },
+  {
+   "id": "PT28",
+   "set": "H",
+   "kind": "letter_names",
+   "input": "śveto vāsudevaśca pītā prajñā vināyakaḥ parameṣṭhī vāmabāhuḥ śreṣṭho garbhavimocanaḥ lambodaro yamo'jeśaḥ kāmadhuk kāmadhūmakaḥ suśrīruṣmā vṛṣo lajjā marudbhakṣyaḥ priyaḥ śivaḥ sūryātmā jaṭharaḥ koṣo mattā vakṣovidāriṇī kalakaṇṭho madhyabhinnā yuddhātmā malapūḥ śivaḥ so haṃsaḥ suyaśā viṣṇurbhṛgvīśaścandrasaṃjñakaḥ jagadvījaṃ śaktināmā so'haṃ veśaratī bhṛguḥ prakṛtirīśvaraḥ śuddhaḥ prabhā śvetā kulojjvalaḥ dakṣapādo'mṛtaṃ brāhmī paramātmā paro'kṣaraḥ surūpā ca guṇeśo gauḥ kalakaṇṭho vṛkodarī prāṇādyāśca purā devī lakṣmīḥ somo hiraṇyapuḥ durgottāriṇī sammohājjīvo mūrttimanoharaḥ",
+   "accept": [
+    "ṣa"
+   ],
+   "leak": false,
+   "text_id": 724,
+   "source": "Prāṇatoṣiṇī M00070 L7822-7847"
+  },
+  {
+   "id": "PT29",
+   "set": "H",
+   "kind": "letter_names",
+   "input": "śivo gaganaṃ haṃso nāgaloko'mbikāpatiḥ nakulīśo jagatprāṇaḥ prāṇeśaḥ kapilāmalaḥ paramātmātmajo jīvo yavākaḥ śāntido'ṅganaḥ mṛgobhayo'ruṇā sthāṇuḥ kruṭakūpavirāvaṇaḥ lakṣmīrmaviharaḥ śambhuḥ prāṇaśaṅkilalāṭajaḥ svakopavāraṇaḥ śūlī caitanyaṃ pādapūraṇaḥ mahālakṣmīḥ paraṃ śambhuḥ śākhīṭhaḥ somamaṇḍalam lā pṛthvī vimalā megho'nanto'vyavahāsitā vyāpinī śivadā keturjagatsārataraṃ haṭhaḥ glaurmṛḍānī ca vedārthasāro nārāyaṇaḥ svayam jaṭharo nakuliḥ pītā śiveśo'naṅgamālinī",
+   "accept": [
+    "ha"
+   ],
+   "leak": false,
+   "text_id": 724,
+   "source": "Prāṇatoṣiṇī M00070 L7848-7869"
+  },
+  {
+   "id": "PT30",
+   "set": "H",
+   "kind": "letter_names",
+   "input": "kopastumbukaḥ kālo rūkṣaḥ saṃvarttakaḥ paraḥ nṛsiṃho vidyutā māyā mahātejā yugāntakaḥ parātmā krodhasaṃhārau balānto meruvācakaḥ sarvāṅgaḥ sāgaraḥ kāmaḥ saṃyogāntyastripūrakaḥ kṣetrapālo mahākṣobho mātṛkāntānalakṣayaḥ mukhaṃ kavyavahānantā kālajihvā gaṇeśvaraḥ chāyāputraśca saṅghāto malayaśrīrlalāṭakaḥ iti śrīprāṇatoṣiṇyāṃ prathame sargakāṇḍe varṇābhidhānakathanaṃ nāmāṣṭamaḥ paricchedaḥ atha mantrān pravakṣyāmi śṛṇuṣva kamalānane ! yasya prasādamātreṇa caturvargaṃ labhennaraḥ kailāsasya caturdikṣu mantrāṇāṃ sādhakasya ca santi sarvatra tantrāṇi caturddhā parameśvari ! koṭikoṭiśca mantrāṇāṃ yantrāṇāṃ sādhakasya ca",
+   "accept": [
+    "kṣa"
+   ],
+   "leak": false,
+   "text_id": 724,
+   "source": "Prāṇatoṣiṇī M00070 L7870-7899"
+  }
+ ]
+}

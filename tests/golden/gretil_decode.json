@@ -1,0 +1,94 @@
+{
+  "AB_1.3a": {
+    "_checksum_count": 0,
+    "_mw_word_count": 0,
+    "active_layers": [
+      "mantroddhara",
+      "katapayadi",
+      "bhutasamkhya",
+      "atbash"
+    ],
+    "atbash_letters": "u",
+    "bhutasamkhya": [
+      {
+        "ambiguous": false,
+        "candidates": [
+          4
+        ],
+        "note": null,
+        "number": 4,
+        "stem": "yuga"
+      }
+    ],
+    "bija": "",
+    "consensus_hits": 1,
+    "consensus_letters": "śa",
+    "dhatu": "",
+    "family_sequences": {
+      "syn_a": "śa"
+    },
+    "herb": "",
+    "katapayadi": "1511",
+    "katapayadi_reversed": "1151",
+    "mithuna": "",
+    "trunk_hits": 0,
+    "trunk_letters": "",
+    "vargarev_letters": "śa",
+    "viparita_letters": "śa",
+    "word_count": 8
+  },
+  "AP_342.33-39": {
+    "_checksum_count": 1,
+    "_mw_word_count": 1,
+    "active_layers": [
+      "mantroddhara",
+      "trunk_keys",
+      "katapayadi",
+      "bhutasamkhya",
+      "atbash",
+      "dhatu",
+      "mithuna"
+    ],
+    "atbash_letters": "ūkṣaaidata",
+    "bhutasamkhya": [
+      {
+        "ambiguous": false,
+        "candidates": [
+          2
+        ],
+        "note": null,
+        "number": 2,
+        "stem": "yama"
+      },
+      {
+        "ambiguous": false,
+        "candidates": [
+          7
+        ],
+        "note": null,
+        "number": 7,
+        "stem": "svara"
+      }
+    ],
+    "bija": "",
+    "consensus_hits": 5,
+    "consensus_letters": "vaabakaga",
+    "dhatu": "a",
+    "family_sequences": {
+      "dhatu": "a",
+      "mithuna": "ī",
+      "syn_a": "sabakaga",
+      "syn_b": "vabaka",
+      "syn_c": "ka"
+    },
+    "herb": "",
+    "katapayadi": "00403046007754760015800630000608560083110006100",
+    "katapayadi_reversed": "00160001138006580600003600851006745770064030400",
+    "mithuna": "ī",
+    "trunk_hits": 2,
+    "trunk_letters": "baka",
+    "vargarev_letters": "vaabhakhagha",
+    "viparita_letters": "gakabaava",
+    "word_count": 47
+  }
+}

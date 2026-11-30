@@ -1,0 +1,335 @@
+{
+ "version": "holdout_v5",
+ "frozen": "2026-11-28",
+ "source": "Phetkāriṇītantra (Muktabodha M00190), editor's parentheses",
+ "n": 23,
+ "sha256": "b53bd13534b1d0095532b9c7012fc23671f763db5da5e7a55fbaf9a18821d04d",
+ "rule": "Phetkāriṇī editor's parentheses; scored without inspection; M00190 excluded from learned tables; same metric as v3",
+ "items": [
+  {
+   "id": "PH0",
+   "line": 1301,
+   "input": "ṣaḍagnivallabhānto'yaṃ bhadrakālīmahāmanuḥ ārādhya prajapennityamaṣṭottaraśataṃ manum",
+   "answer": "hauṃ kāli mahākāli kili kili phaṭ svāhā",
+   "seeds": [
+    "hauṃ",
+    "phaṭ",
+    "svāhā"
+   ]
+  },
+  {
+   "id": "PH1",
+   "line": 1345,
+   "input": "sukhaprasannavadanāṃ smerānanasaroruhām evaṃ sañcitya kālīṃ tu śmaśānālayavāsinīm pravakṣyāmi manuṃ tasyāḥ sarvakāmapradāyakam",
+   "answer": "krīṃ krīṃ krīṃ hūṃ hūṃ hrīṃ dakṣiṇe kālike krīṃ krīṃ krīṃ  hūṃ hūṃ hrīṃ svāhā",
+   "seeds": [
+    "krīṃ",
+    "krīṃ",
+    "krīṃ",
+    "hūṃ",
+    "hūṃ",
+    "hrīṃ",
+    "krīṃ",
+    "krīṃ",
+    "krīṃ",
+    "hūṃ",
+    "hūṃ",
+    "hrīṃ",
+    "svāhā"
+   ]
+  },
+  {
+   "id": "PH2",
+   "line": 1609,
+   "input": "jaḍo'pi yadi mūrkhaḥ syād bhāvanāvaśatatparaḥ labhate'bhimatāṃ vāṇīṃ mantrasya lakṣajāpataḥ",
+   "answer": "hrīṃ strīṃ hūṃ phaṭ",
+   "seeds": [
+    "hrīṃ",
+    "strīṃ",
+    "hūṃ",
+    "phaṭ"
+   ]
+  },
+  {
+   "id": "PH3",
+   "line": 1786,
+   "input": "paśuṃ gṛhāṇa padato varmāstrānalavallabhā caturdaśākṣarī proktā mahākālī dhruvādikā",
+   "answer": "oṃ phreṃ phreṃ hūṃ hūṃ paśuṃ gṛhāṇa hūṃ phaṭ svāhā",
+   "seeds": [
+    "oṃ",
+    "phreṃ",
+    "phreṃ",
+    "hūṃ",
+    "hūṃ",
+    "hūṃ",
+    "phaṭ",
+    "svāhā"
+   ]
+  },
+  {
+   "id": "PH4",
+   "line": 1857,
+   "input": "hṛdaye nāmadheyaṃ ca phaṭkāraṃ sarvakarmake amuṣya prāṇā iha cāmuṣya jīva iha sthitaḥ",
+   "answer": "āṃ krīṃ krauṃ yaṃ raṃ laṃ vaṃ śaṃ ṣaṃ saṃ haṃ saḥ",
+   "seeds": [
+    "āṃ",
+    "krīṃ",
+    "krauṃ",
+    "yaṃ",
+    "raṃ",
+    "laṃ",
+    "vaṃ",
+    "śaṃ",
+    "ṣaṃ",
+    "saṃ",
+    "haṃ",
+    "saḥ"
+   ]
+  },
+  {
+   "id": "PH5",
+   "line": 1988,
+   "input": "śaṅkhacakreṣu śūlāni vahantīṃ raudrarūpiṇīm yuddhe ca vyavahārādau jayādau tajjapennaraḥ",
+   "answer": "oṃ durge durge rakṣaṇi svāhā hūṃ hūṃ hūṃ",
+   "seeds": [
+    "oṃ",
+    "svāhā",
+    "hūṃ",
+    "hūṃ",
+    "hūṃ"
+   ]
+  },
+  {
+   "id": "PH6",
+   "line": 1996,
+   "input": "oṃ namo hṛdayaṃ proktaṃ bhagavati śirasastathā jvālāmālini ca śikhāgṛdhragaṇaparivṛte tataḥ kavacaṃ svāhāsramityetajjātiyuktaṃ nyasettanau",
+   "answer": "oṃ namo bhagavati jvālāmālini gṛdhragaṇaparivṛte svāhā",
+   "seeds": [
+    "oṃ",
+    "svāhā"
+   ]
+  },
+  {
+   "id": "PH7",
+   "line": 2000,
+   "input": "rudrāṅganāgnijāyābhyāṃ ruddhaṃ jvālāmukhītyapi mantrāntaraṃ samākhyātaṃ jvālāmukhyā manūttamaḥ",
+   "answer": "hrīṃ svāhā jvālāmukhi hrīṃ svāhā",
+   "seeds": [
+    "hrīṃ",
+    "svāhā",
+    "hrīṃ",
+    "svāhā"
+   ]
+  },
+  {
+   "id": "PH8",
+   "line": 2634,
+   "input": "mahāpadādyāṃ tāṃ brūyādamakaṃ me tataḥ param vaśamānaya ṭhadvandvaṃ ciṭimantra udāhṛtaḥ caturviṃśatyakṣarātmā sarvakāmaphalapradaḥ",
+   "answer": "oṃ ciṭi ciṭi cāṇḍāli mahācāṇḍāli amukaṃ me vaśamānaya svāhā",
+   "seeds": [
+    "oṃ",
+    "svāhā"
+   ]
+  },
+  {
+   "id": "PH9",
+   "line": 2983,
+   "input": "kramotkramācchatāvṛttyā tasya siddho bhavenmanuḥ pāśāṅkuśapuṭāśaktirvāṇībinduvibhūṣitāḥ yādyāḥ sapta sakārāntā vyoma satyendusaṃyutam",
+   "answer": "yaṃ raṃ laṃ vaṃ śaṃ ṣaṃ saṃ",
+   "seeds": [
+    "yaṃ",
+    "raṃ",
+    "laṃ",
+    "vaṃ",
+    "śaṃ",
+    "ṣaṃ",
+    "saṃ"
+   ]
+  },
+  {
+   "id": "PH10",
+   "line": 3019,
+   "input": "mantre malatrayaṃ mantrī vimalīkaraṇaṃ tvidam tāraṃ vyomāgnimanuyug daṇḍī jyotirmanurmataḥ",
+   "answer": "oṃ hrauṃ",
+   "seeds": [
+    "oṃ",
+    "hrauṃ"
+   ]
+  },
+  {
+   "id": "PH11",
+   "line": 3154,
+   "input": "ādyā vibhūṣiṇī devī parā kuṇḍaladhāriṇī tāriṇī siṃhinī cātho haṃsinī ca tato naṭī",
+   "answer": "oṃ hana vidhvaṃsaya nāśaya āṃ hūṃ phaṭ",
+   "seeds": [
+    "oṃ",
+    "āṃ",
+    "hūṃ",
+    "phaṭ"
+   ]
+  },
+  {
+   "id": "PH12",
+   "line": 3159,
+   "input": "ceṭikā kinnarī proktā bhūtinī tu ratipriyā krodhāstradvayanāmānte bhūtavīryastrikūrcataḥ",
+   "answer": "āṃ hūṃ vajra phaṭ",
+   "seeds": [
+    "āṃ",
+    "hūṃ",
+    "phaṭ"
+   ]
+  },
+  {
+   "id": "PH13",
+   "line": 3164,
+   "input": "tāralajjādvayādastradvayādeva vibhūṣiṇī krodhadvayaṃ tu mantro'yaṃ vibhūṣiṇyā udāhṛtaḥ",
+   "answer": "oṃ vajrajvālena hana hana sarvabhūtān hūṃ phaṭ",
+   "seeds": [
+    "oṃ",
+    "hūṃ",
+    "phaṭ"
+   ]
+  },
+  {
+   "id": "PH14",
+   "line": 3186,
+   "input": "sarvāśāḥ pūrayatyeva sadā devī vibhūṣiṇī dhruvamāyāstradvayataḥ proktā kuṇḍaladhāriṇī trikūrcāstraḥ samākhyātaḥ kuṇḍaladhāriṇīmanuḥ",
+   "answer": "oṃ oṃ hrīṃ hrīṃ phaṭ phaṭ kuṇḍaladhāriṇī hūṃ hūṃ hūṃ phaṭ",
+   "seeds": [
+    "oṃ",
+    "oṃ",
+    "hrīṃ",
+    "hrīṃ",
+    "phaṭ",
+    "phaṭ",
+    "hūṃ",
+    "hūṃ",
+    "hūṃ",
+    "phaṭ"
+   ]
+  },
+  {
+   "id": "PH15",
+   "line": 3199,
+   "input": "krodhadvayāstrayugataḥ sindūrahāriṇīpadam kūrcatrayāstrasaṃproktaḥ sindūrahāriṇīmanuḥ",
+   "answer": "hūṃ hūṃ phaṭ phaṭ sindūrahāriṇī hūṃ hūṃ hūṃ phaṭ",
+   "seeds": [
+    "hūṃ",
+    "hūṃ",
+    "phaṭ",
+    "phaṭ",
+    "hūṃ",
+    "hūṃ",
+    "hūṃ",
+    "phaṭ"
+   ]
+  },
+  {
+   "id": "PH16",
+   "line": 3212,
+   "input": "lajjādvayāstrayugataḥ siṃhinīti padaṃ tataḥ krodhabījatrayājjātaḥ kīrtitaḥ siṃhinīmanuḥ",
+   "answer": "hrīṃ hrīṃ phaṭ phaṭ siṃhinī hūṃ hūṃ hūṃ phaṭ",
+   "seeds": [
+    "hrīṃ",
+    "hrīṃ",
+    "phaṭ",
+    "phaṭ",
+    "hūṃ",
+    "hūṃ",
+    "hūṃ",
+    "phaṭ"
+   ]
+  },
+  {
+   "id": "PH17",
+   "line": 3225,
+   "input": "tārastrimūrtyastrayugād haṃsinī bhūtinī tataḥ trikūrcāstraṃ ca kathito haṃsi manuruttamaḥ",
+   "answer": "oṃ oṃ phaṭ phaṭ haṃsinī bhūtinī hūṃ hūṃ hūṃ phaṭ",
+   "seeds": [
+    "oṃ",
+    "oṃ",
+    "phaṭ",
+    "phaṭ",
+    "hūṃ",
+    "hūṃ",
+    "hūṃ",
+    "phaṭ"
+   ]
+  },
+  {
+   "id": "PH18",
+   "line": 3241,
+   "input": "tadaśeṣavyayābhāvād na dadāti prakupyati tāraṃ krodhāstrayugato naṭītipadamuddharet kūrcatrayodastrānto'yaṃ kathito nartakīmanuḥ",
+   "answer": "oṃ hūṃ hūṃ phaṭ phaṭ naṭī hūṃ hūṃ hūṃ phaṭ",
+   "seeds": [
+    "oṃ",
+    "hūṃ",
+    "hūṃ",
+    "phaṭ",
+    "phaṭ",
+    "hūṃ",
+    "hūṃ",
+    "hūṃ",
+    "phaṭ"
+   ]
+  },
+  {
+   "id": "PH19",
+   "line": 3261,
+   "input": "dine dine naṭī devī sthāyinī bhavati dhruvam tārakūrcadvayaṃ cāstradvayaṃ ceṭī tataḥ param tataḥ krodhadvayaṃ dattvā ceṭīmantrottamo mataḥ",
+   "answer": "oṃ hūṃ hūṃ phaṭ phaṭ ceṭī hūṃ hūṃ",
+   "seeds": [
+    "oṃ",
+    "hūṃ",
+    "hūṃ",
+    "phaṭ",
+    "phaṭ",
+    "hūṃ",
+    "hūṃ"
+   ]
+  },
+  {
+   "id": "PH20",
+   "line": 3274,
+   "input": "tārakūrcāstayugmaṃ tu kāmeśvarībhūtinyataḥ ante krodhadvayaṃ kāmeśvarīmantra udāhṛtaḥ",
+   "answer": "oṃ hūṃ phaṭ phaṭ kāmeśvarī bhūtinyai hūṃ hūṃ",
+   "seeds": [
+    "oṃ",
+    "hūṃ",
+    "phaṭ",
+    "phaṭ",
+    "hūṃ",
+    "hūṃ"
+   ]
+  },
+  {
+   "id": "PH21",
+   "line": 3288,
+   "input": "sarvāśāḥ pūrayatyeva rājyaṃ yacchati niścitam tāraṃ lajjāṃ ca kūrcāstradvayamuktvā ratipriye krodhadvayastrayuk kāmeśvarītantroktavat kriyā",
+   "answer": "oṃ hūṃ phaṭ phaṭ ratipriye hūṃ hūṃ phaṭ",
+   "seeds": [
+    "oṃ",
+    "hūṃ",
+    "phaṭ",
+    "phaṭ",
+    "hūṃ",
+    "hūṃ",
+    "phaṭ"
+   ]
+  },
+  {
+   "id": "PH22",
+   "line": 3298,
+   "input": "divyakāmikahemābhā kumārī divyarūpiṇī",
+   "answer": "hūṃ hūṃ phaṭ phaṭ devi hūṃ hūṃ",
+   "seeds": [
+    "hūṃ",
+    "hūṃ",
+    "phaṭ",
+    "phaṭ",
+    "hūṃ",
+    "hūṃ"
+   ]
+  }
+ ]
+}

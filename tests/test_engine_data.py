@@ -1,0 +1,36 @@
+"""The release dataset loads and the loader explains what is missing."""
+import pytest
+
+from sanskrit_mantra_codes.engine import data, keys as K, gold as Gd
+
+
+def test_tables_load():
+    assert len(data.traditions()) == 99
+    assert len(data.cipher_entries()) == 10682
+    assert len(data.method_keys()) == 37
+    assert len(data.codeword_cribs()) == 73
+    assert data.known_constants()["314159"] == "pi to 6 digits"
+
+
+def test_key_store():
+    vbk = K.tradition_table(82)            # Varṇabījakośa (Tantrābhidhāna)
+    assert vbk and all(isinstance(v, dict) for v in vbk.values())
+    assert len(K.pooled_term_index()) > 1000
+
+
+def test_gold_frozen():
+    g = Gd.gold_v1()
+    assert len(g["items"]) == 144
+    assert {i["set"] for i in g["items"]} == {"A", "B", "C"}
+    assert len(Gd.gold_items(use_errata=True)) == 143       # one item dropped by the errata
+    assert len(Gd.holdout("v3")["split"]["final"]) == 52
+
+
+def test_missing_mw_message(monkeypatch, tmp_path):
+    monkeypatch.setenv("SMC_MW", str(tmp_path))
+    data.mw_headwords_raw.cache_clear()
+    try:
+        with pytest.raises(data.MissingData, match="fetch_mw"):
+            data.mw_headwords_raw()
+    finally:
+        data.mw_headwords_raw.cache_clear()

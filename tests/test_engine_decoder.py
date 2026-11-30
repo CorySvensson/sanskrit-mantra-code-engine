@@ -1,0 +1,48 @@
+"""Benchmark P3 (blind bīja decoder on the frozen gold set) and the holdouts. The numbers are the README's."""
+import pytest
+from conftest import needs_mw
+
+from sanskrit_mantra_codes.engine.bench import p3_decoder as P3, holdout_v2, seq_holdouts
+
+
+@pytest.fixture(scope="module")
+def p3():
+    return P3.evaluate()[0]
+
+
+def r3(x): return round(x, 3)
+
+
+def test_p3_set_a(p3):
+    a, b = p3["A"]["own_excluded"], p3["A"]["own_included"]
+    assert a["n_nonleaky"] == 56
+    assert (r3(a["top1"]), r3(a["top5"])) == (0.393, 0.607)
+    assert (r3(b["top1"]), r3(b["top5"])) == (0.679, 0.821)
+    assert r3(p3["fp_prose"]) == 0.035 and r3(p3["fp_shuffled"]) == 0.476
+
+
+def test_p3_set_b(p3):
+    assert (p3["B"]["n"], p3["B"]["support"], p3["B"]["rank1"]) == (73, 0.781, 0.699)
+
+
+@needs_mw
+def test_p3_set_c(p3):
+    assert [c["ok"] for c in p3["C"]] == [True] * 7
+    assert r3(p3["fp_struct_prose"]) == 0.05
+
+
+def test_p3_gate_fails_as_preregistered(p3):
+    assert p3["gate"]["A_top5_ge_0_70"] is False and p3["gate"]["A_top1_ge_0_50"] is False
+
+
+def test_holdout_v2_letter_channel():
+    r = holdout_v2.evaluate()
+    assert (r["n"], r3(r["top1"]), r3(r["top5"])) == (31, 0.677, 1.0)
+    assert (r3(r["null_top1"]), r3(r["null_top5"])) == (0.019, 0.090)
+
+
+def test_seed_sequence_holdouts():
+    r = seq_holdouts.evaluate()
+    assert (r3(r["v3_final"]["recall"]), r3(r["v3_final"]["precision"]), r["v3_final"]["coded"]) == (0.302, 0.613, 189)
+    assert (r3(r["v5"]["recall"]), r3(r["v5"]["precision"]), r["v5"]["coded"]) == (0.286, 0.656, 140)
+    assert (r3(r["v3_dev"]["recall"]), r3(r["v3_test"]["recall"])) == (0.434, 0.377)

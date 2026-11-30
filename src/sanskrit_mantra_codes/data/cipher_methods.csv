@@ -1,0 +1,38 @@
+id,key,name
+1,mantroddhara,Mantroddhāra
+2,bhutasamkhya,Bhūtasaṃkhyā
+3,bija_compound,Bīja-compound
+4,dhatu,Dhātu
+5,mithuna,Mithuna
+6,atbash,Ātbaś (Sūrya-kalā)
+7,herb_cipher,Varṇauṣadhi
+8,utkilana,Utkīlana / Niṣkīlana (un-sealing)
+9,samputa,Saṃpuṭa (bīja-envelope encasing)
+10,viparita,Viparīta (reversed-order transposition)
+11,katapayadi,Kaṭapayādi
+12,ordinal_position,Ordinal-Position (man_full)
+13,varga_reversal,Varga-Reversal (intra-class pairwise)
+14,positional_grid,Positional-Grid / Coordinate (mātṛkā 5×10)
+18,asva_krama_traversal,Aśva-krama / Knight-walk Hamiltonian Traversal (sub-method of positional_grid)
+19,phonetic_equivalence,Phonetic-equivalence tolerance class
+20,varga_to_ushma_transformation,Varga→Ūṣma Structural Transformation
+21,adhomukha_orientation,Adhomukha-orientation (face-down placement) sub-method
+22,color_element_constraint,Color-class element constraint (pigment/substrate → element-class)
+23,pigment_target_doshic,Pigment-target doṣic cipher (animal-substrate → target-defect class)
+26,bhutalipi,"Bhūtalipi (positional-permutation, 9-group)"
+27,varada_semantic,Varadā Phoneme-Semantic Algebra
+28,varga_element_constraint,Element-Class Varga Constraint (Sva-tantra-tantra varṇa-saṃjñā)
+29,acrostic_extraction,Acrostic / first-letter (ādyakṣara) extraction
+30,vyatyasta_krama,Vyatyasta-krama (positional swap-permutation transposition)
+31,grathana_interleave,Grathana (1:1 interleave)
+32,vidarbha_interleave,Vidarbha (1:2 interleave)
+33,rodhana_enclose,Rodhana (3-point enclosure)
+34,yoga_pallava_affix,Yoga / Pallava (prefix / suffix)
+35,citrabandha_traversal,Citrabandha (figure path-binding)
+36,niyama_constrained_alphabet,Niyama (constrained composition)
+37,cyuta_datta_edit,Cyuta / Datta / Cyutadatta (edit-distance second reading)
+38,aryabhata_alphanumeral,Āryabhaṭa alphabetic numerals
+39,circulant_rotation,Circulant rotation (cyclic-shift Latin-square layout of a mantra)
+40,slesa_multireading,"Śleṣa (one form, several meanings: abhinnapada / bhinnapada)"
+41,dispersal_antaranatara,Dispersal (antarāntarā / kvacit-kvacit): one teaching withheld in place and scattered across chapters
+42,grammar_metalanguage,Grammar metalanguage (Pāṇinian pratyāhāra / guṇa-vṛddhi / savarṇa / tongs-rule letter algebra)

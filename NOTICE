@@ -1,0 +1,13 @@
+sanskrit-mantra-codes
+Copyright 2026 Cory Svensson
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE). The licence covers the code.
+The files under src/sanskrit_mantra_codes/data/ carry their own terms, listed file by file in
+src/sanskrit_mantra_codes/data/LICENSES.md; several are extracted from e-texts published under
+non-commercial licences and keep those conditions.
+
+Third-party data used at run time is NOT bundled and is downloaded by the user:
+- Monier-Williams Sanskrit-English Dictionary, Cologne Digital Sanskrit Dictionaries (CC BY-SA 4.0),
+  via tools/fetch_mw.py.
+- vidyut 0.4.0 and its linguistic data, Ambuda (MIT), via pip and tools/fetch_vidyut_data.py.
+- Digital Corpus of Sanskrit, O. Hellwig (CC BY 4.0), via tools/fetch_dcs.py (benchmarks only).
