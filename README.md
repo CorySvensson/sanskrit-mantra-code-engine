@@ -7,7 +7,7 @@ decoders benchmarked on stated-plaintext gold sets and a composer that writes me
 
 What is in it:
 
-- **The codes.** 99 code tables (10,682 entries) that map code words to letters: the mantroddhāra code words of
+- **The codes.** 99 code tables (10,672 entries) that map code words to letters: the mantroddhāra code words of
   the Tantrābhidhāna, Śāradātilaka, Śrīvidyārṇava, Devīrahasya, Mātṛkārṇanighaṇṭu, Uddhārakośa, Prāṇatoṣiṇī and
   others; element and number tables; a reversed-alphabet table; herb and mineral codes; bīja compounds. Each table names its source
   text, its e-text and that e-text's licence.
@@ -111,7 +111,7 @@ tables (and any table copied from the same book) are removed before its items ar
   gain came from correcting mislabelled gold items (an errata file, applied without editing the frozen set) and
   part from decoder changes made after seeing the misses. Both are disclosed in the gold files. The test
   `test_p3_gate_fails_as_preregistered` keeps this visible.
-- **Shuffled code-word phrases are not a fair null for the bīja channel** (false-positive rate 0.476): any
+- **Shuffled code-word phrases are not a fair null for the bīja channel** (false-positive rate 0.487): any
   arrangement of code words is itself a valid encoding of some letter string, so a "salad" decodes. Prose is the
   fair null (0.035). The pre-registered shuffled-phrase criterion is reported as failed, not redefined.
 - **Seed-sequence decoder: the dev split overfit.** Dev recall 0.434 against final 0.302. Most remaining misses

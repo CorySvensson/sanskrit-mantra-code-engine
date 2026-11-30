@@ -6,14 +6,14 @@ from sanskrit_mantra_codes.engine import data, keys as K, gold as Gd
 
 def test_tables_load():
     assert len(data.traditions()) == 99
-    assert len(data.cipher_entries()) == 10682
+    assert len(data.cipher_entries()) == 10672   # v0.1.1 (CORRECTIONS.md)
     assert len(data.method_keys()) == 37
     assert len(data.codeword_cribs()) == 73
     assert data.known_constants()["314159"] == "pi to 6 digits"
 
 
 def test_key_store():
-    vbk = K.tradition_table(82)            # Varṇabījakośa (Tantrābhidhāna)
+    vbk = K.tradition_table(82)            # the Tantrābhidhāna index (sūcīpatra); called "Varṇabījakośa" in v0.1 by mistake
     assert vbk and all(isinstance(v, dict) for v in vbk.values())
     assert len(K.pooled_term_index()) > 1000
 

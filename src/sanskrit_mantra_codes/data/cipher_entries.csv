@@ -18,25 +18,24 @@ tradition_id,term,letter,confidence,is_variant,source_line
 1,prāṇaḥ,ka,1.0,0,
 1,tejaḥ,kha,1.0,0,
 1,sthirā,ga,1.0,0,
-1,vāryu,gha,1.0,0,
-1,vāyuḥ,ṅa,1.0,0,
-1,prabhā,ca,1.0,0,
-1,jayā,cha,1.0,0,
-1,kam,ja,1.0,0,
-1,abhram,jha,1.0,0,
-1,nādaḥ,ña,1.0,0,
-1,dāvaḥ,ṭa,1.0,0,
-1,kuḥ,ṭha,1.0,0,
-1,pāthaḥ,ḍa,1.0,0,
-1,vyoma,ḍha,1.0,0,
-1,tārakaḥ,ṇa,1.0,0,
-1,śikhī,ta,1.0,0,
-1,gotrā,tha,1.0,0,
-1,toyam,da,1.0,0,
-1,śūnyam,dha,1.0,0,
-1,javā,na,1.0,0,
-1,dutiḥ,pa,1.0,0,
-1,raviḥ,pha,1.0,0,
+1,vār,gha,0.9,0,"Mahīdāsa, Mātṛkānighaṇṭu 56 (M00366 L6444-6445) counted in order, confirmed by the Manoramā on Tantrarāja (1603) for vāyu, nāda, vyoma, gotrā, toya, śūnya; corrected 2026-11-30 (Avalon printed table p. 41 merges vār+dyu)"
+1,vāyuḥ,ca,0.9,0,"Mahīdāsa, Mātṛkānighaṇṭu 56 (M00366 L6444-6445) counted in order, confirmed by the Manoramā on Tantrarāja (1603) for vāyu, nāda, vyoma, gotrā, toya, śūnya; corrected 2026-11-30 (Avalon printed table p. 41 merges vār+dyu)"
+1,prabhā,cha,0.9,0,"Mahīdāsa, Mātṛkānighaṇṭu 56 (M00366 L6444-6445) counted in order, confirmed by the Manoramā on Tantrarāja (1603) for vāyu, nāda, vyoma, gotrā, toya, śūnya; corrected 2026-11-30 (Avalon printed table p. 41 merges vār+dyu)"
+1,jayā,ja,0.9,0,"Mahīdāsa, Mātṛkānighaṇṭu 56 (M00366 L6444-6445) counted in order, confirmed by the Manoramā on Tantrarāja (1603) for vāyu, nāda, vyoma, gotrā, toya, śūnya; corrected 2026-11-30 (Avalon printed table p. 41 merges vār+dyu)"
+1,kam,jha,0.9,0,"Mahīdāsa, Mātṛkānighaṇṭu 56 (M00366 L6444-6445) counted in order, confirmed by the Manoramā on Tantrarāja (1603) for vāyu, nāda, vyoma, gotrā, toya, śūnya; corrected 2026-11-30 (Avalon printed table p. 41 merges vār+dyu)"
+1,abhram,ña,0.9,0,"Mahīdāsa, Mātṛkānighaṇṭu 56 (M00366 L6444-6445) counted in order, confirmed by the Manoramā on Tantrarāja (1603) for vāyu, nāda, vyoma, gotrā, toya, śūnya; corrected 2026-11-30 (Avalon printed table p. 41 merges vār+dyu)"
+1,nādaḥ,ṭa,0.9,0,"Mahīdāsa, Mātṛkānighaṇṭu 56 (M00366 L6444-6445) counted in order, confirmed by the Manoramā on Tantrarāja (1603) for vāyu, nāda, vyoma, gotrā, toya, śūnya; corrected 2026-11-30 (Avalon printed table p. 41 merges vār+dyu)"
+1,dāvaḥ,ṭha,0.9,0,"Mahīdāsa, Mātṛkānighaṇṭu 56 (M00366 L6444-6445) counted in order, confirmed by the Manoramā on Tantrarāja (1603) for vāyu, nāda, vyoma, gotrā, toya, śūnya; corrected 2026-11-30 (Avalon printed table p. 41 merges vār+dyu)"
+1,kuḥ,ḍa,0.9,0,"Mahīdāsa, Mātṛkānighaṇṭu 56 (M00366 L6444-6445) counted in order, confirmed by the Manoramā on Tantrarāja (1603) for vāyu, nāda, vyoma, gotrā, toya, śūnya; corrected 2026-11-30 (Avalon printed table p. 41 merges vār+dyu)"
+1,pāthaḥ,ḍha,0.9,0,"Mahīdāsa, Mātṛkānighaṇṭu 56 (M00366 L6444-6445) counted in order, confirmed by the Manoramā on Tantrarāja (1603) for vāyu, nāda, vyoma, gotrā, toya, śūnya; corrected 2026-11-30 (Avalon printed table p. 41 merges vār+dyu)"
+1,vyoma,ṇa,0.9,0,"Mahīdāsa, Mātṛkānighaṇṭu 56 (M00366 L6444-6445) counted in order, confirmed by the Manoramā on Tantrarāja (1603) for vāyu, nāda, vyoma, gotrā, toya, śūnya; corrected 2026-11-30 (Avalon printed table p. 41 merges vār+dyu)"
+1,rayaḥ,ta,0.6,0,"Mahīdāsa, Mātṛkānighaṇṭu 56 (M00366 L6444-6445) counted in order, confirmed by the Manoramā on Tantrarāja (1603) for vāyu, nāda, vyoma, gotrā, toya, śūnya; corrected 2026-11-30 (Avalon printed table p. 41 merges vār+dyu); READING UNCERTAIN (""vyomato rayaḥ""; Avalon: tārakaḥ)"
+1,śikhī,tha,0.9,0,"Mahīdāsa, Mātṛkānighaṇṭu 56 (M00366 L6444-6445) counted in order, confirmed by the Manoramā on Tantrarāja (1603) for vāyu, nāda, vyoma, gotrā, toya, śūnya; corrected 2026-11-30 (Avalon printed table p. 41 merges vār+dyu)"
+1,gotrā,da,0.9,0,"Mahīdāsa, Mātṛkānighaṇṭu 56 (M00366 L6444-6445) counted in order, confirmed by the Manoramā on Tantrarāja (1603) for vāyu, nāda, vyoma, gotrā, toya, śūnya; corrected 2026-11-30 (Avalon printed table p. 41 merges vār+dyu)"
+1,toyam,dha,0.9,0,"Mahīdāsa, Mātṛkānighaṇṭu 56 (M00366 L6444-6445) counted in order, confirmed by the Manoramā on Tantrarāja (1603) for vāyu, nāda, vyoma, gotrā, toya, śūnya; corrected 2026-11-30 (Avalon printed table p. 41 merges vār+dyu)"
+1,śūnyam,na,0.9,0,"Mahīdāsa, Mātṛkānighaṇṭu 56 (M00366 L6444-6445) counted in order, confirmed by the Manoramā on Tantrarāja (1603) for vāyu, nāda, vyoma, gotrā, toya, śūnya; corrected 2026-11-30 (Avalon printed table p. 41 merges vār+dyu)"
+1,javā,pa,0.9,0,"Mahīdāsa, Mātṛkānighaṇṭu 56 (M00366 L6444-6445) counted in order, confirmed by the Manoramā on Tantrarāja (1603) for vāyu, nāda, vyoma, gotrā, toya, śūnya; corrected 2026-11-30 (Avalon printed table p. 41 merges vār+dyu)"
+1,dutiḥ,pha,0.9,0,"Mahīdāsa, Mātṛkānighaṇṭu 56 (M00366 L6444-6445) counted in order, confirmed by the Manoramā on Tantrarāja (1603) for vāyu, nāda, vyoma, gotrā, toya, śūnya; corrected 2026-11-30 (Avalon printed table p. 41 merges vār+dyu)"
 1,bhūmiḥ,ba,1.0,0,
 1,rasaḥ,bha,1.0,0,
 1,nabhaḥ,ma,1.0,0,
@@ -49,6 +48,7 @@ tradition_id,term,letter,confidence,is_variant,source_line
 1,rut,sa,1.0,0,
 1,haṃsaḥ,ha,1.0,0,
 1,halā,kṣa,1.0,0,
+1,dyuḥ,ṅa,0.9,0,"Mahīdāsa, Mātṛkānighaṇṭu 56 (M00366 L6444-6445) counted in order, confirmed by the Manoramā on Tantrarāja (1603) for vāyu, nāda, vyoma, gotrā, toya, śūnya; corrected 2026-11-30 (Avalon printed table p. 41 merges vār+dyu)"
 2,vāta,a,0.95,0,
 2,agni,i,0.95,0,
 2,dharā,u,0.95,0,
@@ -94,22 +94,22 @@ tradition_id,term,letter,confidence,is_variant,source_line
 3,ṛtadhāma,ṛ,0.9,0,
 3,jvālā,ṝ,0.9,0,
 3,tāraka,ḷ,0.9,0,
-3,dīrghaghona,ḹ,0.9,0,
+3,dīrghaghoṇa,ḹ,0.9,0,AhS 17.8; corrected 2026-11-30 against M00002a
 3,jagadyoni,e,0.9,0,
 3,aiśvarya,ai,0.9,0,
 3,odana,o,0.9,0,
-3,ūrva,au,0.9,0,
-3,sṛṣṭikṛt,ṃ,0.9,0,
+3,aurva,au,0.9,0,AhS 17.10; corrected 2026-11-30 against M00002a
+3,sṛṣṭikṛt,ḥ,0.9,0,"AhS 17.11 (visarga; cf. 17.29, JayS 6.39, LT 25.9); corrected 2026-11-30 against M00002a"
 3,parameśvara,ḥ,0.9,0,
 3,kamala,ka,0.9,0,
 3,kharvadeha,kha,0.9,0,
 3,gadadhvaṃsī,ga,0.9,0,
-3,gharmāśu,gha,0.9,0,
+3,gharmāṃśu,gha,0.9,0,AhS 17.13; corrected 2026-11-30 against M00002a
 3,ekadaṃ,ṅa,0.9,0,
 3,candrāṃśu,ca,0.9,0,
 3,chandaḥpati,cha,0.9,0,
 3,ajita,ja,0.9,0,
-3,iṣa,jha,0.9,0,
+3,jhaṣa,jha,0.9,0,AhS 17.16; corrected 2026-11-30 against M00002a
 3,uttama,ña,0.9,0,
 3,viśvāpyāyakara,ṭa,0.9,0,
 3,dhārādhara,ṭha,0.9,0,
@@ -119,10 +119,10 @@ tradition_id,term,letter,confidence,is_variant,source_line
 3,tālalakṣmā,ta,0.9,0,
 3,dhanvī,tha,0.9,0,
 3,dattāvakāśa,da,0.9,0,
-3,śārṅgadhṛkdhāma,dha,0.9,0,
+3,śārṅgadhṛgdhāman,dha,0.9,0,AhS 17.21 (reading uncertain: one name or śārṅgadhṛk + dhāman); corrected 2026-11-30 against M00002a
 3,nara,na,0.9,0,
 3,padmanābha,pa,0.9,0,
-3,phullanayāna,pha,0.9,0,
+3,phullanayana,pha,0.9,0,AhS 17.22; corrected 2026-11-30 against M00002a
 3,vāmana,ba,0.9,0,
 3,bhallātaka,bha,0.9,0,
 3,mardana,ma,0.9,0,
@@ -135,6 +135,7 @@ tradition_id,term,letter,confidence,is_variant,source_line
 3,amṛta,sa,0.9,0,
 3,prāṇa,ha,0.9,0,
 3,ananteśa,kṣa,0.9,0,
+3,trailokyaiśvaryada,ṃ,0.9,0,AhS 17.11; added 2026-11-30 from M00002a
 4,aprameya,a,0.9,0,
 4,ādideva,ā,0.9,0,
 4,iddha,i,0.9,0,
@@ -145,7 +146,7 @@ tradition_id,term,letter,confidence,is_variant,source_line
 4,prasaraṇa,ṝ,0.9,0,
 4,liṅgātmā,ḷ,0.9,0,
 4,devadatta,ḹ,0.9,0,
-4,tryakṣa,e,0.9,0,
+4,tryaśra,e,0.9,0,AhS 17.9; corrected 2026-11-30 against M00002a
 4,yogī,ai,0.9,0,
 4,otadeva,o,0.9,0,
 4,bhūdhara,au,0.9,0,
@@ -154,7 +155,7 @@ tradition_id,term,letter,confidence,is_variant,source_line
 4,govinda,ga,0.9,0,
 4,tejasvī,gha,0.9,0,
 4,bhūtātmā,ṅa,0.9,0,
-4,calacakrī,ca,0.9,0,
+4,cañcala,ca,0.9,0,AhS 17.14; corrected 2026-11-30 against M00002a
 4,chaladhvaṃsī,cha,0.9,0,
 4,janmahantā,ja,0.9,0,
 4,sāmaga,jha,0.9,0,
@@ -183,6 +184,7 @@ tradition_id,term,letter,confidence,is_variant,source_line
 4,tṛpti,sa,0.9,0,
 4,paramātmā,ha,0.9,0,
 4,vargānta,kṣa,0.9,0,
+4,vyāpin,ṃ,0.9,0,AhS 17.11; added 2026-11-30 from M00002a
 5,vyāpaka,a,0.9,0,
 5,gopana,ā,0.9,0,
 5,rāma,i,0.9,0,
@@ -196,7 +198,7 @@ tradition_id,term,letter,confidence,is_variant,source_line
 5,vigraha,e,0.9,0,
 5,airāvaṇa,ai,0.9,0,
 5,vikramya,o,0.9,0,
-5,oṣadha,au,0.9,0,
+5,auṣadhātmaka,au,0.9,0,AhS 17.10; corrected 2026-11-30 against M00002a
 5,parā prakṛti,ka,0.9,0,
 5,viśvabhāvana,kha,0.9,0,
 5,gadādhara,ga,0.9,0,
@@ -217,7 +219,7 @@ tradition_id,term,letter,confidence,is_variant,source_line
 5,panthā,na,0.9,0,
 5,paścimānana,pa,0.9,0,
 5,śveta,pha,0.9,0,
-5,pūrṇaṅgi,ba,0.9,0,
+5,pūrṇāṅga,ba,0.9,0,AhS 17.23; corrected 2026-11-30 against M00002a
 5,siddhiprada,bha,0.9,0,
 5,pradhāna,ma,0.9,0,
 5,śaṅkha,ya,0.9,0,
@@ -229,6 +231,8 @@ tradition_id,term,letter,confidence,is_variant,source_line
 5,soma,sa,0.9,0,
 5,sūrya,ha,0.9,0,
 5,garuḍa,kṣa,0.9,0,
+5,vyomeśa,ṃ,0.9,0,AhS 17.11; added 2026-11-30 from M00002a
+5,cakrin,ca,0.9,0,AhS 17.14; added 2026-11-30 from M00002a
 6,śrīkaṇṭha,a,0.9,0,
 6,ānanda,ā,0.9,0,
 6,sūkṣmeśa,i,0.9,0,
@@ -5373,7 +5377,6 @@ tradition_id,term,letter,confidence,is_variant,source_line
 82,anugrahaḥ,au,0.8,0,
 82,anugraheśaḥ,au,0.8,0,
 82,anugraheśvaraḥ,au,0.8,0,
-82,anuccāryā,gūṃ nādaḥ,0.8,0,
 82,anunāsaḥ,ña,0.8,0,
 82,anunāsikaḥ,ṅa,0.8,0,
 82,anunāsikaḥ,na,0.8,0,
@@ -5582,7 +5585,6 @@ tradition_id,term,letter,confidence,is_variant,source_line
 82,ekajaḥ,ā,0.8,0,
 82,ekadantaḥ,o,0.8,0,
 82,ekadantāhvayaḥ,ṛ,0.8,0,
-82,ekanetraḥ,,0.8,0,
 82,ekanetraḥ,cha,0.8,0,
 82,ekapādaḥ,ṛ,0.8,0,
 82,ekapādaḥ,cha,0.8,0,
@@ -5926,7 +5928,6 @@ tradition_id,term,letter,confidence,is_variant,source_line
 82,gaṇeśvaraḥ,ga,0.8,0,
 82,gaṇḍaḥ,ḷ,0.8,0,
 82,gaṇḍaḥ,ba,0.8,0,
-82,gaṇḍaḥ,gataḥ (va,0.8,0,
 82,gatiḥ,ṅa,0.8,0,
 82,gadā,ba,0.8,0,
 82,gadī,ka,0.8,0,
@@ -6326,7 +6327,6 @@ tradition_id,term,letter,confidence,is_variant,source_line
 82,trivarṇā,dha,0.8,0,
 82,trivikramaḥ,ṛ,0.8,0,
 82,trivikramaḥ,ṇa,0.8,0,
-82,trivikrāntaḥ,ṛ|41|15\/trivṛt - oṃ,0.8,0,
 82,trivikrāntaḥ,oṃ,0.8,0,
 82,trivedakaḥ,ḷ,0.8,0,
 82,triśikhaḥ,oṃ,0.8,0,
@@ -7047,7 +7047,6 @@ tradition_id,term,letter,confidence,is_variant,source_line
 82,bindumālinī,ī,0.8,0,
 82,bījaṃ,ṃ,0.8,0,
 82,bījaṃ,ṭha,0.8,0,
-82,bījayoniḥ,/,0.8,0,
 82,bījādikarṣiṇī,o,0.8,0,
 82,binduśaktiḥ,oṃ,0.8,0,
 82,bindūttaṃsaḥ,ṅa,0.8,0,
@@ -7237,7 +7236,6 @@ tradition_id,term,letter,confidence,is_variant,source_line
 82,maraṇaṃ,ma,0.8,0,
 82,marīciḥ,gha,0.8,0,
 82,marīciḥ,pa,0.8,0,
-82,marīciḥ,marut_a,0.8,0,
 82,marīciḥ,ā,0.8,0,
 82,marīciḥ,e,0.8,0,
 82,marīciḥ,ai,0.8,0,
@@ -7482,13 +7480,11 @@ tradition_id,term,letter,confidence,is_variant,source_line
 82,raṅkaḥ,la,0.7,1,
 82,raṅgaḥ,ka,0.7,1,
 82,ratipriyaḥ,au,0.8,0,
-82,ratipriyaḥ,ratiḥ ī,0.8,0,
 82,ratipriyaḥ,ī,0.8,0,
 82,ratipriyaḥ,ū,0.8,0,
 82,ratipriyaḥ,ḥ,0.8,0,
 82,ratipriyaḥ,ḍha,0.8,0,
 82,ratipriyaḥ,ṇa,0.8,0,
-82,ratipriyaḥ,svāntaḥ,0.8,0,
 82,ratināthaḥ,o,0.8,0,
 82,ratibījaṃ,krīṃ,0.8,0,
 82,ratnakaḥ,ta,0.8,0,
@@ -7581,7 +7577,6 @@ tradition_id,term,letter,confidence,is_variant,source_line
 82,lajjā,dha,0.8,0,
 82,lajjā,ṣa,0.8,0,
 82,lajjā,hrīṃ,0.8,0,
-82,latiḥ,svāntaḥ -,0.7,1,
 82,lampaṭaḥ,la,0.8,0,
 82,lambaḥ,ṅa,0.8,0,
 82,lambodaraḥ,ṣa,0.8,0,
@@ -7944,7 +7939,6 @@ tradition_id,term,letter,confidence,is_variant,source_line
 82,viṣaṃ,ma,0.8,0,
 82,viṣaghnaḥ,śa,0.7,1,
 82,vibadviṣadamānasaḥ,ḥ,0.8,0,
-82,viṣabījaṃ,praṇa oṃ,0.8,0,
 82,visamamānasaḥ,ḥ,0.7,1,
 82,viṣayaḥ,ṅa,0.8,0,
 82,viṣayaspṛhā,ṅa,0.8,0,
@@ -8261,7 +8255,6 @@ tradition_id,term,letter,confidence,is_variant,source_line
 82,śvetāhvayaḥ,ṅa,0.8,0,
 82,śveteśaḥ,ṣa,0.8,0,
 82,śveteśvaraḥ,ṣa,0.8,0,
-82,ṣaṭ,svaraḥ - ū,0.8,0,
 82,ṣaḍataḥ,sa,0.8,0,
 82,ṣaḍvaktraḥ,u,0.8,0,
 82,ṣaḍākāraḥ,ṣa,0.8,0,
@@ -8329,7 +8322,6 @@ tradition_id,term,letter,confidence,is_variant,source_line
 82,samid,śa,0.8,0,
 82,samudraḥ,ma,0.8,0,
 82,samṛddhiḥ,ṇa,0.8,0,
-82,sambit,ha|51|21\/hrīṃ,0.8,0,
 82,sambhavaḥ,ā,0.8,0,
 82,sammohā,sa,0.8,0,
 82,sarit,pha,0.8,0,
@@ -8650,7 +8642,6 @@ tradition_id,term,letter,confidence,is_variant,source_line
 82,kṣetrapālaḥ,kṣa,0.8,0,
 82,kṣetrapālakaḥ,kṣa,0.8,0,
 82,kṣmā,ū,0.8,0,
-82,atirikta,sūcipatram,0.8,0,
 82,abhraṃ,ña,0.8,0,
 82,ambu,va,0.8,0,
 82,ilā,la,0.8,0,
@@ -8664,7 +8655,6 @@ tradition_id,term,letter,confidence,is_variant,source_line
 82,prāṇaḥ,ka,0.8,0,
 82,bhūḥ,o,0.8,0,
 82,rasā,la,0.8,0,
-82,kādimatatantrokta,varṇasaṃjñoddhāraḥ,0.8,0,
 83,lakṣmī,śrīṃ,0.8,0,
 83,padmā,śrīṃ,0.8,0,
 83,hariṇākṣī,śrīṃ,0.8,0,
