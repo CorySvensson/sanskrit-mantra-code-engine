@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "sanskrit-mantra-codes"
-version = "0.1.0"
+version = "0.1.1"
 description = "Letter codes and concealment methods of Sanskrit mantra literature: executable methods, benchmarked decoders and a metrical verse composer"
 readme = "README.md"
 license = { text = "Apache-2.0" }

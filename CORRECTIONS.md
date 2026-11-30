@@ -2,6 +2,13 @@
 
 Errors found after release are listed here, with what was changed. Reports are welcome (see the README for contact).
 
+## Which code tables have been checked (as of v0.1.1, 2026-12-01)
+
+Checked row by row against the verses or letter sections of their e-text: tables 1, 3-6, 14 (relabelled), 15-17,
+18-72, 81, 92, 98, 99; table 82 identified as an index. Not yet checked row by row, and to be treated as unverified
+until a later release says otherwise: 2 (provenance traced only), 7-13, 73-80, 83-91, 93-97, 100. Each later release
+moves tables from the second list to the first and lists what changed.
+
 ## v0.1.1 (data corrections to v0.1.0)
 
 Found in a source-by-source check of the code tables against their e-texts (scripts and outputs kept with the build).

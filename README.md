@@ -1,6 +1,6 @@
 # sanskrit-mantra-code-engine
 
-Version 0.1.0 (not yet released). Python package: `sanskrit_mantra_codes` (`pip install .`).
+Version 0.1.1 (2026-12-01; corrects the code tables of 0.1.0, see [CORRECTIONS.md](CORRECTIONS.md), which also lists the tables not yet checked row by row). Python package: `sanskrit_mantra_codes` (`pip install .`).
 
 A Python library of the letter codes and concealment methods described in Sanskrit mantra literature, with
 decoders benchmarked on stated-plaintext gold sets and a composer that writes metrical verse carrying a payload.
