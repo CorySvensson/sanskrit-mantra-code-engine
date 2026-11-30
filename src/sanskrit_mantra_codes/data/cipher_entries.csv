@@ -9315,7 +9315,7 @@ tradition_id,term,letter,confidence,is_variant,source_line
 92,naṅgasaṃjñā,o,0.8,0,
 92,āpyāyanī,o,0.8,0,
 92,ūrdhvadanta,o,0.8,0,
-92,alija,o,0.8,0,
+92,ālija,o,0.8,0,
 92,sadyojāta,o,0.8,0,
 92,jvālāmukhī,o,0.8,0,
 92,vāsudeva,o,0.8,0,
@@ -9421,7 +9421,6 @@ tradition_id,term,letter,confidence,is_variant,source_line
 92,mantraśakti,ṅa,0.8,0,
 92,ekaviṃśa,ṅa,0.8,0,
 92,citracārī,ca,0.8,0,
-92,calā,ca,0.8,0,
 92,lakṣmī,ca,0.8,0,
 92,kūrma,ca,0.8,0,
 92,cañcala,ca,0.8,0,
@@ -9596,7 +9595,6 @@ tradition_id,term,letter,confidence,is_variant,source_line
 92,hrādī,na,0.8,0,
 92,kṣamā,na,0.8,0,
 92,vāndī,na,0.8,0,
-92,naraṇa,na,0.8,0,
 92,niṣedhaka,na,0.8,0,
 92,ṣaṭtriṃśa,na,0.8,0,
 92,kālarātri,pa,0.8,0,
@@ -10401,7 +10399,7 @@ tradition_id,term,letter,confidence,is_variant,source_line
 99,bhūdhara,aḥ,0.8,0,22
 99,bhāgyabīja,aḥ,0.8,0,22
 99,bhāvana,aḥ,0.8,0,22
-99,dhraiva,aḥ,0.8,0,22
+99,dhrauva,aḥ,0.8,0,22 [term corrected to the e-text reading 2026-11-30; was dhraiva]
 99,śirobīja,ka,0.8,0,23
 99,mūrdhabīja,ka,0.8,0,23
 99,vāruṇa,ka,0.8,0,23
@@ -10413,7 +10411,7 @@ tradition_id,term,letter,confidence,is_variant,source_line
 99,puṣkara,kha,0.8,0,25
 99,dyaubīja,kha,0.8,0,25
 99,cakravāluka,kha,0.8,0,25
-99,vaiśravaṇabīja,kha,0.8,0,25
+99,vaiṣṭaraśravabīja,kha,0.8,0,25 [term corrected to the e-text reading 2026-11-30; was vaiśravaṇabīja]
 99,śivabīja,ga,0.8,0,26
 99,śambhu,ga,0.8,0,"L1650-1651 (§29 śivabījoddhāra, quoting Kulacūḍāmaṇi: śivabījaṃ ca śaṃbhuś ca śarvaḥ śaṃkara eva ca | gaṃbījāni ca catvāri); audit fixed line ref (was 26 = file header)"
 99,śarva,ga,0.8,0,26
@@ -10611,7 +10609,7 @@ tradition_id,term,letter,confidence,is_variant,source_line
 99,candra,aiṃ,0.8,0,
 99,carmavasana,aiṃ,0.8,0,
 99,vāsanā,aiṃ,0.8,0,
-99,cārvāṅgī,aiṃ,0.8,0,
+99,cārvaṅgī,aiṃ,0.8,0,[term corrected to the e-text reading 2026-11-30; was cārvāṅgī]
 99,carmāṇa,aiṃ,0.8,0,
 99,śakti,sauḥ,0.8,0,
 99,śarma,sauḥ,0.8,0,
