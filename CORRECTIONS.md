@@ -79,14 +79,17 @@ Found in a source-by-source check of the code tables against their e-texts (scri
   - Uncertain rows (confidence 0.5): where a list has fewer or more names than letters (Śrīvidyārṇava 42, 44, 46,
     52, 61, 67 and those noted above), where two recensions differ (95, 96), or where the e-text reading is unclear.
   - Effect on the benchmarks (same items, same thresholds): gold set A with the item's own tables excluded is
-    unchanged (top-1 0.357, top-5 0.589); with them included top-1 0.661, top-5 0.768; set B support 0.808, rank-1
-    0.726 (was 0.781, 0.699); holdout v2 letter channel top-1 0.710 (was 0.677); prose false-positive rate 0.035.
+    unchanged (top-1 0.357, top-5 0.589); with them included top-1 0.661, top-5 0.768; set B (now 72 items) support 0.833, rank-1
+    0.736 (was 73 items, 0.781, 0.699); holdout v2 letter channel top-1 0.710 (was 0.677); prose false-positive rate 0.035.
     Tables: 99 -> 94; entries 10,682 (v0.1.0) -> 10,353.
 - **Inline keys (the fifteen letter tables stated inside single texts), re-read 2026-12-01**: Kubjikāmata 21 (key
   576): the ga row listed the yoginīs of gha (21.27-28); corrected to those of ga (21.25-26). Kubjikāmata 25.226 (key
   572): pala, not palala. Kubjikāmata 17.94-109 (key 570): eight rows whose letter follows from the order rather than
   a stated pairing now have `verified` = 0. Saṅgītaratnākara 1.3.6 (key 1252): the pairing is stated; `verified` = 1.
   The other keys were confirmed row by row against their verses.
+- **Stated code words (codeword_cribs.csv), re-read 2026-12-01**: 71 of 73 confirmed in the commentary passages;
+  bhūmi = va corrected to ba (the commentary writes va for ba: the seed is blūṃ, and it glosses bhūmi = ba elsewhere);
+  vāta = o withheld (inferred from a decoded syllable, never stated). Gold set B therefore has 72 items.
 - **Documentation**: LICENSES.md said every code-table row carries its e-text line; most rows do not, and table 99's
   numbers are verse numbers. Now described exactly.
 - **Effect on the benchmarks**: with the corrected tables the decoder scores a little lower on gold set A: top-1

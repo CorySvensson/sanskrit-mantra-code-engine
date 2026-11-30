@@ -22,7 +22,7 @@ def test_p3_set_a(p3):
 
 
 def test_p3_set_b(p3):
-    assert (p3["B"]["n"], p3["B"]["support"], p3["B"]["rank1"]) == (73, 0.808, 0.726)   # v0.1.1 (v0.1.0: 0.781, 0.699)
+    assert (p3["B"]["n"], p3["B"]["support"], p3["B"]["rank1"]) == (72, 0.833, 0.736)   # v0.1.1 (v0.1.0: 73 items, 0.781, 0.699)
 
 
 @needs_mw

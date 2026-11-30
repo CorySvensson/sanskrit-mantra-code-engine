@@ -90,7 +90,7 @@ tables (and any table copied from the same book) are removed before its items ar
 | method chains: one substitution method followed by up to 3 structural methods, decoded right to left | 500 / 500 | exactness test | `test_engine_methods.py::test_chains` |
 | P3 blind bīja decoder, gold set A (56 stated derivations, own excluded) | top-1 0.357, top-5 0.589 (v0.1.0: 0.393, 0.607, before the table corrections) | prose false-positive rate 0.035 at the prose-calibrated threshold (v0.1.0: 0.035) | `test_engine_decoder.py::test_p3_set_a` |
 | P3, same items, own tables included | top-1 0.661, top-5 0.768 (v0.1.0: 0.821) | | `::test_p3_set_a` |
-| P3 set B: 73 code words whose letter the text states (own source excluded) | support 0.808, rank-1 0.726 (v0.1.0: 0.781, 0.699) | | `::test_p3_set_b` |
+| P3 set B: 72 code words whose letter the text states (own source excluded) | support 0.833, rank-1 0.736 (v0.1.0, 73 items: 0.781, 0.699) | | `::test_p3_set_b` |
 | P3 set C: 7 structural cases with printed plaintext, method unnamed | 7 / 7 | structural false-positive rate 0.05 on prose | `::test_p3_set_c` (needs MW) |
 | letter channel, holdout v2 (31 Prāṇatoṣiṇī letter-name blocks, frozen before tuning) | top-1 0.710, top-5 1.000 (v0.1.0: 0.677) | names shuffled across blocks: top-1 0.026, top-5 0.084 | `::test_holdout_v2_letter_channel` |
 | seed-sequence decoder, Merutantra editor's brackets, final split (52 never-inspected items, 189 coded seeds) | recall 0.302, precision 0.613 | | `::test_seed_sequence_holdouts` |

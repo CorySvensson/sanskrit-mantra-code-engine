@@ -8,7 +8,7 @@ def test_tables_load():
     assert len(data.traditions()) == 94   # v0.1.1: tables 75-79 (placeholder labels) withheld
     assert len(data.cipher_entries()) == 10353   # v0.1.1 (CORRECTIONS.md)
     assert len(data.method_keys()) == 37
-    assert len(data.codeword_cribs()) == 73
+    assert len(data.codeword_cribs()) == 72   # v0.1.1: one inferred row withheld
     assert data.known_constants()["314159"] == "pi to 6 digits"
 
 
