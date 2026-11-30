@@ -948,7 +948,7 @@ tradition_id,term,letter,confidence,is_variant,source_line
 18,śveta,ṣa,0.85,0,
 18,bhṛgu,sa,0.85,0,
 18,nakulī,ha,0.85,0,
-18,śiva,ha,0.85,1,
+18,śiva,ḻa,0.85,1,"Śrīvidyārṇava 3.19-20 (M00217): nakulī ha, śiva ḻa, saṃvartaka kṣa; corrected 2026-11-30 (was ha)"
 18,samvartaka,kṣa,0.85,0,
 18,saumeśa,ṭa,0.9,0,
 19,keśava,a,0.85,0,
@@ -1000,7 +1000,7 @@ tradition_id,term,letter,confidence,is_variant,source_line
 19,vṛṣabha,ṣa,0.85,0,
 19,haṃsa,sa,0.85,0,
 19,varāha,ha,0.85,0,
-19,vimala,ḷa,0.85,0,
+19,vimala,ḻa,0.85,0,
 19,nṛsiṃha,kṣa,0.85,0,
 20,kālī,a,0.85,0,"hand rebuild: Śrīvidyārṇava kālīmātṛkā 3-1..3-8 (L4079-4100): 16 (tathogrograprabhā = ugrā + ugraprabhā) + 34, reading 'mahadādyā bhairavī ca proktā sā siṃhabhairavī' as ONE goddess (proktā sā = she is called): LOWER CONFIDENCE after bhairavī (35 if two); backup"
 20,kapālinī,ā,0.85,0,"hand rebuild: Śrīvidyārṇava kālīmātṛkā 3-1..3-8 (L4079-4100): 16 (tathogrograprabhā = ugrā + ugraprabhā) + 34, reading 'mahadādyā bhairavī ca proktā sā siṃhabhairavī' as ONE goddess (proktā sā = she is called): LOWER CONFIDENCE after bhairavī (35 if two); backup"
@@ -1813,95 +1813,107 @@ tradition_id,term,letter,confidence,is_variant,source_line
 35,sarasvatī,sa,0.95,0,"hand rebuild: Śrīvidyārṇava yoginīmātṛkā 3-1..3-7 (L3932-3951): a full ACROSTIC (each name begins with its letter), 16 + 34; amṛtākarṣiṇī = amṛtā + ākarṣiṇī; backup"
 35,haṃsavatī,ha,0.95,0,"hand rebuild: Śrīvidyārṇava yoginīmātṛkā 3-1..3-7 (L3932-3951): a full ACROSTIC (each name begins with its letter), 16 + 34; amṛtākarṣiṇī = amṛtā + ākarṣiṇī; backup"
 35,kṣamāvatī,kṣa,0.95,0,"hand rebuild: Śrīvidyārṇava yoginīmātṛkā 3-1..3-7 (L3932-3951): a full ACROSTIC (each name begins with its letter), 16 + 34; amṛtākarṣiṇī = amṛtā + ākarṣiṇī; backup"
-36,raviḥ,a,0.8,0,
-36,prabhākaraḥ,ā,0.8,0,
-36,bhāsvān,i,0.8,0,
-36,dyumaṇiḥ,ī,0.8,0,
-36,pūṣaṇaḥ,u,0.8,0,
-36,bhagaḥ,ū,0.8,0,
-36,ādityaḥ,ṛ,0.8,0,
-36,arkaḥ,ṝ,0.8,0,
-36,vedamūrtiḥ,ḷ,0.8,0,
-36,karmasākṣī,ḹ,0.8,0,
-36,divākaraḥ,e,0.8,0,
-36,uṣṇaraśmiḥ,ai,0.8,0,
-36,dvādaśātmā,o,0.8,0,
-36,vibhākaraḥ,au,0.8,0,
-36,sūraḥ,ka,0.8,0,
-36,sūryaḥ,kha,0.8,0,
-36,vibhāvasuḥ,ga,0.8,0,
-36,ahaskaraḥ,gha,0.8,0,
-36,aruṇaḥ,ṅa,0.8,0,
-36,vradhnaḥ,ca,0.8,0,
-36,saptaturaṅgamaḥ,cha,0.8,0,
-36,haridaśvaḥ,ja,0.8,0,
-36,grahādhīśaḥ,jha,0.8,0,
-36,mārtaṇḍaḥ,ña,0.8,0,
-36,bhānuḥ,ṭa,0.8,0,
-36,avyayaḥ,ṭha,0.8,0,
-36,vikartanaḥ,ḍa,0.8,0,
-36,sahasrāṃśuḥ,ḍha,0.8,0,
-36,mihiraḥ,ṇa,0.8,0,
-36,jagannētraḥ,ta,0.8,0,
-36,taraṇiḥ,tha,0.8,0,
-36,padminīpriyaḥ,da,0.8,0,
-36,caṇḍāṃśuḥ,dha,0.8,0,
-36,piṅgalaḥ,na,0.8,0,
-36,daṇḍaḥ,pa,0.8,0,
-36,gabhastī,pha,0.8,0,
-36,ghṛṇiḥ,ba,0.8,0,
-36,aṃśumān,bha,0.8,0,
-36,pradyotanaḥ,ma,0.8,0,
-36,jagaccakṣuḥ,ya,0.8,0,
-36,tapanaḥ,ra,0.8,0,
-36,lokabāndhavaḥ,la,0.8,0,
-36,tamopahantā,śa,0.8,0,
-36,trayīmūrtiḥ,ṣa,0.8,0,
-37,vidyā,a,0.8,0,
-37,puṣṭiḥ,ā,0.8,0,
-37,prajñā,i,0.8,0,
-37,sinīvālī,ī,0.8,0,
-37,kuhūḥ,u,0.8,0,
-37,rudravīryā,ū,0.8,0,
-37,nandā,ṛ,0.8,0,
-37,poṣaṇī,ṝ,0.8,0,
-37,ṛddhidā,ḷ,0.8,0,
-37,śubhā,ḹ,0.8,0,
-37,kālarātriḥ,e,0.8,0,
-37,mahārātriḥ,ai,0.8,0,
-37,bhadrakālī,o,0.8,0,
-37,kapālinī,au,0.8,0,
-37,vikṛtiḥ,aṃ,0.8,0,
-37,daṇḍamuṇḍinī,aḥ,0.8,0,
-37,sendukhaṇḍā,ka,0.8,0,
-37,śikhaṇḍinī,kha,0.8,0,
-37,niśumbhaśumbhamathanī,ga,0.8,0,
-37,mahiṣāsuramardinī,gha,0.8,0,
-37,indrāṇī,ṅa,0.8,0,
-37,śaṅkarārdhaśarīriṇī,ca,0.8,0,
-37,nārī,cha,0.8,0,
-37,nārāyaṇī,ja,0.8,0,
-37,triśūlinī,jha,0.8,0,
-37,pālinī,ña,0.8,0,
-37,ambikā,ṭa,0.8,0,
-37,hāriṇī,ṭha,0.8,0,
-37,samṛddhiḥ,ḍa,0.8,0,
-37,vṛddhiḥ,ḍha,0.8,0,
-37,piṅgalākṣī,ṇa,0.8,0,
-37,viśālākṣī,ta,0.8,0,
-37,māyā,tha,0.8,0,
-37,saṃjñā,da,0.8,0,
-37,vasundharā,dha,0.8,0,
-37,svāhā,pa,0.8,0,
-37,sudhā,pha,0.8,0,
-37,bhikṣā,ba,0.8,0,
-37,devakī,bha,0.8,0,
-37,kamalāsanā,ma,0.8,0,
-37,trilokadhātrī,ya,0.8,0,
-37,sāvitrī,ra,0.8,0,
-37,tridaśeśvarī,la,0.8,0,
-37,surūpā,va,0.8,0,
-37,bahurūpā,śa,0.8,0,
+36,ravi,a,0.9,0,"Śrīvidyārṇava 3.42-47 (M00217 L3776-3790): 16 vowel forms then 35 consonant forms in order; e-text ""mitro'yaṃmoṣṇaraśmiśca"" read mitro'ryamoṣṇaraśmiśca; rebuilt 2026-11-30"
+36,prabhākara,ā,0.9,0,"Śrīvidyārṇava 3.42-47 (M00217 L3776-3790): 16 vowel forms then 35 consonant forms in order; e-text ""mitro'yaṃmoṣṇaraśmiśca"" read mitro'ryamoṣṇaraśmiśca; rebuilt 2026-11-30"
+36,bhāsvat,i,0.9,0,"Śrīvidyārṇava 3.42-47 (M00217 L3776-3790): 16 vowel forms then 35 consonant forms in order; e-text ""mitro'yaṃmoṣṇaraśmiśca"" read mitro'ryamoṣṇaraśmiśca; rebuilt 2026-11-30"
+36,dyumaṇi,ī,0.9,0,"Śrīvidyārṇava 3.42-47 (M00217 L3776-3790): 16 vowel forms then 35 consonant forms in order; e-text ""mitro'yaṃmoṣṇaraśmiśca"" read mitro'ryamoṣṇaraśmiśca; rebuilt 2026-11-30"
+36,pūṣaṇa,u,0.9,0,"Śrīvidyārṇava 3.42-47 (M00217 L3776-3790): 16 vowel forms then 35 consonant forms in order; e-text ""mitro'yaṃmoṣṇaraśmiśca"" read mitro'ryamoṣṇaraśmiśca; rebuilt 2026-11-30"
+36,bhaga,ū,0.9,0,"Śrīvidyārṇava 3.42-47 (M00217 L3776-3790): 16 vowel forms then 35 consonant forms in order; e-text ""mitro'yaṃmoṣṇaraśmiśca"" read mitro'ryamoṣṇaraśmiśca; rebuilt 2026-11-30"
+36,āditya,ṛ,0.9,0,"Śrīvidyārṇava 3.42-47 (M00217 L3776-3790): 16 vowel forms then 35 consonant forms in order; e-text ""mitro'yaṃmoṣṇaraśmiśca"" read mitro'ryamoṣṇaraśmiśca; rebuilt 2026-11-30"
+36,arka,ṝ,0.9,0,"Śrīvidyārṇava 3.42-47 (M00217 L3776-3790): 16 vowel forms then 35 consonant forms in order; e-text ""mitro'yaṃmoṣṇaraśmiśca"" read mitro'ryamoṣṇaraśmiśca; rebuilt 2026-11-30"
+36,vedamūrti,ḷ,0.9,0,"Śrīvidyārṇava 3.42-47 (M00217 L3776-3790): 16 vowel forms then 35 consonant forms in order; e-text ""mitro'yaṃmoṣṇaraśmiśca"" read mitro'ryamoṣṇaraśmiśca; rebuilt 2026-11-30"
+36,karmasākṣin,ḹ,0.9,0,"Śrīvidyārṇava 3.42-47 (M00217 L3776-3790): 16 vowel forms then 35 consonant forms in order; e-text ""mitro'yaṃmoṣṇaraśmiśca"" read mitro'ryamoṣṇaraśmiśca; rebuilt 2026-11-30"
+36,divākara,e,0.9,0,"Śrīvidyārṇava 3.42-47 (M00217 L3776-3790): 16 vowel forms then 35 consonant forms in order; e-text ""mitro'yaṃmoṣṇaraśmiśca"" read mitro'ryamoṣṇaraśmiśca; rebuilt 2026-11-30"
+36,mitra,ai,0.9,0,"Śrīvidyārṇava 3.42-47 (M00217 L3776-3790): 16 vowel forms then 35 consonant forms in order; e-text ""mitro'yaṃmoṣṇaraśmiśca"" read mitro'ryamoṣṇaraśmiśca; rebuilt 2026-11-30"
+36,aryaman,o,0.9,0,"Śrīvidyārṇava 3.42-47 (M00217 L3776-3790): 16 vowel forms then 35 consonant forms in order; e-text ""mitro'yaṃmoṣṇaraśmiśca"" read mitro'ryamoṣṇaraśmiśca; rebuilt 2026-11-30"
+36,uṣṇaraśmi,au,0.9,0,"Śrīvidyārṇava 3.42-47 (M00217 L3776-3790): 16 vowel forms then 35 consonant forms in order; e-text ""mitro'yaṃmoṣṇaraśmiśca"" read mitro'ryamoṣṇaraśmiśca; rebuilt 2026-11-30"
+36,dvādaśātman,aṃ,0.9,0,"Śrīvidyārṇava 3.42-47 (M00217 L3776-3790): 16 vowel forms then 35 consonant forms in order; e-text ""mitro'yaṃmoṣṇaraśmiśca"" read mitro'ryamoṣṇaraśmiśca; rebuilt 2026-11-30"
+36,vibhākara,aḥ,0.9,0,"Śrīvidyārṇava 3.42-47 (M00217 L3776-3790): 16 vowel forms then 35 consonant forms in order; e-text ""mitro'yaṃmoṣṇaraśmiśca"" read mitro'ryamoṣṇaraśmiśca; rebuilt 2026-11-30"
+36,sūra,ka,0.9,0,"Śrīvidyārṇava 3.42-47 (M00217 L3776-3790): 16 vowel forms then 35 consonant forms in order; e-text ""mitro'yaṃmoṣṇaraśmiśca"" read mitro'ryamoṣṇaraśmiśca; rebuilt 2026-11-30"
+36,sūrya,kha,0.9,0,"Śrīvidyārṇava 3.42-47 (M00217 L3776-3790): 16 vowel forms then 35 consonant forms in order; e-text ""mitro'yaṃmoṣṇaraśmiśca"" read mitro'ryamoṣṇaraśmiśca; rebuilt 2026-11-30"
+36,vibhāvasu,ga,0.9,0,"Śrīvidyārṇava 3.42-47 (M00217 L3776-3790): 16 vowel forms then 35 consonant forms in order; e-text ""mitro'yaṃmoṣṇaraśmiśca"" read mitro'ryamoṣṇaraśmiśca; rebuilt 2026-11-30"
+36,ahaskara,gha,0.9,0,"Śrīvidyārṇava 3.42-47 (M00217 L3776-3790): 16 vowel forms then 35 consonant forms in order; e-text ""mitro'yaṃmoṣṇaraśmiśca"" read mitro'ryamoṣṇaraśmiśca; rebuilt 2026-11-30"
+36,aruṇa,ṅa,0.9,0,"Śrīvidyārṇava 3.42-47 (M00217 L3776-3790): 16 vowel forms then 35 consonant forms in order; e-text ""mitro'yaṃmoṣṇaraśmiśca"" read mitro'ryamoṣṇaraśmiśca; rebuilt 2026-11-30"
+36,vradhna,ca,0.9,0,"Śrīvidyārṇava 3.42-47 (M00217 L3776-3790): 16 vowel forms then 35 consonant forms in order; e-text ""mitro'yaṃmoṣṇaraśmiśca"" read mitro'ryamoṣṇaraśmiśca; rebuilt 2026-11-30"
+36,bhāsvat,cha,0.9,0,"Śrīvidyārṇava 3.42-47 (M00217 L3776-3790): 16 vowel forms then 35 consonant forms in order; e-text ""mitro'yaṃmoṣṇaraśmiśca"" read mitro'ryamoṣṇaraśmiśca; rebuilt 2026-11-30"
+36,saptaturaṅgama,ja,0.9,0,"Śrīvidyārṇava 3.42-47 (M00217 L3776-3790): 16 vowel forms then 35 consonant forms in order; e-text ""mitro'yaṃmoṣṇaraśmiśca"" read mitro'ryamoṣṇaraśmiśca; rebuilt 2026-11-30"
+36,haridaśva,jha,0.9,0,"Śrīvidyārṇava 3.42-47 (M00217 L3776-3790): 16 vowel forms then 35 consonant forms in order; e-text ""mitro'yaṃmoṣṇaraśmiśca"" read mitro'ryamoṣṇaraśmiśca; rebuilt 2026-11-30"
+36,grahādhīśa,ña,0.9,0,"Śrīvidyārṇava 3.42-47 (M00217 L3776-3790): 16 vowel forms then 35 consonant forms in order; e-text ""mitro'yaṃmoṣṇaraśmiśca"" read mitro'ryamoṣṇaraśmiśca; rebuilt 2026-11-30"
+36,mārtaṇḍa,ṭa,0.9,0,"Śrīvidyārṇava 3.42-47 (M00217 L3776-3790): 16 vowel forms then 35 consonant forms in order; e-text ""mitro'yaṃmoṣṇaraśmiśca"" read mitro'ryamoṣṇaraśmiśca; rebuilt 2026-11-30"
+36,bhānu,ṭha,0.9,0,"Śrīvidyārṇava 3.42-47 (M00217 L3776-3790): 16 vowel forms then 35 consonant forms in order; e-text ""mitro'yaṃmoṣṇaraśmiśca"" read mitro'ryamoṣṇaraśmiśca; rebuilt 2026-11-30"
+36,avyaya,ḍa,0.9,0,"Śrīvidyārṇava 3.42-47 (M00217 L3776-3790): 16 vowel forms then 35 consonant forms in order; e-text ""mitro'yaṃmoṣṇaraśmiśca"" read mitro'ryamoṣṇaraśmiśca; rebuilt 2026-11-30"
+36,vikartana,ḍha,0.9,0,"Śrīvidyārṇava 3.42-47 (M00217 L3776-3790): 16 vowel forms then 35 consonant forms in order; e-text ""mitro'yaṃmoṣṇaraśmiśca"" read mitro'ryamoṣṇaraśmiśca; rebuilt 2026-11-30"
+36,sahasrāṃśu,ṇa,0.9,0,"Śrīvidyārṇava 3.42-47 (M00217 L3776-3790): 16 vowel forms then 35 consonant forms in order; e-text ""mitro'yaṃmoṣṇaraśmiśca"" read mitro'ryamoṣṇaraśmiśca; rebuilt 2026-11-30"
+36,mihira,ta,0.9,0,"Śrīvidyārṇava 3.42-47 (M00217 L3776-3790): 16 vowel forms then 35 consonant forms in order; e-text ""mitro'yaṃmoṣṇaraśmiśca"" read mitro'ryamoṣṇaraśmiśca; rebuilt 2026-11-30"
+36,mitra,tha,0.9,0,"Śrīvidyārṇava 3.42-47 (M00217 L3776-3790): 16 vowel forms then 35 consonant forms in order; e-text ""mitro'yaṃmoṣṇaraśmiśca"" read mitro'ryamoṣṇaraśmiśca; rebuilt 2026-11-30"
+36,māṭhara,da,0.9,0,"Śrīvidyārṇava 3.42-47 (M00217 L3776-3790): 16 vowel forms then 35 consonant forms in order; e-text ""mitro'yaṃmoṣṇaraśmiśca"" read mitro'ryamoṣṇaraśmiśca; rebuilt 2026-11-30"
+36,karmasākṣin,dha,0.9,0,"Śrīvidyārṇava 3.42-47 (M00217 L3776-3790): 16 vowel forms then 35 consonant forms in order; e-text ""mitro'yaṃmoṣṇaraśmiśca"" read mitro'ryamoṣṇaraśmiśca; rebuilt 2026-11-30"
+36,jagannetra,na,0.9,0,"Śrīvidyārṇava 3.42-47 (M00217 L3776-3790): 16 vowel forms then 35 consonant forms in order; e-text ""mitro'yaṃmoṣṇaraśmiśca"" read mitro'ryamoṣṇaraśmiśca; rebuilt 2026-11-30"
+36,taraṇi,pa,0.9,0,"Śrīvidyārṇava 3.42-47 (M00217 L3776-3790): 16 vowel forms then 35 consonant forms in order; e-text ""mitro'yaṃmoṣṇaraśmiśca"" read mitro'ryamoṣṇaraśmiśca; rebuilt 2026-11-30"
+36,padminīpriya,pha,0.9,0,"Śrīvidyārṇava 3.42-47 (M00217 L3776-3790): 16 vowel forms then 35 consonant forms in order; e-text ""mitro'yaṃmoṣṇaraśmiśca"" read mitro'ryamoṣṇaraśmiśca; rebuilt 2026-11-30"
+36,caṇḍāṃśu,ba,0.9,0,"Śrīvidyārṇava 3.42-47 (M00217 L3776-3790): 16 vowel forms then 35 consonant forms in order; e-text ""mitro'yaṃmoṣṇaraśmiśca"" read mitro'ryamoṣṇaraśmiśca; rebuilt 2026-11-30"
+36,piṅgala,bha,0.9,0,"Śrīvidyārṇava 3.42-47 (M00217 L3776-3790): 16 vowel forms then 35 consonant forms in order; e-text ""mitro'yaṃmoṣṇaraśmiśca"" read mitro'ryamoṣṇaraśmiśca; rebuilt 2026-11-30"
+36,daṇḍa,ma,0.9,0,"Śrīvidyārṇava 3.42-47 (M00217 L3776-3790): 16 vowel forms then 35 consonant forms in order; e-text ""mitro'yaṃmoṣṇaraśmiśca"" read mitro'ryamoṣṇaraśmiśca; rebuilt 2026-11-30"
+36,gabhastin,ya,0.9,0,"Śrīvidyārṇava 3.42-47 (M00217 L3776-3790): 16 vowel forms then 35 consonant forms in order; e-text ""mitro'yaṃmoṣṇaraśmiśca"" read mitro'ryamoṣṇaraśmiśca; rebuilt 2026-11-30"
+36,ghṛṇi,ra,0.9,0,"Śrīvidyārṇava 3.42-47 (M00217 L3776-3790): 16 vowel forms then 35 consonant forms in order; e-text ""mitro'yaṃmoṣṇaraśmiśca"" read mitro'ryamoṣṇaraśmiśca; rebuilt 2026-11-30"
+36,aṃśumat,la,0.9,0,"Śrīvidyārṇava 3.42-47 (M00217 L3776-3790): 16 vowel forms then 35 consonant forms in order; e-text ""mitro'yaṃmoṣṇaraśmiśca"" read mitro'ryamoṣṇaraśmiśca; rebuilt 2026-11-30"
+36,pradyotana,va,0.9,0,"Śrīvidyārṇava 3.42-47 (M00217 L3776-3790): 16 vowel forms then 35 consonant forms in order; e-text ""mitro'yaṃmoṣṇaraśmiśca"" read mitro'ryamoṣṇaraśmiśca; rebuilt 2026-11-30"
+36,jagaccakṣus,śa,0.9,0,"Śrīvidyārṇava 3.42-47 (M00217 L3776-3790): 16 vowel forms then 35 consonant forms in order; e-text ""mitro'yaṃmoṣṇaraśmiśca"" read mitro'ryamoṣṇaraśmiśca; rebuilt 2026-11-30"
+36,tapana,ṣa,0.9,0,"Śrīvidyārṇava 3.42-47 (M00217 L3776-3790): 16 vowel forms then 35 consonant forms in order; e-text ""mitro'yaṃmoṣṇaraśmiśca"" read mitro'ryamoṣṇaraśmiśca; rebuilt 2026-11-30"
+36,lokabāndhava,sa,0.9,0,"Śrīvidyārṇava 3.42-47 (M00217 L3776-3790): 16 vowel forms then 35 consonant forms in order; e-text ""mitro'yaṃmoṣṇaraśmiśca"" read mitro'ryamoṣṇaraśmiśca; rebuilt 2026-11-30"
+36,haṃsa,ha,0.9,0,"Śrīvidyārṇava 3.42-47 (M00217 L3776-3790): 16 vowel forms then 35 consonant forms in order; e-text ""mitro'yaṃmoṣṇaraśmiśca"" read mitro'ryamoṣṇaraśmiśca; rebuilt 2026-11-30"
+36,tamopahantṛ,ḻa,0.9,0,"Śrīvidyārṇava 3.42-47 (M00217 L3776-3790): 16 vowel forms then 35 consonant forms in order; e-text ""mitro'yaṃmoṣṇaraśmiśca"" read mitro'ryamoṣṇaraśmiśca; rebuilt 2026-11-30"
+36,trayīmūrti,kṣa,0.9,0,"Śrīvidyārṇava 3.42-47 (M00217 L3776-3790): 16 vowel forms then 35 consonant forms in order; e-text ""mitro'yaṃmoṣṇaraśmiśca"" read mitro'ryamoṣṇaraśmiśca; rebuilt 2026-11-30"
+37,vidyā,a,0.9,0,"Śrīvidyārṇava 3.48-53 (M00217 L3794-3810): 16 vowel powers + 34 consonant powers = the stated fifty (pañcāśac chaktayo raveḥ); e-text ""vidyāhopuṣṭayaḥ"" read as vidyā-hrī-puṣṭayaḥ (hrī uncertain); rebuilt 2026-11-30"
+37,hrī,ā,0.6,0,"Śrīvidyārṇava 3.48-53 (M00217 L3794-3810): 16 vowel powers + 34 consonant powers = the stated fifty (pañcāśac chaktayo raveḥ); e-text ""vidyāhopuṣṭayaḥ"" read as vidyā-hrī-puṣṭayaḥ (hrī uncertain); rebuilt 2026-11-30"
+37,puṣṭi,i,0.9,0,"Śrīvidyārṇava 3.48-53 (M00217 L3794-3810): 16 vowel powers + 34 consonant powers = the stated fifty (pañcāśac chaktayo raveḥ); e-text ""vidyāhopuṣṭayaḥ"" read as vidyā-hrī-puṣṭayaḥ (hrī uncertain); rebuilt 2026-11-30"
+37,prajñā,ī,0.9,0,"Śrīvidyārṇava 3.48-53 (M00217 L3794-3810): 16 vowel powers + 34 consonant powers = the stated fifty (pañcāśac chaktayo raveḥ); e-text ""vidyāhopuṣṭayaḥ"" read as vidyā-hrī-puṣṭayaḥ (hrī uncertain); rebuilt 2026-11-30"
+37,sinīvālī,u,0.9,0,"Śrīvidyārṇava 3.48-53 (M00217 L3794-3810): 16 vowel powers + 34 consonant powers = the stated fifty (pañcāśac chaktayo raveḥ); e-text ""vidyāhopuṣṭayaḥ"" read as vidyā-hrī-puṣṭayaḥ (hrī uncertain); rebuilt 2026-11-30"
+37,kuhū,ū,0.9,0,"Śrīvidyārṇava 3.48-53 (M00217 L3794-3810): 16 vowel powers + 34 consonant powers = the stated fifty (pañcāśac chaktayo raveḥ); e-text ""vidyāhopuṣṭayaḥ"" read as vidyā-hrī-puṣṭayaḥ (hrī uncertain); rebuilt 2026-11-30"
+37,rudravīryā,ṛ,0.9,0,"Śrīvidyārṇava 3.48-53 (M00217 L3794-3810): 16 vowel powers + 34 consonant powers = the stated fifty (pañcāśac chaktayo raveḥ); e-text ""vidyāhopuṣṭayaḥ"" read as vidyā-hrī-puṣṭayaḥ (hrī uncertain); rebuilt 2026-11-30"
+37,prabhā,ṝ,0.9,0,"Śrīvidyārṇava 3.48-53 (M00217 L3794-3810): 16 vowel powers + 34 consonant powers = the stated fifty (pañcāśac chaktayo raveḥ); e-text ""vidyāhopuṣṭayaḥ"" read as vidyā-hrī-puṣṭayaḥ (hrī uncertain); rebuilt 2026-11-30"
+37,nandā,ḷ,0.9,0,"Śrīvidyārṇava 3.48-53 (M00217 L3794-3810): 16 vowel powers + 34 consonant powers = the stated fifty (pañcāśac chaktayo raveḥ); e-text ""vidyāhopuṣṭayaḥ"" read as vidyā-hrī-puṣṭayaḥ (hrī uncertain); rebuilt 2026-11-30"
+37,poṣaṇī,ḹ,0.9,0,"Śrīvidyārṇava 3.48-53 (M00217 L3794-3810): 16 vowel powers + 34 consonant powers = the stated fifty (pañcāśac chaktayo raveḥ); e-text ""vidyāhopuṣṭayaḥ"" read as vidyā-hrī-puṣṭayaḥ (hrī uncertain); rebuilt 2026-11-30"
+37,ṛddhidā,e,0.9,0,"Śrīvidyārṇava 3.48-53 (M00217 L3794-3810): 16 vowel powers + 34 consonant powers = the stated fifty (pañcāśac chaktayo raveḥ); e-text ""vidyāhopuṣṭayaḥ"" read as vidyā-hrī-puṣṭayaḥ (hrī uncertain); rebuilt 2026-11-30"
+37,śubhā,ai,0.9,0,"Śrīvidyārṇava 3.48-53 (M00217 L3794-3810): 16 vowel powers + 34 consonant powers = the stated fifty (pañcāśac chaktayo raveḥ); e-text ""vidyāhopuṣṭayaḥ"" read as vidyā-hrī-puṣṭayaḥ (hrī uncertain); rebuilt 2026-11-30"
+37,kālarātri,o,0.9,0,"Śrīvidyārṇava 3.48-53 (M00217 L3794-3810): 16 vowel powers + 34 consonant powers = the stated fifty (pañcāśac chaktayo raveḥ); e-text ""vidyāhopuṣṭayaḥ"" read as vidyā-hrī-puṣṭayaḥ (hrī uncertain); rebuilt 2026-11-30"
+37,mahārātri,au,0.9,0,"Śrīvidyārṇava 3.48-53 (M00217 L3794-3810): 16 vowel powers + 34 consonant powers = the stated fifty (pañcāśac chaktayo raveḥ); e-text ""vidyāhopuṣṭayaḥ"" read as vidyā-hrī-puṣṭayaḥ (hrī uncertain); rebuilt 2026-11-30"
+37,bhadrakālī,aṃ,0.9,0,"Śrīvidyārṇava 3.48-53 (M00217 L3794-3810): 16 vowel powers + 34 consonant powers = the stated fifty (pañcāśac chaktayo raveḥ); e-text ""vidyāhopuṣṭayaḥ"" read as vidyā-hrī-puṣṭayaḥ (hrī uncertain); rebuilt 2026-11-30"
+37,kapālinī,aḥ,0.9,0,"Śrīvidyārṇava 3.48-53 (M00217 L3794-3810): 16 vowel powers + 34 consonant powers = the stated fifty (pañcāśac chaktayo raveḥ); e-text ""vidyāhopuṣṭayaḥ"" read as vidyā-hrī-puṣṭayaḥ (hrī uncertain); rebuilt 2026-11-30"
+37,vikṛti,ka,0.9,0,"Śrīvidyārṇava 3.48-53 (M00217 L3794-3810): 16 vowel powers + 34 consonant powers = the stated fifty (pañcāśac chaktayo raveḥ); e-text ""vidyāhopuṣṭayaḥ"" read as vidyā-hrī-puṣṭayaḥ (hrī uncertain); rebuilt 2026-11-30"
+37,daṇḍinī,kha,0.9,0,"Śrīvidyārṇava 3.48-53 (M00217 L3794-3810): 16 vowel powers + 34 consonant powers = the stated fifty (pañcāśac chaktayo raveḥ); e-text ""vidyāhopuṣṭayaḥ"" read as vidyā-hrī-puṣṭayaḥ (hrī uncertain); rebuilt 2026-11-30"
+37,muṇḍinī,ga,0.9,0,"Śrīvidyārṇava 3.48-53 (M00217 L3794-3810): 16 vowel powers + 34 consonant powers = the stated fifty (pañcāśac chaktayo raveḥ); e-text ""vidyāhopuṣṭayaḥ"" read as vidyā-hrī-puṣṭayaḥ (hrī uncertain); rebuilt 2026-11-30"
+37,sendukhaṇḍā,gha,0.9,0,"Śrīvidyārṇava 3.48-53 (M00217 L3794-3810): 16 vowel powers + 34 consonant powers = the stated fifty (pañcāśac chaktayo raveḥ); e-text ""vidyāhopuṣṭayaḥ"" read as vidyā-hrī-puṣṭayaḥ (hrī uncertain); rebuilt 2026-11-30"
+37,śikhaṇḍinī,ṅa,0.9,0,"Śrīvidyārṇava 3.48-53 (M00217 L3794-3810): 16 vowel powers + 34 consonant powers = the stated fifty (pañcāśac chaktayo raveḥ); e-text ""vidyāhopuṣṭayaḥ"" read as vidyā-hrī-puṣṭayaḥ (hrī uncertain); rebuilt 2026-11-30"
+37,niśumbhaśumbhamathanī,ca,0.9,0,"Śrīvidyārṇava 3.48-53 (M00217 L3794-3810): 16 vowel powers + 34 consonant powers = the stated fifty (pañcāśac chaktayo raveḥ); e-text ""vidyāhopuṣṭayaḥ"" read as vidyā-hrī-puṣṭayaḥ (hrī uncertain); rebuilt 2026-11-30"
+37,mahiṣāsuramardinī,cha,0.9,0,"Śrīvidyārṇava 3.48-53 (M00217 L3794-3810): 16 vowel powers + 34 consonant powers = the stated fifty (pañcāśac chaktayo raveḥ); e-text ""vidyāhopuṣṭayaḥ"" read as vidyā-hrī-puṣṭayaḥ (hrī uncertain); rebuilt 2026-11-30"
+37,indrāṇī,ja,0.9,0,"Śrīvidyārṇava 3.48-53 (M00217 L3794-3810): 16 vowel powers + 34 consonant powers = the stated fifty (pañcāśac chaktayo raveḥ); e-text ""vidyāhopuṣṭayaḥ"" read as vidyā-hrī-puṣṭayaḥ (hrī uncertain); rebuilt 2026-11-30"
+37,śaṅkarārdhaśarīriṇī,jha,0.9,0,"Śrīvidyārṇava 3.48-53 (M00217 L3794-3810): 16 vowel powers + 34 consonant powers = the stated fifty (pañcāśac chaktayo raveḥ); e-text ""vidyāhopuṣṭayaḥ"" read as vidyā-hrī-puṣṭayaḥ (hrī uncertain); rebuilt 2026-11-30"
+37,nārī,ña,0.9,0,"Śrīvidyārṇava 3.48-53 (M00217 L3794-3810): 16 vowel powers + 34 consonant powers = the stated fifty (pañcāśac chaktayo raveḥ); e-text ""vidyāhopuṣṭayaḥ"" read as vidyā-hrī-puṣṭayaḥ (hrī uncertain); rebuilt 2026-11-30"
+37,nārāyaṇī,ṭa,0.9,0,"Śrīvidyārṇava 3.48-53 (M00217 L3794-3810): 16 vowel powers + 34 consonant powers = the stated fifty (pañcāśac chaktayo raveḥ); e-text ""vidyāhopuṣṭayaḥ"" read as vidyā-hrī-puṣṭayaḥ (hrī uncertain); rebuilt 2026-11-30"
+37,triśūlinī,ṭha,0.9,0,"Śrīvidyārṇava 3.48-53 (M00217 L3794-3810): 16 vowel powers + 34 consonant powers = the stated fifty (pañcāśac chaktayo raveḥ); e-text ""vidyāhopuṣṭayaḥ"" read as vidyā-hrī-puṣṭayaḥ (hrī uncertain); rebuilt 2026-11-30"
+37,pālinī,ḍa,0.9,0,"Śrīvidyārṇava 3.48-53 (M00217 L3794-3810): 16 vowel powers + 34 consonant powers = the stated fifty (pañcāśac chaktayo raveḥ); e-text ""vidyāhopuṣṭayaḥ"" read as vidyā-hrī-puṣṭayaḥ (hrī uncertain); rebuilt 2026-11-30"
+37,ambikā,ḍha,0.9,0,"Śrīvidyārṇava 3.48-53 (M00217 L3794-3810): 16 vowel powers + 34 consonant powers = the stated fifty (pañcāśac chaktayo raveḥ); e-text ""vidyāhopuṣṭayaḥ"" read as vidyā-hrī-puṣṭayaḥ (hrī uncertain); rebuilt 2026-11-30"
+37,hāriṇī,ṇa,0.9,0,"Śrīvidyārṇava 3.48-53 (M00217 L3794-3810): 16 vowel powers + 34 consonant powers = the stated fifty (pañcāśac chaktayo raveḥ); e-text ""vidyāhopuṣṭayaḥ"" read as vidyā-hrī-puṣṭayaḥ (hrī uncertain); rebuilt 2026-11-30"
+37,samṛddhi,ta,0.9,0,"Śrīvidyārṇava 3.48-53 (M00217 L3794-3810): 16 vowel powers + 34 consonant powers = the stated fifty (pañcāśac chaktayo raveḥ); e-text ""vidyāhopuṣṭayaḥ"" read as vidyā-hrī-puṣṭayaḥ (hrī uncertain); rebuilt 2026-11-30"
+37,vṛddhi,tha,0.9,0,"Śrīvidyārṇava 3.48-53 (M00217 L3794-3810): 16 vowel powers + 34 consonant powers = the stated fifty (pañcāśac chaktayo raveḥ); e-text ""vidyāhopuṣṭayaḥ"" read as vidyā-hrī-puṣṭayaḥ (hrī uncertain); rebuilt 2026-11-30"
+37,piṅgalākṣī,da,0.9,0,"Śrīvidyārṇava 3.48-53 (M00217 L3794-3810): 16 vowel powers + 34 consonant powers = the stated fifty (pañcāśac chaktayo raveḥ); e-text ""vidyāhopuṣṭayaḥ"" read as vidyā-hrī-puṣṭayaḥ (hrī uncertain); rebuilt 2026-11-30"
+37,viśālākṣī,dha,0.9,0,"Śrīvidyārṇava 3.48-53 (M00217 L3794-3810): 16 vowel powers + 34 consonant powers = the stated fifty (pañcāśac chaktayo raveḥ); e-text ""vidyāhopuṣṭayaḥ"" read as vidyā-hrī-puṣṭayaḥ (hrī uncertain); rebuilt 2026-11-30"
+37,māyā,na,0.9,0,"Śrīvidyārṇava 3.48-53 (M00217 L3794-3810): 16 vowel powers + 34 consonant powers = the stated fifty (pañcāśac chaktayo raveḥ); e-text ""vidyāhopuṣṭayaḥ"" read as vidyā-hrī-puṣṭayaḥ (hrī uncertain); rebuilt 2026-11-30"
+37,saṃjñā,pa,0.9,0,"Śrīvidyārṇava 3.48-53 (M00217 L3794-3810): 16 vowel powers + 34 consonant powers = the stated fifty (pañcāśac chaktayo raveḥ); e-text ""vidyāhopuṣṭayaḥ"" read as vidyā-hrī-puṣṭayaḥ (hrī uncertain); rebuilt 2026-11-30"
+37,vasundharā,pha,0.9,0,"Śrīvidyārṇava 3.48-53 (M00217 L3794-3810): 16 vowel powers + 34 consonant powers = the stated fifty (pañcāśac chaktayo raveḥ); e-text ""vidyāhopuṣṭayaḥ"" read as vidyā-hrī-puṣṭayaḥ (hrī uncertain); rebuilt 2026-11-30"
+37,śraddhā,ba,0.9,0,"Śrīvidyārṇava 3.48-53 (M00217 L3794-3810): 16 vowel powers + 34 consonant powers = the stated fifty (pañcāśac chaktayo raveḥ); e-text ""vidyāhopuṣṭayaḥ"" read as vidyā-hrī-puṣṭayaḥ (hrī uncertain); rebuilt 2026-11-30"
+37,svāhā,bha,0.9,0,"Śrīvidyārṇava 3.48-53 (M00217 L3794-3810): 16 vowel powers + 34 consonant powers = the stated fifty (pañcāśac chaktayo raveḥ); e-text ""vidyāhopuṣṭayaḥ"" read as vidyā-hrī-puṣṭayaḥ (hrī uncertain); rebuilt 2026-11-30"
+37,sudhā,ma,0.9,0,"Śrīvidyārṇava 3.48-53 (M00217 L3794-3810): 16 vowel powers + 34 consonant powers = the stated fifty (pañcāśac chaktayo raveḥ); e-text ""vidyāhopuṣṭayaḥ"" read as vidyā-hrī-puṣṭayaḥ (hrī uncertain); rebuilt 2026-11-30"
+37,bhikṣā,ya,0.9,0,"Śrīvidyārṇava 3.48-53 (M00217 L3794-3810): 16 vowel powers + 34 consonant powers = the stated fifty (pañcāśac chaktayo raveḥ); e-text ""vidyāhopuṣṭayaḥ"" read as vidyā-hrī-puṣṭayaḥ (hrī uncertain); rebuilt 2026-11-30"
+37,devakī,ra,0.9,0,"Śrīvidyārṇava 3.48-53 (M00217 L3794-3810): 16 vowel powers + 34 consonant powers = the stated fifty (pañcāśac chaktayo raveḥ); e-text ""vidyāhopuṣṭayaḥ"" read as vidyā-hrī-puṣṭayaḥ (hrī uncertain); rebuilt 2026-11-30"
+37,kamalāsanā,la,0.9,0,"Śrīvidyārṇava 3.48-53 (M00217 L3794-3810): 16 vowel powers + 34 consonant powers = the stated fifty (pañcāśac chaktayo raveḥ); e-text ""vidyāhopuṣṭayaḥ"" read as vidyā-hrī-puṣṭayaḥ (hrī uncertain); rebuilt 2026-11-30"
+37,trilokadhātrī,va,0.9,0,"Śrīvidyārṇava 3.48-53 (M00217 L3794-3810): 16 vowel powers + 34 consonant powers = the stated fifty (pañcāśac chaktayo raveḥ); e-text ""vidyāhopuṣṭayaḥ"" read as vidyā-hrī-puṣṭayaḥ (hrī uncertain); rebuilt 2026-11-30"
+37,sāvitrī,śa,0.9,0,"Śrīvidyārṇava 3.48-53 (M00217 L3794-3810): 16 vowel powers + 34 consonant powers = the stated fifty (pañcāśac chaktayo raveḥ); e-text ""vidyāhopuṣṭayaḥ"" read as vidyā-hrī-puṣṭayaḥ (hrī uncertain); rebuilt 2026-11-30"
+37,gāyatrī,ṣa,0.9,0,"Śrīvidyārṇava 3.48-53 (M00217 L3794-3810): 16 vowel powers + 34 consonant powers = the stated fifty (pañcāśac chaktayo raveḥ); e-text ""vidyāhopuṣṭayaḥ"" read as vidyā-hrī-puṣṭayaḥ (hrī uncertain); rebuilt 2026-11-30"
+37,tridaśeśvarī,sa,0.9,0,"Śrīvidyārṇava 3.48-53 (M00217 L3794-3810): 16 vowel powers + 34 consonant powers = the stated fifty (pañcāśac chaktayo raveḥ); e-text ""vidyāhopuṣṭayaḥ"" read as vidyā-hrī-puṣṭayaḥ (hrī uncertain); rebuilt 2026-11-30"
+37,surūpā,ha,0.9,0,"Śrīvidyārṇava 3.48-53 (M00217 L3794-3810): 16 vowel powers + 34 consonant powers = the stated fifty (pañcāśac chaktayo raveḥ); e-text ""vidyāhopuṣṭayaḥ"" read as vidyā-hrī-puṣṭayaḥ (hrī uncertain); rebuilt 2026-11-30"
+37,bahurūpā,kṣa,0.9,0,"Śrīvidyārṇava 3.48-53 (M00217 L3794-3810): 16 vowel powers + 34 consonant powers = the stated fifty (pañcāśac chaktayo raveḥ); e-text ""vidyāhopuṣṭayaḥ"" read as vidyā-hrī-puṣṭayaḥ (hrī uncertain); rebuilt 2026-11-30"
 38,śraddhā,a,0.8,0,
 38,prītiḥ,ā,0.8,0,
 38,ratiḥ,i,0.8,0,
@@ -2078,6 +2090,9 @@ tradition_id,term,letter,confidence,is_variant,source_line
 42,sṛṣṭisthityantakāriṇī,śa,0.8,0,
 42,aghorā,ṣa,0.8,0,
 42,ghorarūpā,sa,0.8,0,
+42,parā,ṭa,0.9,0,Śrīvidyārṇava bhagamālinīmātṛkā 3.4 (M00217 L4347-4348); added 2026-11-30 (names occurring twice had been dropped)
+42,viśvamātā,ḍa,0.9,0,Śrīvidyārṇava bhagamālinīmātṛkā 3.4 (M00217 L4347-4348); added 2026-11-30 (names occurring twice had been dropped)
+42,parā,dha,0.9,0,Śrīvidyārṇava bhagamālinīmātṛkā 3.4 (M00217 L4347-4348); added 2026-11-30 (names occurring twice had been dropped)
 43,nityaklinnā,a,0.85,0,"hand rebuild: Śrīvidyārṇava nityaklinnāmātṛkā 3-1..3-6 (L4361-4377): 16 + 34 (no ḻa) reading kṣamādiḥ as one name; if kṣamā + ādiḥ, 35 with ḻa: LOWER CONFIDENCE from kṣamādiḥ on; backup"
 43,nityamadadravā,ā,0.85,0,"hand rebuild: Śrīvidyārṇava nityaklinnāmātṛkā 3-1..3-6 (L4361-4377): 16 + 34 (no ḻa) reading kṣamādiḥ as one name; if kṣamā + ādiḥ, 35 with ḻa: LOWER CONFIDENCE from kṣamādiḥ on; backup"
 43,umā,i,0.85,0,"hand rebuild: Śrīvidyārṇava nityaklinnāmātṛkā 3-1..3-6 (L4361-4377): 16 + 34 (no ḻa) reading kṣamādiḥ as one name; if kṣamā + ādiḥ, 35 with ḻa: LOWER CONFIDENCE from kṣamādiḥ on; backup"
@@ -2264,46 +2279,46 @@ tradition_id,term,letter,confidence,is_variant,source_line
 47,pātālakhaṇḍamadhyasthā,u,0.8,0,
 47,hṛllekhā,ū,0.8,0,
 47,vanakhecarī,ṛ,0.8,0,
-47,saptadaśī,ṝ,0.8,0,
-47,śuddhā,ḷ,0.8,0,
-47,pūrṇacandranibhānanā,ḹ,0.8,0,
-47,ātmajyotiḥ,e,0.8,0,
-47,svayaṃjyotiḥ,ai,0.8,0,
-47,agnijyotiḥ,o,0.8,0,
-47,anāhatā,au,0.8,0,
-47,prāṇaśaktiḥ,aṃ,0.8,0,
-47,kriyāśaktiḥ,aḥ,0.8,0,
-47,icchāśaktiḥ,ka,0.8,0,
-47,sukhāvahā,kha,0.8,0,
-47,jñānaśaktiḥ,ga,0.8,0,
-47,sukhānandā,gha,0.8,0,
-47,vedinī,ṅa,0.8,0,
-47,mahimā,ca,0.8,0,
-47,prabhā,cha,0.8,0,
-47,ṛjuḥ,ja,0.8,0,
-47,yajñā,jha,0.8,0,
-47,yajñasāmnī,ña,0.8,0,
-47,sāmasvaravinodinī,ṭa,0.8,0,
-47,gītiḥ,ṭha,0.8,0,
-47,sāmadhvaniḥ,ḍa,0.8,0,
-47,srotā,ḍha,0.8,0,
-47,huṃkṛtiḥ,ṇa,0.8,0,
-47,sāmavedinī,ta,0.8,0,
-47,adhvarā,tha,0.8,0,
-47,girijā,da,0.8,0,
-47,kṣudrā,dha,0.8,0,
-47,nigrahānugrahātmikā,na,0.8,0,
-47,purāṇī,pa,0.8,0,
-47,śilpijananī,pha,0.8,0,
-47,itihāsāvabodhinī,ba,0.8,0,
-47,vedikā,bha,0.8,0,
-47,yajñajananī,ma,0.8,0,
-47,mahāvediḥ,ya,0.8,0,
-47,sadakṣiṇā,ra,0.8,0,
-47,ānvīkṣikī,la,0.8,0,
-47,trayī,va,0.8,0,
-47,vārtā,śa,0.8,0,
-47,gorakṣā,ṣa,0.8,0,
+47,saptadaśī,ṝ,0.5,0,[UNCERTAIN: ŚVT śivādūtīmātṛkā 3.1-6 gives 47 or 48 names for 51 letters with no vowel boundary; letters from ṝ on depend on reading kalā saptadaśī as one or two names]
+47,śuddhā,ḷ,0.5,0,[UNCERTAIN: ŚVT śivādūtīmātṛkā 3.1-6 gives 47 or 48 names for 51 letters with no vowel boundary; letters from ṝ on depend on reading kalā saptadaśī as one or two names]
+47,pūrṇacandranibhānanā,ḹ,0.5,0,[UNCERTAIN: ŚVT śivādūtīmātṛkā 3.1-6 gives 47 or 48 names for 51 letters with no vowel boundary; letters from ṝ on depend on reading kalā saptadaśī as one or two names]
+47,ātmajyotiḥ,e,0.5,0,[UNCERTAIN: ŚVT śivādūtīmātṛkā 3.1-6 gives 47 or 48 names for 51 letters with no vowel boundary; letters from ṝ on depend on reading kalā saptadaśī as one or two names]
+47,svayaṃjyotiḥ,ai,0.5,0,[UNCERTAIN: ŚVT śivādūtīmātṛkā 3.1-6 gives 47 or 48 names for 51 letters with no vowel boundary; letters from ṝ on depend on reading kalā saptadaśī as one or two names]
+47,agnijyotiḥ,o,0.5,0,[UNCERTAIN: ŚVT śivādūtīmātṛkā 3.1-6 gives 47 or 48 names for 51 letters with no vowel boundary; letters from ṝ on depend on reading kalā saptadaśī as one or two names]
+47,anāhatā,au,0.5,0,[UNCERTAIN: ŚVT śivādūtīmātṛkā 3.1-6 gives 47 or 48 names for 51 letters with no vowel boundary; letters from ṝ on depend on reading kalā saptadaśī as one or two names]
+47,prāṇaśaktiḥ,aṃ,0.5,0,[UNCERTAIN: ŚVT śivādūtīmātṛkā 3.1-6 gives 47 or 48 names for 51 letters with no vowel boundary; letters from ṝ on depend on reading kalā saptadaśī as one or two names]
+47,kriyāśaktiḥ,aḥ,0.5,0,[UNCERTAIN: ŚVT śivādūtīmātṛkā 3.1-6 gives 47 or 48 names for 51 letters with no vowel boundary; letters from ṝ on depend on reading kalā saptadaśī as one or two names]
+47,icchāśaktiḥ,ka,0.5,0,[UNCERTAIN: ŚVT śivādūtīmātṛkā 3.1-6 gives 47 or 48 names for 51 letters with no vowel boundary; letters from ṝ on depend on reading kalā saptadaśī as one or two names]
+47,sukhāvahā,kha,0.5,0,[UNCERTAIN: ŚVT śivādūtīmātṛkā 3.1-6 gives 47 or 48 names for 51 letters with no vowel boundary; letters from ṝ on depend on reading kalā saptadaśī as one or two names]
+47,jñānaśaktiḥ,ga,0.5,0,[UNCERTAIN: ŚVT śivādūtīmātṛkā 3.1-6 gives 47 or 48 names for 51 letters with no vowel boundary; letters from ṝ on depend on reading kalā saptadaśī as one or two names]
+47,sukhānandā,gha,0.5,0,[UNCERTAIN: ŚVT śivādūtīmātṛkā 3.1-6 gives 47 or 48 names for 51 letters with no vowel boundary; letters from ṝ on depend on reading kalā saptadaśī as one or two names]
+47,vedinī,ṅa,0.5,0,[UNCERTAIN: ŚVT śivādūtīmātṛkā 3.1-6 gives 47 or 48 names for 51 letters with no vowel boundary; letters from ṝ on depend on reading kalā saptadaśī as one or two names]
+47,mahimā,ca,0.5,0,[UNCERTAIN: ŚVT śivādūtīmātṛkā 3.1-6 gives 47 or 48 names for 51 letters with no vowel boundary; letters from ṝ on depend on reading kalā saptadaśī as one or two names]
+47,prabhā,cha,0.5,0,[UNCERTAIN: ŚVT śivādūtīmātṛkā 3.1-6 gives 47 or 48 names for 51 letters with no vowel boundary; letters from ṝ on depend on reading kalā saptadaśī as one or two names]
+47,ṛjuḥ,ja,0.5,0,[UNCERTAIN: ŚVT śivādūtīmātṛkā 3.1-6 gives 47 or 48 names for 51 letters with no vowel boundary; letters from ṝ on depend on reading kalā saptadaśī as one or two names]
+47,yajñā,jha,0.5,0,[UNCERTAIN: ŚVT śivādūtīmātṛkā 3.1-6 gives 47 or 48 names for 51 letters with no vowel boundary; letters from ṝ on depend on reading kalā saptadaśī as one or two names]
+47,yajñasāmnī,ña,0.5,0,[UNCERTAIN: ŚVT śivādūtīmātṛkā 3.1-6 gives 47 or 48 names for 51 letters with no vowel boundary; letters from ṝ on depend on reading kalā saptadaśī as one or two names]
+47,sāmasvaravinodinī,ṭa,0.5,0,[UNCERTAIN: ŚVT śivādūtīmātṛkā 3.1-6 gives 47 or 48 names for 51 letters with no vowel boundary; letters from ṝ on depend on reading kalā saptadaśī as one or two names]
+47,gītiḥ,ṭha,0.5,0,[UNCERTAIN: ŚVT śivādūtīmātṛkā 3.1-6 gives 47 or 48 names for 51 letters with no vowel boundary; letters from ṝ on depend on reading kalā saptadaśī as one or two names]
+47,sāmadhvaniḥ,ḍa,0.5,0,[UNCERTAIN: ŚVT śivādūtīmātṛkā 3.1-6 gives 47 or 48 names for 51 letters with no vowel boundary; letters from ṝ on depend on reading kalā saptadaśī as one or two names]
+47,srotā,ḍha,0.5,0,[UNCERTAIN: ŚVT śivādūtīmātṛkā 3.1-6 gives 47 or 48 names for 51 letters with no vowel boundary; letters from ṝ on depend on reading kalā saptadaśī as one or two names]
+47,huṃkṛtiḥ,ṇa,0.5,0,[UNCERTAIN: ŚVT śivādūtīmātṛkā 3.1-6 gives 47 or 48 names for 51 letters with no vowel boundary; letters from ṝ on depend on reading kalā saptadaśī as one or two names]
+47,sāmavedinī,ta,0.5,0,[UNCERTAIN: ŚVT śivādūtīmātṛkā 3.1-6 gives 47 or 48 names for 51 letters with no vowel boundary; letters from ṝ on depend on reading kalā saptadaśī as one or two names]
+47,adhvarā,tha,0.5,0,[UNCERTAIN: ŚVT śivādūtīmātṛkā 3.1-6 gives 47 or 48 names for 51 letters with no vowel boundary; letters from ṝ on depend on reading kalā saptadaśī as one or two names]
+47,girijā,da,0.5,0,[UNCERTAIN: ŚVT śivādūtīmātṛkā 3.1-6 gives 47 or 48 names for 51 letters with no vowel boundary; letters from ṝ on depend on reading kalā saptadaśī as one or two names]
+47,kṣudrā,dha,0.5,0,[UNCERTAIN: ŚVT śivādūtīmātṛkā 3.1-6 gives 47 or 48 names for 51 letters with no vowel boundary; letters from ṝ on depend on reading kalā saptadaśī as one or two names]
+47,nigrahānugrahātmikā,na,0.5,0,[UNCERTAIN: ŚVT śivādūtīmātṛkā 3.1-6 gives 47 or 48 names for 51 letters with no vowel boundary; letters from ṝ on depend on reading kalā saptadaśī as one or two names]
+47,purāṇī,pa,0.5,0,[UNCERTAIN: ŚVT śivādūtīmātṛkā 3.1-6 gives 47 or 48 names for 51 letters with no vowel boundary; letters from ṝ on depend on reading kalā saptadaśī as one or two names]
+47,śilpijananī,pha,0.5,0,[UNCERTAIN: ŚVT śivādūtīmātṛkā 3.1-6 gives 47 or 48 names for 51 letters with no vowel boundary; letters from ṝ on depend on reading kalā saptadaśī as one or two names]
+47,itihāsāvabodhinī,ba,0.5,0,[UNCERTAIN: ŚVT śivādūtīmātṛkā 3.1-6 gives 47 or 48 names for 51 letters with no vowel boundary; letters from ṝ on depend on reading kalā saptadaśī as one or two names]
+47,vedikā,bha,0.5,0,[UNCERTAIN: ŚVT śivādūtīmātṛkā 3.1-6 gives 47 or 48 names for 51 letters with no vowel boundary; letters from ṝ on depend on reading kalā saptadaśī as one or two names]
+47,yajñajananī,ma,0.5,0,[UNCERTAIN: ŚVT śivādūtīmātṛkā 3.1-6 gives 47 or 48 names for 51 letters with no vowel boundary; letters from ṝ on depend on reading kalā saptadaśī as one or two names]
+47,mahāvediḥ,ya,0.5,0,[UNCERTAIN: ŚVT śivādūtīmātṛkā 3.1-6 gives 47 or 48 names for 51 letters with no vowel boundary; letters from ṝ on depend on reading kalā saptadaśī as one or two names]
+47,sadakṣiṇā,ra,0.5,0,[UNCERTAIN: ŚVT śivādūtīmātṛkā 3.1-6 gives 47 or 48 names for 51 letters with no vowel boundary; letters from ṝ on depend on reading kalā saptadaśī as one or two names]
+47,ānvīkṣikī,la,0.5,0,[UNCERTAIN: ŚVT śivādūtīmātṛkā 3.1-6 gives 47 or 48 names for 51 letters with no vowel boundary; letters from ṝ on depend on reading kalā saptadaśī as one or two names]
+47,trayī,va,0.5,0,[UNCERTAIN: ŚVT śivādūtīmātṛkā 3.1-6 gives 47 or 48 names for 51 letters with no vowel boundary; letters from ṝ on depend on reading kalā saptadaśī as one or two names]
+47,vārtā,śa,0.5,0,[UNCERTAIN: ŚVT śivādūtīmātṛkā 3.1-6 gives 47 or 48 names for 51 letters with no vowel boundary; letters from ṝ on depend on reading kalā saptadaśī as one or two names]
+47,gorakṣā,ṣa,0.5,0,[UNCERTAIN: ŚVT śivādūtīmātṛkā 3.1-6 gives 47 or 48 names for 51 letters with no vowel boundary; letters from ṝ on depend on reading kalā saptadaśī as one or two names]
 48,tvaritā,a,0.85,0,hand rebuild: Śrīvidyārṇava tvaritāmātṛkā 3-1..3-7 (L4470-4489): 16 (kṛṣivāṇije dual = kṛṣi + vāṇijā) + 34 (no ḻa); backup
 48,totulā,ā,0.85,0,hand rebuild: Śrīvidyārṇava tvaritāmātṛkā 3-1..3-7 (L4470-4489): 16 (kṛṣivāṇije dual = kṛṣi + vāṇijā) + 34 (no ḻa); backup
 48,dhātrī,i,0.85,0,hand rebuild: Śrīvidyārṇava tvaritāmātṛkā 3-1..3-7 (L4470-4489): 16 (kṛṣivāṇije dual = kṛṣi + vāṇijā) + 34 (no ḻa); backup
@@ -2405,139 +2420,150 @@ tradition_id,term,letter,confidence,is_variant,source_line
 49,bhāvavāhinī,ha,0.6,0,hand rebuild: Śrīvidyārṇava kulasundarīmātṛkā 3-1..3-6 (L4492-4511): 51 reading vidyucchataghnī as two names and sadā as an adverb: LOWER CONFIDENCE from vidyut on; backup
 49,bhāratī,ḻa,0.6,0,hand rebuild: Śrīvidyārṇava kulasundarīmātṛkā 3-1..3-6 (L4492-4511): 51 reading vidyucchataghnī as two names and sadā as an adverb: LOWER CONFIDENCE from vidyut on; backup
 49,bhāsvarā,kṣa,0.6,0,hand rebuild: Śrīvidyārṇava kulasundarīmātṛkā 3-1..3-6 (L4492-4511): 51 reading vidyucchataghnī as two names and sadā as an adverb: LOWER CONFIDENCE from vidyut on; backup
-50,bhairavī,ā,0.8,0,
-50,sūkṣmā,i,0.8,0,
-50,pracaṇḍā,ī,0.8,0,
-50,sadgatipradā,u,0.8,0,
-50,priyā,ū,0.8,0,
-50,śuṣkā,ṛ,0.8,0,
-50,raktāṅgī,ṝ,0.8,0,
-50,raktalocanā,ḷ,0.8,0,
-50,khaṭvāṅgadhāriṇī,ḹ,0.8,0,
-50,śaṅkhā,e,0.8,0,
-50,kaṅkālā,ai,0.8,0,
-50,kālavarhiṇī,o,0.8,0,
-50,himaghnayanā,au,0.8,0,
-50,vṛttā,aṃ,0.8,0,
-50,bhūtanāthā,ka,0.8,0,
-50,bhūtabhāvyā,kha,0.8,0,
-50,durvṛttajanasampadā,ga,0.8,0,
-50,puṇyotsavā,gha,0.8,0,
-50,puṇyagandhā,ṅa,0.8,0,
-50,puṇyapāpavivekinī,ca,0.8,0,
-50,digvāsā,cha,0.8,0,
-50,kṣaumavasanā,ja,0.8,0,
-50,ekavastraḥ,jha,0.8,0,
-50,jaṭādharā,ña,0.8,0,
-50,kapālamālinī,ṭa,0.8,0,
-50,ghaṇṭādharā,ṭha,0.8,0,
-50,dhanurdharā,ḍa,0.8,0,
-50,ṭaṅkahastā,ḍha,0.8,0,
-50,calā,ṇa,0.8,0,
-50,hākinī,ta,0.8,0,
-50,śākinī,tha,0.8,0,
-50,ramā,da,0.8,0,
-50,brahmāṇḍapālitamukhā,dha,0.8,0,
-50,viṣṇumāyā,na,0.8,0,
-50,caturbhujā,pa,0.8,0,
-50,aṣṭādaśabhujā,pha,0.8,0,
-50,bhīmā,ba,0.8,0,
-50,citrarūpiṇī,ma,0.8,0,
-50,padmāsanā,ya,0.8,0,
-50,padmavahā,ra,0.8,0,
-50,sphuratkāntiḥ,la,0.8,0,
-50,śubhāvahā,va,0.8,0,
-50,mauninī,śa,0.8,0,
-50,maulinī,ṣa,0.8,0,
-50,mānyā,sa,0.8,0,
-50,mānadā,ha,0.8,0,
-50,mānavarddhinī,kṣa,0.8,0,
-51,nīlapatākā,a,0.8,0,
-51,nīlā,ā,0.8,0,
-51,jagatpriyā,ī,0.8,0,
-51,sahasravajrā,u,0.8,0,
-51,padmākṣī,ū,0.8,0,
-51,padminī,ṛ,0.8,0,
-51,śrīḥ,ṝ,0.8,0,
-51,anuttamā,ḷ,0.8,0,
-51,divyakramā,ḹ,0.8,0,
-51,divyabhogā,e,0.8,0,
-51,divyamālyānulepinī,ai,0.8,0,
-51,śuklācchavasanā,o,0.8,0,
-51,sarvartukusumocitā,aṃ,0.8,0,
-51,sarvaiśvaryaguṇopetā,ka,0.8,0,
-51,praṇavāgrasambhavā,kha,0.8,0,
-51,vyañjanā,ga,0.8,0,
-51,vyañjakā,gha,0.8,0,
-51,vyaktā,ṅa,0.8,0,
-51,sarvavarṇānuvartinī,ca,0.8,0,
-51,jaganmātā,cha,0.8,0,
-51,abhayakarī,ja,0.8,0,
-51,bhūtadhātrī,jha,0.8,0,
-51,sudurlabhā,ña,0.8,0,
-51,kāminī,ṭa,0.8,0,
-51,daṇḍinī,ṭha,0.8,0,
-51,daṇḍyā,ḍa,0.8,0,
-51,khaḍgamudgarapāṇinī,ḍha,0.8,0,
-51,śastrāstradarśinī,ṇa,0.8,0,
-51,bījā,ta,0.8,0,
-51,vibījā,tha,0.8,0,
-51,bījinī,da,0.8,0,
-51,vācaspatipriyā,na,0.8,0,
-51,dīkṣā,pa,0.8,0,
-51,parīkṣā,pha,0.8,0,
-51,śivasambhavā,ba,0.8,0,
-51,rājasī,bha,0.8,0,
-51,tāmasī,ma,0.8,0,
-51,satyā,ya,0.8,0,
-51,sattvodriktā,ra,0.8,0,
-51,vimohinī,la,0.8,0,
-51,atītānāgatajñānā,va,0.8,0,
-51,vartamānāpadeśinī,śa,0.8,0,
-51,āptopadeśinī,ṣa,0.8,0,
-51,saṃvit,sa,0.8,0,
-51,sattvabodhā,ha,0.8,0,
-51,dharādharā,kṣa,0.8,0,
-52,jayadā,ā,0.8,0,
-52,jaitrī,i,0.8,0,
-52,vāmalocanā,ī,0.8,0,
-52,pratiṣṭhāntaḥsthitā,u,0.8,0,
-52,jinā,ṛ,0.8,0,
-52,kulodbhavā,ṝ,0.8,0,
-52,kṛśāṅgī,ḷ,0.8,0,
-52,vāyavī,ḹ,0.8,0,
-52,kṣāmā,e,0.8,0,
-52,kṣāmakhaṇḍā,ai,0.8,0,
-52,trilocanā,o,0.8,0,
-52,kāmā,ka,0.8,0,
-52,kāmeśvarī,kha,0.8,0,
-52,kāmyā,ga,0.8,0,
-52,kāmapriyā,gha,0.8,0,
-52,kāmacāravihāriṇī,ṅa,0.8,0,
-52,tuccharāṅgī,ca,0.8,0,
-52,nirālasyā,cha,0.8,0,
-52,nīrujā,ja,0.8,0,
-52,rujanāśinī,jha,0.8,0,
-52,viśalyarakaraṇī,ña,0.8,0,
-52,śreṣṭhā,ṭa,0.8,0,
-52,mṛtasañjīvanī,ṭha,0.8,0,
-52,sandhinī,ḍha,0.8,0,
-52,cakranamitā,ṇa,0.8,0,
-52,candrarekhā,ta,0.8,0,
-52,suvarṇikā,tha,0.8,0,
-52,ratnamālā,da,0.8,0,
-52,śaśāṅkāvayavāṅkitā,na,0.8,0,
-52,tārātītā,pa,0.8,0,
-52,tārayantī,pha,0.8,0,
-52,bhūrī,ba,0.8,0,
-52,bhūriprabhā,bha,0.8,0,
-52,svarā,ma,0.8,0,
-52,kṣetrajñā,ya,0.8,0,
-52,bhūriśuddhā,ra,0.8,0,
-52,mantrahuṅkārarūpiṇī,la,0.8,0,
-52,jyotirjñānā,va,0.8,0,
-52,grahagatiḥ,śa,0.8,0,
-52,sarvaprāṇabhṛtāṃ varā,ṣa,0.8,0,
+50,bhūtanāthā,ka,0.5,0,[UNCERTAIN: the text gives more names than letters here (consonants) or fewer (51 vowels: 15 names); the letter assignment is an assumption]
+50,bhūtabhāvyā,kha,0.5,0,[UNCERTAIN: the text gives more names than letters here (consonants) or fewer (51 vowels: 15 names); the letter assignment is an assumption]
+50,durvṛttajanasampadā,ga,0.5,0,[UNCERTAIN: the text gives more names than letters here (consonants) or fewer (51 vowels: 15 names); the letter assignment is an assumption]
+50,puṇyotsavā,gha,0.5,0,[UNCERTAIN: the text gives more names than letters here (consonants) or fewer (51 vowels: 15 names); the letter assignment is an assumption]
+50,puṇyagandhā,ṅa,0.5,0,[UNCERTAIN: the text gives more names than letters here (consonants) or fewer (51 vowels: 15 names); the letter assignment is an assumption]
+50,puṇyapāpavivekinī,ca,0.5,0,[UNCERTAIN: the text gives more names than letters here (consonants) or fewer (51 vowels: 15 names); the letter assignment is an assumption]
+50,digvāsā,cha,0.5,0,[UNCERTAIN: the text gives more names than letters here (consonants) or fewer (51 vowels: 15 names); the letter assignment is an assumption]
+50,kṣaumavasanā,ja,0.5,0,[UNCERTAIN: the text gives more names than letters here (consonants) or fewer (51 vowels: 15 names); the letter assignment is an assumption]
+50,ekavastraḥ,jha,0.5,0,[UNCERTAIN: the text gives more names than letters here (consonants) or fewer (51 vowels: 15 names); the letter assignment is an assumption]
+50,jaṭādharā,ña,0.5,0,[UNCERTAIN: the text gives more names than letters here (consonants) or fewer (51 vowels: 15 names); the letter assignment is an assumption]
+50,kapālamālinī,ṭa,0.5,0,[UNCERTAIN: the text gives more names than letters here (consonants) or fewer (51 vowels: 15 names); the letter assignment is an assumption]
+50,ghaṇṭādharā,ṭha,0.5,0,[UNCERTAIN: the text gives more names than letters here (consonants) or fewer (51 vowels: 15 names); the letter assignment is an assumption]
+50,dhanurdharā,ḍa,0.5,0,[UNCERTAIN: the text gives more names than letters here (consonants) or fewer (51 vowels: 15 names); the letter assignment is an assumption]
+50,ṭaṅkahastā,ḍha,0.5,0,[UNCERTAIN: the text gives more names than letters here (consonants) or fewer (51 vowels: 15 names); the letter assignment is an assumption]
+50,calā,ṇa,0.5,0,[UNCERTAIN: the text gives more names than letters here (consonants) or fewer (51 vowels: 15 names); the letter assignment is an assumption]
+50,hākinī,ta,0.5,0,[UNCERTAIN: the text gives more names than letters here (consonants) or fewer (51 vowels: 15 names); the letter assignment is an assumption]
+50,śākinī,tha,0.5,0,[UNCERTAIN: the text gives more names than letters here (consonants) or fewer (51 vowels: 15 names); the letter assignment is an assumption]
+50,ramā,da,0.5,0,[UNCERTAIN: the text gives more names than letters here (consonants) or fewer (51 vowels: 15 names); the letter assignment is an assumption]
+50,brahmāṇḍapālitamukhā,dha,0.5,0,[UNCERTAIN: the text gives more names than letters here (consonants) or fewer (51 vowels: 15 names); the letter assignment is an assumption]
+50,viṣṇumāyā,na,0.5,0,[UNCERTAIN: the text gives more names than letters here (consonants) or fewer (51 vowels: 15 names); the letter assignment is an assumption]
+50,caturbhujā,pa,0.5,0,[UNCERTAIN: the text gives more names than letters here (consonants) or fewer (51 vowels: 15 names); the letter assignment is an assumption]
+50,aṣṭādaśabhujā,pha,0.5,0,[UNCERTAIN: the text gives more names than letters here (consonants) or fewer (51 vowels: 15 names); the letter assignment is an assumption]
+50,bhīmā,ba,0.5,0,[UNCERTAIN: the text gives more names than letters here (consonants) or fewer (51 vowels: 15 names); the letter assignment is an assumption]
+50,citrarūpiṇī,ma,0.5,0,[UNCERTAIN: the text gives more names than letters here (consonants) or fewer (51 vowels: 15 names); the letter assignment is an assumption]
+50,padmāsanā,ya,0.5,0,[UNCERTAIN: the text gives more names than letters here (consonants) or fewer (51 vowels: 15 names); the letter assignment is an assumption]
+50,padmavahā,ra,0.5,0,[UNCERTAIN: the text gives more names than letters here (consonants) or fewer (51 vowels: 15 names); the letter assignment is an assumption]
+50,sphuratkāntiḥ,la,0.5,0,[UNCERTAIN: the text gives more names than letters here (consonants) or fewer (51 vowels: 15 names); the letter assignment is an assumption]
+50,śubhāvahā,va,0.5,0,[UNCERTAIN: the text gives more names than letters here (consonants) or fewer (51 vowels: 15 names); the letter assignment is an assumption]
+50,mauninī,śa,0.5,0,[UNCERTAIN: the text gives more names than letters here (consonants) or fewer (51 vowels: 15 names); the letter assignment is an assumption]
+50,maulinī,ṣa,0.5,0,[UNCERTAIN: the text gives more names than letters here (consonants) or fewer (51 vowels: 15 names); the letter assignment is an assumption]
+50,mānyā,sa,0.5,0,[UNCERTAIN: the text gives more names than letters here (consonants) or fewer (51 vowels: 15 names); the letter assignment is an assumption]
+50,mānadā,ha,0.5,0,[UNCERTAIN: the text gives more names than letters here (consonants) or fewer (51 vowels: 15 names); the letter assignment is an assumption]
+50,mānavarddhinī,kṣa,0.5,0,[UNCERTAIN: the text gives more names than letters here (consonants) or fewer (51 vowels: 15 names); the letter assignment is an assumption]
+50,nityā,a,0.9,0,"Śrīvidyārṇava nityāmātṛkā 3.1-2 (M00217 L4515-4519): 16 vowel powers closed by svaraśaktayaḥ; rebuilt 2026-11-30 (śuddhā had been dropped, shifting ṛ-aḥ)"
+50,bhairavī,ā,0.9,0,"Śrīvidyārṇava nityāmātṛkā 3.1-2 (M00217 L4515-4519): 16 vowel powers closed by svaraśaktayaḥ; rebuilt 2026-11-30 (śuddhā had been dropped, shifting ṛ-aḥ)"
+50,sūkṣmā,i,0.9,0,"Śrīvidyārṇava nityāmātṛkā 3.1-2 (M00217 L4515-4519): 16 vowel powers closed by svaraśaktayaḥ; rebuilt 2026-11-30 (śuddhā had been dropped, shifting ṛ-aḥ)"
+50,pracaṇḍā,ī,0.9,0,"Śrīvidyārṇava nityāmātṛkā 3.1-2 (M00217 L4515-4519): 16 vowel powers closed by svaraśaktayaḥ; rebuilt 2026-11-30 (śuddhā had been dropped, shifting ṛ-aḥ)"
+50,sadgatipradā,u,0.9,0,"Śrīvidyārṇava nityāmātṛkā 3.1-2 (M00217 L4515-4519): 16 vowel powers closed by svaraśaktayaḥ; rebuilt 2026-11-30 (śuddhā had been dropped, shifting ṛ-aḥ)"
+50,priyā,ū,0.9,0,"Śrīvidyārṇava nityāmātṛkā 3.1-2 (M00217 L4515-4519): 16 vowel powers closed by svaraśaktayaḥ; rebuilt 2026-11-30 (śuddhā had been dropped, shifting ṛ-aḥ)"
+50,śuddhā,ṛ,0.9,0,"Śrīvidyārṇava nityāmātṛkā 3.1-2 (M00217 L4515-4519): 16 vowel powers closed by svaraśaktayaḥ; rebuilt 2026-11-30 (śuddhā had been dropped, shifting ṛ-aḥ)"
+50,śuṣkā,ṝ,0.9,0,"Śrīvidyārṇava nityāmātṛkā 3.1-2 (M00217 L4515-4519): 16 vowel powers closed by svaraśaktayaḥ; rebuilt 2026-11-30 (śuddhā had been dropped, shifting ṛ-aḥ)"
+50,raktāṅgī,ḷ,0.9,0,"Śrīvidyārṇava nityāmātṛkā 3.1-2 (M00217 L4515-4519): 16 vowel powers closed by svaraśaktayaḥ; rebuilt 2026-11-30 (śuddhā had been dropped, shifting ṛ-aḥ)"
+50,raktalocanā,ḹ,0.9,0,"Śrīvidyārṇava nityāmātṛkā 3.1-2 (M00217 L4515-4519): 16 vowel powers closed by svaraśaktayaḥ; rebuilt 2026-11-30 (śuddhā had been dropped, shifting ṛ-aḥ)"
+50,khaṭvāṅgadhāriṇī,e,0.9,0,"Śrīvidyārṇava nityāmātṛkā 3.1-2 (M00217 L4515-4519): 16 vowel powers closed by svaraśaktayaḥ; rebuilt 2026-11-30 (śuddhā had been dropped, shifting ṛ-aḥ)"
+50,śaṅkhā,ai,0.9,0,"Śrīvidyārṇava nityāmātṛkā 3.1-2 (M00217 L4515-4519): 16 vowel powers closed by svaraśaktayaḥ; rebuilt 2026-11-30 (śuddhā had been dropped, shifting ṛ-aḥ)"
+50,kaṅkālā,o,0.9,0,"Śrīvidyārṇava nityāmātṛkā 3.1-2 (M00217 L4515-4519): 16 vowel powers closed by svaraśaktayaḥ; rebuilt 2026-11-30 (śuddhā had been dropped, shifting ṛ-aḥ)"
+50,kālavarhiṇī,au,0.9,0,"Śrīvidyārṇava nityāmātṛkā 3.1-2 (M00217 L4515-4519): 16 vowel powers closed by svaraśaktayaḥ; rebuilt 2026-11-30 (śuddhā had been dropped, shifting ṛ-aḥ)"
+50,himaghnayanā,aṃ,0.9,0,"Śrīvidyārṇava nityāmātṛkā 3.1-2 (M00217 L4515-4519): 16 vowel powers closed by svaraśaktayaḥ; rebuilt 2026-11-30 (śuddhā had been dropped, shifting ṛ-aḥ)"
+50,vṛttā,aḥ,0.9,0,"Śrīvidyārṇava nityāmātṛkā 3.1-2 (M00217 L4515-4519): 16 vowel powers closed by svaraśaktayaḥ; rebuilt 2026-11-30 (śuddhā had been dropped, shifting ṛ-aḥ)"
+51,nīlapatākā,a,0.5,0,[UNCERTAIN: the text gives more names than letters here (consonants) or fewer (51 vowels: 15 names); the letter assignment is an assumption]
+51,nīlā,ā,0.5,0,[UNCERTAIN: the text gives more names than letters here (consonants) or fewer (51 vowels: 15 names); the letter assignment is an assumption]
+51,jagatpriyā,ī,0.5,0,[UNCERTAIN: the text gives more names than letters here (consonants) or fewer (51 vowels: 15 names); the letter assignment is an assumption]
+51,sahasravajrā,u,0.5,0,[UNCERTAIN: the text gives more names than letters here (consonants) or fewer (51 vowels: 15 names); the letter assignment is an assumption]
+51,padmākṣī,ū,0.5,0,[UNCERTAIN: the text gives more names than letters here (consonants) or fewer (51 vowels: 15 names); the letter assignment is an assumption]
+51,padminī,ṛ,0.5,0,[UNCERTAIN: the text gives more names than letters here (consonants) or fewer (51 vowels: 15 names); the letter assignment is an assumption]
+51,śrīḥ,ṝ,0.5,0,[UNCERTAIN: the text gives more names than letters here (consonants) or fewer (51 vowels: 15 names); the letter assignment is an assumption]
+51,anuttamā,ḷ,0.5,0,[UNCERTAIN: the text gives more names than letters here (consonants) or fewer (51 vowels: 15 names); the letter assignment is an assumption]
+51,divyakramā,ḹ,0.5,0,[UNCERTAIN: the text gives more names than letters here (consonants) or fewer (51 vowels: 15 names); the letter assignment is an assumption]
+51,divyabhogā,e,0.5,0,[UNCERTAIN: the text gives more names than letters here (consonants) or fewer (51 vowels: 15 names); the letter assignment is an assumption]
+51,divyamālyānulepinī,ai,0.5,0,[UNCERTAIN: the text gives more names than letters here (consonants) or fewer (51 vowels: 15 names); the letter assignment is an assumption]
+51,śuklācchavasanā,o,0.5,0,[UNCERTAIN: the text gives more names than letters here (consonants) or fewer (51 vowels: 15 names); the letter assignment is an assumption]
+51,sarvartukusumocitā,aṃ,0.5,0,[UNCERTAIN: the text gives more names than letters here (consonants) or fewer (51 vowels: 15 names); the letter assignment is an assumption]
+51,sarvaiśvaryaguṇopetā,ka,0.5,0,[UNCERTAIN: the text gives more names than letters here (consonants) or fewer (51 vowels: 15 names); the letter assignment is an assumption]
+51,praṇavāgrasambhavā,kha,0.5,0,[UNCERTAIN: the text gives more names than letters here (consonants) or fewer (51 vowels: 15 names); the letter assignment is an assumption]
+51,vyañjanā,ga,0.5,0,[UNCERTAIN: the text gives more names than letters here (consonants) or fewer (51 vowels: 15 names); the letter assignment is an assumption]
+51,vyañjakā,gha,0.5,0,[UNCERTAIN: the text gives more names than letters here (consonants) or fewer (51 vowels: 15 names); the letter assignment is an assumption]
+51,vyaktā,ṅa,0.5,0,[UNCERTAIN: the text gives more names than letters here (consonants) or fewer (51 vowels: 15 names); the letter assignment is an assumption]
+51,sarvavarṇānuvartinī,ca,0.5,0,[UNCERTAIN: the text gives more names than letters here (consonants) or fewer (51 vowels: 15 names); the letter assignment is an assumption]
+51,jaganmātā,cha,0.5,0,[UNCERTAIN: the text gives more names than letters here (consonants) or fewer (51 vowels: 15 names); the letter assignment is an assumption]
+51,abhayakarī,ja,0.5,0,[UNCERTAIN: the text gives more names than letters here (consonants) or fewer (51 vowels: 15 names); the letter assignment is an assumption]
+51,bhūtadhātrī,jha,0.5,0,[UNCERTAIN: the text gives more names than letters here (consonants) or fewer (51 vowels: 15 names); the letter assignment is an assumption]
+51,sudurlabhā,ña,0.5,0,[UNCERTAIN: the text gives more names than letters here (consonants) or fewer (51 vowels: 15 names); the letter assignment is an assumption]
+51,kāminī,ṭa,0.5,0,[UNCERTAIN: the text gives more names than letters here (consonants) or fewer (51 vowels: 15 names); the letter assignment is an assumption]
+51,daṇḍinī,ṭha,0.5,0,[UNCERTAIN: the text gives more names than letters here (consonants) or fewer (51 vowels: 15 names); the letter assignment is an assumption]
+51,daṇḍyā,ḍa,0.5,0,[UNCERTAIN: the text gives more names than letters here (consonants) or fewer (51 vowels: 15 names); the letter assignment is an assumption]
+51,khaḍgamudgarapāṇinī,ḍha,0.5,0,[UNCERTAIN: the text gives more names than letters here (consonants) or fewer (51 vowels: 15 names); the letter assignment is an assumption]
+51,śastrāstradarśinī,ṇa,0.5,0,[UNCERTAIN: the text gives more names than letters here (consonants) or fewer (51 vowels: 15 names); the letter assignment is an assumption]
+51,bījā,ta,0.5,0,[UNCERTAIN: the text gives more names than letters here (consonants) or fewer (51 vowels: 15 names); the letter assignment is an assumption]
+51,vibījā,tha,0.5,0,[UNCERTAIN: the text gives more names than letters here (consonants) or fewer (51 vowels: 15 names); the letter assignment is an assumption]
+51,bījinī,da,0.5,0,[UNCERTAIN: the text gives more names than letters here (consonants) or fewer (51 vowels: 15 names); the letter assignment is an assumption]
+51,vācaspatipriyā,na,0.5,0,[UNCERTAIN: the text gives more names than letters here (consonants) or fewer (51 vowels: 15 names); the letter assignment is an assumption]
+51,dīkṣā,pa,0.5,0,[UNCERTAIN: the text gives more names than letters here (consonants) or fewer (51 vowels: 15 names); the letter assignment is an assumption]
+51,parīkṣā,pha,0.5,0,[UNCERTAIN: the text gives more names than letters here (consonants) or fewer (51 vowels: 15 names); the letter assignment is an assumption]
+51,śivasambhavā,ba,0.5,0,[UNCERTAIN: the text gives more names than letters here (consonants) or fewer (51 vowels: 15 names); the letter assignment is an assumption]
+51,rājasī,bha,0.5,0,[UNCERTAIN: the text gives more names than letters here (consonants) or fewer (51 vowels: 15 names); the letter assignment is an assumption]
+51,tāmasī,ma,0.5,0,[UNCERTAIN: the text gives more names than letters here (consonants) or fewer (51 vowels: 15 names); the letter assignment is an assumption]
+51,satyā,ya,0.5,0,[UNCERTAIN: the text gives more names than letters here (consonants) or fewer (51 vowels: 15 names); the letter assignment is an assumption]
+51,sattvodriktā,ra,0.5,0,[UNCERTAIN: the text gives more names than letters here (consonants) or fewer (51 vowels: 15 names); the letter assignment is an assumption]
+51,vimohinī,la,0.5,0,[UNCERTAIN: the text gives more names than letters here (consonants) or fewer (51 vowels: 15 names); the letter assignment is an assumption]
+51,atītānāgatajñānā,va,0.5,0,[UNCERTAIN: the text gives more names than letters here (consonants) or fewer (51 vowels: 15 names); the letter assignment is an assumption]
+51,vartamānāpadeśinī,śa,0.5,0,[UNCERTAIN: the text gives more names than letters here (consonants) or fewer (51 vowels: 15 names); the letter assignment is an assumption]
+51,āptopadeśinī,ṣa,0.5,0,[UNCERTAIN: the text gives more names than letters here (consonants) or fewer (51 vowels: 15 names); the letter assignment is an assumption]
+51,saṃvit,sa,0.5,0,[UNCERTAIN: the text gives more names than letters here (consonants) or fewer (51 vowels: 15 names); the letter assignment is an assumption]
+51,sattvabodhā,ha,0.5,0,[UNCERTAIN: the text gives more names than letters here (consonants) or fewer (51 vowels: 15 names); the letter assignment is an assumption]
+51,dharādharā,kṣa,0.5,0,[UNCERTAIN: the text gives more names than letters here (consonants) or fewer (51 vowels: 15 names); the letter assignment is an assumption]
+52,vijayā,a,0.9,0,Śrīvidyārṇava vijayāmātṛkā 3.1-6 (M00217 L4572-4590): 16 vowel powers (closed by svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+52,jayadā,ā,0.9,0,Śrīvidyārṇava vijayāmātṛkā 3.1-6 (M00217 L4572-4590): 16 vowel powers (closed by svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+52,jaitrī,i,0.9,0,Śrīvidyārṇava vijayāmātṛkā 3.1-6 (M00217 L4572-4590): 16 vowel powers (closed by svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+52,ajitā,ī,0.9,0,Śrīvidyārṇava vijayāmātṛkā 3.1-6 (M00217 L4572-4590): 16 vowel powers (closed by svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+52,vāmalocanā,u,0.9,0,Śrīvidyārṇava vijayāmātṛkā 3.1-6 (M00217 L4572-4590): 16 vowel powers (closed by svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+52,pratiṣṭhā,ū,0.9,0,Śrīvidyārṇava vijayāmātṛkā 3.1-6 (M00217 L4572-4590): 16 vowel powers (closed by svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+52,antaḥsthitā,ṛ,0.9,0,Śrīvidyārṇava vijayāmātṛkā 3.1-6 (M00217 L4572-4590): 16 vowel powers (closed by svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+52,mātā,ṝ,0.9,0,Śrīvidyārṇava vijayāmātṛkā 3.1-6 (M00217 L4572-4590): 16 vowel powers (closed by svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+52,jinā,ḷ,0.9,0,Śrīvidyārṇava vijayāmātṛkā 3.1-6 (M00217 L4572-4590): 16 vowel powers (closed by svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+52,māyā,ḹ,0.9,0,Śrīvidyārṇava vijayāmātṛkā 3.1-6 (M00217 L4572-4590): 16 vowel powers (closed by svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+52,kulodbhavā,e,0.9,0,Śrīvidyārṇava vijayāmātṛkā 3.1-6 (M00217 L4572-4590): 16 vowel powers (closed by svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+52,kṛśāṅgī,ai,0.9,0,Śrīvidyārṇava vijayāmātṛkā 3.1-6 (M00217 L4572-4590): 16 vowel powers (closed by svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+52,vāyavī,o,0.9,0,Śrīvidyārṇava vijayāmātṛkā 3.1-6 (M00217 L4572-4590): 16 vowel powers (closed by svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+52,kṣāmā,au,0.9,0,Śrīvidyārṇava vijayāmātṛkā 3.1-6 (M00217 L4572-4590): 16 vowel powers (closed by svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+52,kṣāmakhaṇḍā,aṃ,0.9,0,Śrīvidyārṇava vijayāmātṛkā 3.1-6 (M00217 L4572-4590): 16 vowel powers (closed by svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+52,trilocanā,aḥ,0.9,0,Śrīvidyārṇava vijayāmātṛkā 3.1-6 (M00217 L4572-4590): 16 vowel powers (closed by svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+52,kāmā,ka,0.9,0,Śrīvidyārṇava vijayāmātṛkā 3.1-6 (M00217 L4572-4590): 16 vowel powers (closed by svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+52,kāmeśvarī,kha,0.9,0,Śrīvidyārṇava vijayāmātṛkā 3.1-6 (M00217 L4572-4590): 16 vowel powers (closed by svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+52,ramā,ga,0.9,0,Śrīvidyārṇava vijayāmātṛkā 3.1-6 (M00217 L4572-4590): 16 vowel powers (closed by svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+52,kāmyā,gha,0.9,0,Śrīvidyārṇava vijayāmātṛkā 3.1-6 (M00217 L4572-4590): 16 vowel powers (closed by svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+52,kāmapriyā,ṅa,0.9,0,Śrīvidyārṇava vijayāmātṛkā 3.1-6 (M00217 L4572-4590): 16 vowel powers (closed by svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+52,kāmā,ca,0.9,0,Śrīvidyārṇava vijayāmātṛkā 3.1-6 (M00217 L4572-4590): 16 vowel powers (closed by svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+52,kāmacāravihāriṇī,cha,0.9,0,Śrīvidyārṇava vijayāmātṛkā 3.1-6 (M00217 L4572-4590): 16 vowel powers (closed by svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+52,tuccharāṅgī,ja,0.9,0,Śrīvidyārṇava vijayāmātṛkā 3.1-6 (M00217 L4572-4590): 16 vowel powers (closed by svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+52,nirālasyā,jha,0.9,0,Śrīvidyārṇava vijayāmātṛkā 3.1-6 (M00217 L4572-4590): 16 vowel powers (closed by svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+52,nīrujā,ña,0.9,0,Śrīvidyārṇava vijayāmātṛkā 3.1-6 (M00217 L4572-4590): 16 vowel powers (closed by svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+52,rujanāśinī,ṭa,0.9,0,Śrīvidyārṇava vijayāmātṛkā 3.1-6 (M00217 L4572-4590): 16 vowel powers (closed by svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+52,viśalyakaraṇī,ṭha,0.9,0,Śrīvidyārṇava vijayāmātṛkā 3.1-6 (M00217 L4572-4590): 16 vowel powers (closed by svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+52,śreṣṭhā,ḍa,0.9,0,Śrīvidyārṇava vijayāmātṛkā 3.1-6 (M00217 L4572-4590): 16 vowel powers (closed by svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+52,mṛtasañjīvanī,ḍha,0.9,0,Śrīvidyārṇava vijayāmātṛkā 3.1-6 (M00217 L4572-4590): 16 vowel powers (closed by svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+52,parā,ṇa,0.9,0,Śrīvidyārṇava vijayāmātṛkā 3.1-6 (M00217 L4572-4590): 16 vowel powers (closed by svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+52,sandhinī,ta,0.9,0,Śrīvidyārṇava vijayāmātṛkā 3.1-6 (M00217 L4572-4590): 16 vowel powers (closed by svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+52,cakranamitā,tha,0.9,0,Śrīvidyārṇava vijayāmātṛkā 3.1-6 (M00217 L4572-4590): 16 vowel powers (closed by svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+52,candrarekhā,da,0.9,0,Śrīvidyārṇava vijayāmātṛkā 3.1-6 (M00217 L4572-4590): 16 vowel powers (closed by svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+52,suvarṇikā,dha,0.9,0,Śrīvidyārṇava vijayāmātṛkā 3.1-6 (M00217 L4572-4590): 16 vowel powers (closed by svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+52,ratnamālā,na,0.9,0,Śrīvidyārṇava vijayāmātṛkā 3.1-6 (M00217 L4572-4590): 16 vowel powers (closed by svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+52,agrilokasthā,pa,0.9,0,Śrīvidyārṇava vijayāmātṛkā 3.1-6 (M00217 L4572-4590): 16 vowel powers (closed by svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+52,śaśāṅkāvayavāṅkitā,pha,0.9,0,Śrīvidyārṇava vijayāmātṛkā 3.1-6 (M00217 L4572-4590): 16 vowel powers (closed by svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+52,tārātītā,ba,0.9,0,Śrīvidyārṇava vijayāmātṛkā 3.1-6 (M00217 L4572-4590): 16 vowel powers (closed by svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+52,tārayantī,bha,0.9,0,Śrīvidyārṇava vijayāmātṛkā 3.1-6 (M00217 L4572-4590): 16 vowel powers (closed by svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+52,bhūrī,ma,0.9,0,Śrīvidyārṇava vijayāmātṛkā 3.1-6 (M00217 L4572-4590): 16 vowel powers (closed by svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+52,bhūriprabhā,ya,0.9,0,Śrīvidyārṇava vijayāmātṛkā 3.1-6 (M00217 L4572-4590): 16 vowel powers (closed by svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+52,svarā,ra,0.9,0,Śrīvidyārṇava vijayāmātṛkā 3.1-6 (M00217 L4572-4590): 16 vowel powers (closed by svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+52,kṣetrajñā,la,0.9,0,Śrīvidyārṇava vijayāmātṛkā 3.1-6 (M00217 L4572-4590): 16 vowel powers (closed by svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+52,bhūriśuddhā,va,0.9,0,Śrīvidyārṇava vijayāmātṛkā 3.1-6 (M00217 L4572-4590): 16 vowel powers (closed by svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+52,mantrahuṅkārarūpiṇī,śa,0.9,0,Śrīvidyārṇava vijayāmātṛkā 3.1-6 (M00217 L4572-4590): 16 vowel powers (closed by svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+52,jyotirjñānā,ṣa,0.9,0,Śrīvidyārṇava vijayāmātṛkā 3.1-6 (M00217 L4572-4590): 16 vowel powers (closed by svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+52,grahagati,sa,0.9,0,Śrīvidyārṇava vijayāmātṛkā 3.1-6 (M00217 L4572-4590): 16 vowel powers (closed by svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+52,sarvaprāṇabhṛtāṃvarā,ha,0.9,0,Śrīvidyārṇava vijayāmātṛkā 3.1-6 (M00217 L4572-4590): 16 vowel powers (closed by svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
 53,sarvamaṅgalikā,a,0.85,0,hand rebuild: Śrīvidyārṇava sarvamaṅgalāmātṛkā 3-1..3-7 (L4596-4615): 16 + 35 (kāmikāśaktiratulā = kāmikāśaktiḥ + atulā); backup
 53,bhavyā,ā,0.85,0,hand rebuild: Śrīvidyārṇava sarvamaṅgalāmātṛkā 3-1..3-7 (L4596-4615): 16 + 35 (kāmikāśaktiratulā = kāmikāśaktiḥ + atulā); backup
 53,maṅgalā,i,0.85,0,hand rebuild: Śrīvidyārṇava sarvamaṅgalāmātṛkā 3-1..3-7 (L4596-4615): 16 + 35 (kāmikāśaktiratulā = kāmikāśaktiḥ + atulā); backup
@@ -2589,53 +2615,55 @@ tradition_id,term,letter,confidence,is_variant,source_line
 53,kalpāntadahanajvālā,ha,0.85,0,hand rebuild: Śrīvidyārṇava sarvamaṅgalāmātṛkā 3-1..3-7 (L4596-4615): 16 + 35 (kāmikāśaktiratulā = kāmikāśaktiḥ + atulā); backup
 53,sadvṛttiḥ,ḻa,0.85,0,hand rebuild: Śrīvidyārṇava sarvamaṅgalāmātṛkā 3-1..3-7 (L4596-4615): 16 + 35 (kāmikāśaktiratulā = kāmikāśaktiḥ + atulā); backup
 53,vyālabhūṣaṇā,kṣa,0.85,0,hand rebuild: Śrīvidyārṇava sarvamaṅgalāmātṛkā 3-1..3-7 (L4596-4615): 16 + 35 (kāmikāśaktiratulā = kāmikāśaktiḥ + atulā); backup
-54,jvālinī,a,0.8,0,
-54,mahājvālā,ā,0.8,0,
-54,jvālāmālā,i,0.8,0,
-54,mahojjvalā,ī,0.8,0,
-54,dvibhujā,u,0.8,0,
-54,saumyavadanā,ū,0.8,0,
-54,jñānapustakadhāriṇī,ṛ,0.8,0,
-54,kapardinī,ṝ,0.8,0,
-54,kṛtābhyā,ḷ,0.8,0,
-54,brahmāṇī,ḹ,0.8,0,
-54,svātmavedinī,e,0.8,0,
-54,ātmajñānāmṛtā,ai,0.8,0,
-54,nandinī,o,0.8,0,
-54,romaharṣiṇī,au,0.8,0,
-54,kālī,ka,0.8,0,
-54,dyutiḥ,kha,0.8,0,
-54,matiḥ,ga,0.8,0,
-54,viṣayecchā,gha,0.8,0,
-54,viśvagarbhā,ṅa,0.8,0,
-54,ādhārī,ca,0.8,0,
-54,sarvabhāvinī,cha,0.8,0,
-54,kātyāyanī,ja,0.8,0,
-54,kālayātā,jha,0.8,0,
-54,kuṭilā,ña,0.8,0,
-54,animeṣikī,ṭa,0.8,0,
-54,nāḍī,ṭha,0.8,0,
-54,muhūrtā,ḍa,0.8,0,
-54,horātriḥ,ḍha,0.8,0,
-54,tuṭiḥ,ṇa,0.8,0,
-54,kālavibhedinī,ta,0.8,0,
-54,somasūryāgnimadhyasthā,tha,0.8,0,
-54,māyātītā,da,0.8,0,
-54,sunirmalā,dha,0.8,0,
-54,kevalā,na,0.8,0,
-54,niṣkalā,pa,0.8,0,
-54,vyāpinī,ba,0.8,0,
-54,vyomavigrahā,bha,0.8,0,
-54,svacchandabhairavī,ma,0.8,0,
-54,vyomā,ya,0.8,0,
-54,vyomātītā,ra,0.8,0,
-54,paresthitā,la,0.8,0,
-54,stutiḥ,va,0.8,0,
-54,stavyā,śa,0.8,0,
-54,nutiḥ,ṣa,0.8,0,
-54,pūjyā,sa,0.8,0,
-54,pūjārhā,ha,0.8,0,
-54,pūjakapriyā,kṣa,0.8,0,
+54,jvālinī,a,0.5,0,[UNCERTAIN: the text gives 15 vowel names for 16 vowels]
+54,mahājvālā,ā,0.5,0,[UNCERTAIN: the text gives 15 vowel names for 16 vowels]
+54,jvālāmālā,i,0.5,0,[UNCERTAIN: the text gives 15 vowel names for 16 vowels]
+54,mahojjvalā,ī,0.5,0,[UNCERTAIN: the text gives 15 vowel names for 16 vowels]
+54,dvibhujā,u,0.5,0,[UNCERTAIN: the text gives 15 vowel names for 16 vowels]
+54,saumyavadanā,ū,0.5,0,[UNCERTAIN: the text gives 15 vowel names for 16 vowels]
+54,jñānapustakadhāriṇī,ṛ,0.5,0,[UNCERTAIN: the text gives 15 vowel names for 16 vowels]
+54,kapardinī,ṝ,0.5,0,[UNCERTAIN: the text gives 15 vowel names for 16 vowels]
+54,kṛtābhyā,ḷ,0.5,0,[UNCERTAIN: the text gives 15 vowel names for 16 vowels]
+54,brahmāṇī,ḹ,0.5,0,[UNCERTAIN: the text gives 15 vowel names for 16 vowels]
+54,svātmavedinī,e,0.5,0,[UNCERTAIN: the text gives 15 vowel names for 16 vowels]
+54,ātmajñānāmṛtā,ai,0.5,0,[UNCERTAIN: the text gives 15 vowel names for 16 vowels]
+54,nandinī,o,0.5,0,[UNCERTAIN: the text gives 15 vowel names for 16 vowels]
+54,romaharṣiṇī,au,0.5,0,[UNCERTAIN: the text gives 15 vowel names for 16 vowels]
+54,kānti,ka,0.9,0,Śrīvidyārṇava jvālāmālinīmātṛkā 3.3-6 (M00217 L4625-4637): 35 consonant powers ka-kṣa (incl. ḻa); rebuilt 2026-11-30
+54,kālī,kha,0.9,0,Śrīvidyārṇava jvālāmālinīmātṛkā 3.3-6 (M00217 L4625-4637): 35 consonant powers ka-kṣa (incl. ḻa); rebuilt 2026-11-30
+54,dyuti,ga,0.9,0,Śrīvidyārṇava jvālāmālinīmātṛkā 3.3-6 (M00217 L4625-4637): 35 consonant powers ka-kṣa (incl. ḻa); rebuilt 2026-11-30
+54,mati,gha,0.9,0,Śrīvidyārṇava jvālāmālinīmātṛkā 3.3-6 (M00217 L4625-4637): 35 consonant powers ka-kṣa (incl. ḻa); rebuilt 2026-11-30
+54,viṣayecchā,ṅa,0.9,0,Śrīvidyārṇava jvālāmālinīmātṛkā 3.3-6 (M00217 L4625-4637): 35 consonant powers ka-kṣa (incl. ḻa); rebuilt 2026-11-30
+54,viśvagarbhā,ca,0.9,0,Śrīvidyārṇava jvālāmālinīmātṛkā 3.3-6 (M00217 L4625-4637): 35 consonant powers ka-kṣa (incl. ḻa); rebuilt 2026-11-30
+54,ādhārī,cha,0.9,0,Śrīvidyārṇava jvālāmālinīmātṛkā 3.3-6 (M00217 L4625-4637): 35 consonant powers ka-kṣa (incl. ḻa); rebuilt 2026-11-30
+54,sarvabhāvinī,ja,0.9,0,Śrīvidyārṇava jvālāmālinīmātṛkā 3.3-6 (M00217 L4625-4637): 35 consonant powers ka-kṣa (incl. ḻa); rebuilt 2026-11-30
+54,kātyāyanī,jha,0.9,0,Śrīvidyārṇava jvālāmālinīmātṛkā 3.3-6 (M00217 L4625-4637): 35 consonant powers ka-kṣa (incl. ḻa); rebuilt 2026-11-30
+54,kālayātā,ña,0.9,0,Śrīvidyārṇava jvālāmālinīmātṛkā 3.3-6 (M00217 L4625-4637): 35 consonant powers ka-kṣa (incl. ḻa); rebuilt 2026-11-30
+54,kuṭilā,ṭa,0.9,0,Śrīvidyārṇava jvālāmālinīmātṛkā 3.3-6 (M00217 L4625-4637): 35 consonant powers ka-kṣa (incl. ḻa); rebuilt 2026-11-30
+54,animeṣikī,ṭha,0.9,0,Śrīvidyārṇava jvālāmālinīmātṛkā 3.3-6 (M00217 L4625-4637): 35 consonant powers ka-kṣa (incl. ḻa); rebuilt 2026-11-30
+54,nāḍī,ḍa,0.9,0,Śrīvidyārṇava jvālāmālinīmātṛkā 3.3-6 (M00217 L4625-4637): 35 consonant powers ka-kṣa (incl. ḻa); rebuilt 2026-11-30
+54,muhūrtā,ḍha,0.9,0,Śrīvidyārṇava jvālāmālinīmātṛkā 3.3-6 (M00217 L4625-4637): 35 consonant powers ka-kṣa (incl. ḻa); rebuilt 2026-11-30
+54,ahorātri,ṇa,0.9,0,Śrīvidyārṇava jvālāmālinīmātṛkā 3.3-6 (M00217 L4625-4637): 35 consonant powers ka-kṣa (incl. ḻa); rebuilt 2026-11-30
+54,tuṭi,ta,0.9,0,Śrīvidyārṇava jvālāmālinīmātṛkā 3.3-6 (M00217 L4625-4637): 35 consonant powers ka-kṣa (incl. ḻa); rebuilt 2026-11-30
+54,kālavibhedinī,tha,0.9,0,Śrīvidyārṇava jvālāmālinīmātṛkā 3.3-6 (M00217 L4625-4637): 35 consonant powers ka-kṣa (incl. ḻa); rebuilt 2026-11-30
+54,somasūryāgnimadhyasthā,da,0.9,0,Śrīvidyārṇava jvālāmālinīmātṛkā 3.3-6 (M00217 L4625-4637): 35 consonant powers ka-kṣa (incl. ḻa); rebuilt 2026-11-30
+54,māyātītā,dha,0.9,0,Śrīvidyārṇava jvālāmālinīmātṛkā 3.3-6 (M00217 L4625-4637): 35 consonant powers ka-kṣa (incl. ḻa); rebuilt 2026-11-30
+54,sunirmalā,na,0.9,0,Śrīvidyārṇava jvālāmālinīmātṛkā 3.3-6 (M00217 L4625-4637): 35 consonant powers ka-kṣa (incl. ḻa); rebuilt 2026-11-30
+54,kevalā,pa,0.9,0,Śrīvidyārṇava jvālāmālinīmātṛkā 3.3-6 (M00217 L4625-4637): 35 consonant powers ka-kṣa (incl. ḻa); rebuilt 2026-11-30
+54,niṣkalā,pha,0.9,0,Śrīvidyārṇava jvālāmālinīmātṛkā 3.3-6 (M00217 L4625-4637): 35 consonant powers ka-kṣa (incl. ḻa); rebuilt 2026-11-30
+54,śuddhā,ba,0.9,0,Śrīvidyārṇava jvālāmālinīmātṛkā 3.3-6 (M00217 L4625-4637): 35 consonant powers ka-kṣa (incl. ḻa); rebuilt 2026-11-30
+54,vyāpinī,bha,0.9,0,Śrīvidyārṇava jvālāmālinīmātṛkā 3.3-6 (M00217 L4625-4637): 35 consonant powers ka-kṣa (incl. ḻa); rebuilt 2026-11-30
+54,vyomavigrahā,ma,0.9,0,Śrīvidyārṇava jvālāmālinīmātṛkā 3.3-6 (M00217 L4625-4637): 35 consonant powers ka-kṣa (incl. ḻa); rebuilt 2026-11-30
+54,svacchandabhairavī,ya,0.9,0,Śrīvidyārṇava jvālāmālinīmātṛkā 3.3-6 (M00217 L4625-4637): 35 consonant powers ka-kṣa (incl. ḻa); rebuilt 2026-11-30
+54,vyomā,ra,0.9,0,Śrīvidyārṇava jvālāmālinīmātṛkā 3.3-6 (M00217 L4625-4637): 35 consonant powers ka-kṣa (incl. ḻa); rebuilt 2026-11-30
+54,vyomātītā,la,0.9,0,Śrīvidyārṇava jvālāmālinīmātṛkā 3.3-6 (M00217 L4625-4637): 35 consonant powers ka-kṣa (incl. ḻa); rebuilt 2026-11-30
+54,paresthitā,va,0.9,0,Śrīvidyārṇava jvālāmālinīmātṛkā 3.3-6 (M00217 L4625-4637): 35 consonant powers ka-kṣa (incl. ḻa); rebuilt 2026-11-30
+54,stuti,śa,0.9,0,Śrīvidyārṇava jvālāmālinīmātṛkā 3.3-6 (M00217 L4625-4637): 35 consonant powers ka-kṣa (incl. ḻa); rebuilt 2026-11-30
+54,stavyā,ṣa,0.9,0,Śrīvidyārṇava jvālāmālinīmātṛkā 3.3-6 (M00217 L4625-4637): 35 consonant powers ka-kṣa (incl. ḻa); rebuilt 2026-11-30
+54,nuti,sa,0.9,0,Śrīvidyārṇava jvālāmālinīmātṛkā 3.3-6 (M00217 L4625-4637): 35 consonant powers ka-kṣa (incl. ḻa); rebuilt 2026-11-30
+54,pūjyā,ha,0.9,0,Śrīvidyārṇava jvālāmālinīmātṛkā 3.3-6 (M00217 L4625-4637): 35 consonant powers ka-kṣa (incl. ḻa); rebuilt 2026-11-30
+54,pūjārhā,ḻa,0.9,0,Śrīvidyārṇava jvālāmālinīmātṛkā 3.3-6 (M00217 L4625-4637): 35 consonant powers ka-kṣa (incl. ḻa); rebuilt 2026-11-30
+54,pūjakapriyā,kṣa,0.9,0,Śrīvidyārṇava jvālāmālinīmātṛkā 3.3-6 (M00217 L4625-4637): 35 consonant powers ka-kṣa (incl. ḻa); rebuilt 2026-11-30
 55,vicitrā,a,0.85,0,hand rebuild: Śrīvidyārṇava vicitrāmātṛkā 3-1..3-6 (L4641-4657): 16 (madhyamānāmikātmika = madhyamā + anāmikātmikā; LOWER CONFIDENCE for vowels from apasandhi) + 34 (purajidrājñī one name); backup
 55,citravasanā,ā,0.85,0,hand rebuild: Śrīvidyārṇava vicitrāmātṛkā 3-1..3-6 (L4641-4657): 16 (madhyamānāmikātmika = madhyamā + anāmikātmikā; LOWER CONFIDENCE for vowels from apasandhi) + 34 (purajidrājñī one name); backup
 55,citriṇī,i,0.85,0,hand rebuild: Śrīvidyārṇava vicitrāmātṛkā 3-1..3-6 (L4641-4657): 16 (madhyamānāmikātmika = madhyamā + anāmikātmikā; LOWER CONFIDENCE for vowels from apasandhi) + 34 (purajidrājñī one name); backup
@@ -2686,48 +2714,54 @@ tradition_id,term,letter,confidence,is_variant,source_line
 55,parā,sa,0.85,0,hand rebuild: Śrīvidyārṇava vicitrāmātṛkā 3-1..3-6 (L4641-4657): 16 (madhyamānāmikātmika = madhyamā + anāmikātmikā; LOWER CONFIDENCE for vowels from apasandhi) + 34 (purajidrājñī one name); backup
 55,tattvāvalokā,ha,0.85,0,hand rebuild: Śrīvidyārṇava vicitrāmātṛkā 3-1..3-6 (L4641-4657): 16 (madhyamānāmikātmika = madhyamā + anāmikātmikā; LOWER CONFIDENCE for vowels from apasandhi) + 34 (purajidrājñī one name); backup
 55,purajidrājñī,kṣa,0.85,0,hand rebuild: Śrīvidyārṇava vicitrāmātṛkā 3-1..3-6 (L4641-4657): 16 (madhyamānāmikātmika = madhyamā + anāmikātmikā; LOWER CONFIDENCE for vowels from apasandhi) + 34 (purajidrājñī one name); backup
-56,kauśikī,ā,0.8,0,
-56,cogrā,i,0.8,0,
-56,caṇḍā,ī,0.8,0,
-56,māheśvarī,u,0.8,0,
-56,viśveśvarī,ū,0.8,0,
-56,jagaddhātrī,ṛ,0.8,0,
-56,sthitisaṃhārakāriṇī,ṝ,0.8,0,
-56,yoganidrā,ḷ,0.8,0,
-56,bhagavatī,ḹ,0.8,0,
-56,devī,e,0.8,0,
-56,sudhā,o,0.8,0,
-56,sṛṣṭiḥ,au,0.8,0,
-56,āhutiḥ,aṃ,0.8,0,
-56,ramā,cha,0.8,0,
-56,stutiḥ,ṭa,0.8,0,
-56,puṣṭiḥ,ṭha,0.8,0,
-56,sthitiḥ,ḍa,0.8,0,
-56,gatiḥ,ḍha,0.8,0,
-56,ratiḥ,ṇa,0.8,0,
-56,dhṛtiḥ,ta,0.8,0,
-56,nītiḥ,tha,0.8,0,
-56,vibhūtiḥ,da,0.8,0,
-56,bhṛtiḥ,dha,0.8,0,
-56,unnatiḥ,na,0.8,0,
-56,kṣitiḥ,pa,0.8,0,
-56,kṣāntiḥ,pha,0.8,0,
-56,kṣatiḥ,ba,0.8,0,
-56,śāntiḥ,ma,0.8,0,
-56,klāntiḥ,ya,0.8,0,
-56,mahādyutiḥ,ra,0.8,0,
-56,kṣut,la,0.8,0,
-56,pipāsā,va,0.8,0,
-56,spṛhā,śa,0.8,0,
-56,lajjā,ṣa,0.8,0,
-56,nidrā,sa,0.8,0,
-56,mudrā,ha,0.8,0,
-56,cidātmikā,kṣa,0.8,0,
-56,girijā,ka,0.8,0,
-56,bhāratī,kha,0.8,0,
-56,śacī,ga,0.8,0,
-56,saṃjñā,gha,0.8,0,
-56,vibhāvarī,ṅa,0.8,0,
+56,kauśikī,ā,0.5,0,[UNCERTAIN: the text gives 17 vowel names for 16 vowels]
+56,cogrā,i,0.5,0,[UNCERTAIN: the text gives 17 vowel names for 16 vowels]
+56,caṇḍā,ī,0.5,0,[UNCERTAIN: the text gives 17 vowel names for 16 vowels]
+56,māheśvarī,u,0.5,0,[UNCERTAIN: the text gives 17 vowel names for 16 vowels]
+56,viśveśvarī,ū,0.5,0,[UNCERTAIN: the text gives 17 vowel names for 16 vowels]
+56,jagaddhātrī,ṛ,0.5,0,[UNCERTAIN: the text gives 17 vowel names for 16 vowels]
+56,sthitisaṃhārakāriṇī,ṝ,0.5,0,[UNCERTAIN: the text gives 17 vowel names for 16 vowels]
+56,yoganidrā,ḷ,0.5,0,[UNCERTAIN: the text gives 17 vowel names for 16 vowels]
+56,bhagavatī,ḹ,0.5,0,[UNCERTAIN: the text gives 17 vowel names for 16 vowels]
+56,devī,e,0.5,0,[UNCERTAIN: the text gives 17 vowel names for 16 vowels]
+56,sudhā,o,0.5,0,[UNCERTAIN: the text gives 17 vowel names for 16 vowels]
+56,sṛṣṭiḥ,au,0.5,0,[UNCERTAIN: the text gives 17 vowel names for 16 vowels]
+56,āhutiḥ,aṃ,0.5,0,[UNCERTAIN: the text gives 17 vowel names for 16 vowels]
+56,kalā,ka,0.9,0,Śrīvidyārṇava durgāmātṛkā 3.3-5 (M00217 L4667-4674): 35 consonant powers ka-kṣa in order; rebuilt 2026-11-30
+56,māyā,kha,0.9,0,Śrīvidyārṇava durgāmātṛkā 3.3-5 (M00217 L4667-4674): 35 consonant powers ka-kṣa in order; rebuilt 2026-11-30
+56,ramā,ga,0.9,0,Śrīvidyārṇava durgāmātṛkā 3.3-5 (M00217 L4667-4674): 35 consonant powers ka-kṣa in order; rebuilt 2026-11-30
+56,jyeṣṭhā,gha,0.9,0,Śrīvidyārṇava durgāmātṛkā 3.3-5 (M00217 L4667-4674): 35 consonant powers ka-kṣa in order; rebuilt 2026-11-30
+56,stuti,ṅa,0.9,0,Śrīvidyārṇava durgāmātṛkā 3.3-5 (M00217 L4667-4674): 35 consonant powers ka-kṣa in order; rebuilt 2026-11-30
+56,puṣṭi,ca,0.9,0,Śrīvidyārṇava durgāmātṛkā 3.3-5 (M00217 L4667-4674): 35 consonant powers ka-kṣa in order; rebuilt 2026-11-30
+56,sthiti,cha,0.9,0,Śrīvidyārṇava durgāmātṛkā 3.3-5 (M00217 L4667-4674): 35 consonant powers ka-kṣa in order; rebuilt 2026-11-30
+56,gati,ja,0.9,0,Śrīvidyārṇava durgāmātṛkā 3.3-5 (M00217 L4667-4674): 35 consonant powers ka-kṣa in order; rebuilt 2026-11-30
+56,rati,jha,0.9,0,Śrīvidyārṇava durgāmātṛkā 3.3-5 (M00217 L4667-4674): 35 consonant powers ka-kṣa in order; rebuilt 2026-11-30
+56,prīti,ña,0.9,0,Śrīvidyārṇava durgāmātṛkā 3.3-5 (M00217 L4667-4674): 35 consonant powers ka-kṣa in order; rebuilt 2026-11-30
+56,dhṛti,ṭa,0.9,0,Śrīvidyārṇava durgāmātṛkā 3.3-5 (M00217 L4667-4674): 35 consonant powers ka-kṣa in order; rebuilt 2026-11-30
+56,nīti,ṭha,0.9,0,Śrīvidyārṇava durgāmātṛkā 3.3-5 (M00217 L4667-4674): 35 consonant powers ka-kṣa in order; rebuilt 2026-11-30
+56,vibhūti,ḍa,0.9,0,Śrīvidyārṇava durgāmātṛkā 3.3-5 (M00217 L4667-4674): 35 consonant powers ka-kṣa in order; rebuilt 2026-11-30
+56,bhṛti,ḍha,0.9,0,Śrīvidyārṇava durgāmātṛkā 3.3-5 (M00217 L4667-4674): 35 consonant powers ka-kṣa in order; rebuilt 2026-11-30
+56,unnati,ṇa,0.9,0,Śrīvidyārṇava durgāmātṛkā 3.3-5 (M00217 L4667-4674): 35 consonant powers ka-kṣa in order; rebuilt 2026-11-30
+56,kṣiti,ta,0.9,0,Śrīvidyārṇava durgāmātṛkā 3.3-5 (M00217 L4667-4674): 35 consonant powers ka-kṣa in order; rebuilt 2026-11-30
+56,kṣānti,tha,0.9,0,Śrīvidyārṇava durgāmātṛkā 3.3-5 (M00217 L4667-4674): 35 consonant powers ka-kṣa in order; rebuilt 2026-11-30
+56,kṣati,da,0.9,0,Śrīvidyārṇava durgāmātṛkā 3.3-5 (M00217 L4667-4674): 35 consonant powers ka-kṣa in order; rebuilt 2026-11-30
+56,kānti,dha,0.9,0,Śrīvidyārṇava durgāmātṛkā 3.3-5 (M00217 L4667-4674): 35 consonant powers ka-kṣa in order; rebuilt 2026-11-30
+56,śānti,na,0.9,0,Śrīvidyārṇava durgāmātṛkā 3.3-5 (M00217 L4667-4674): 35 consonant powers ka-kṣa in order; rebuilt 2026-11-30
+56,klānti,pa,0.9,0,Śrīvidyārṇava durgāmātṛkā 3.3-5 (M00217 L4667-4674): 35 consonant powers ka-kṣa in order; rebuilt 2026-11-30
+56,mahādyuti,pha,0.9,0,Śrīvidyārṇava durgāmātṛkā 3.3-5 (M00217 L4667-4674): 35 consonant powers ka-kṣa in order; rebuilt 2026-11-30
+56,kṣut,ba,0.9,0,Śrīvidyārṇava durgāmātṛkā 3.3-5 (M00217 L4667-4674): 35 consonant powers ka-kṣa in order; rebuilt 2026-11-30
+56,pipāsā,bha,0.9,0,Śrīvidyārṇava durgāmātṛkā 3.3-5 (M00217 L4667-4674): 35 consonant powers ka-kṣa in order; rebuilt 2026-11-30
+56,spṛhā,ma,0.9,0,Śrīvidyārṇava durgāmātṛkā 3.3-5 (M00217 L4667-4674): 35 consonant powers ka-kṣa in order; rebuilt 2026-11-30
+56,lajjā,ya,0.9,0,Śrīvidyārṇava durgāmātṛkā 3.3-5 (M00217 L4667-4674): 35 consonant powers ka-kṣa in order; rebuilt 2026-11-30
+56,nidrā,ra,0.9,0,Śrīvidyārṇava durgāmātṛkā 3.3-5 (M00217 L4667-4674): 35 consonant powers ka-kṣa in order; rebuilt 2026-11-30
+56,mudrā,la,0.9,0,Śrīvidyārṇava durgāmātṛkā 3.3-5 (M00217 L4667-4674): 35 consonant powers ka-kṣa in order; rebuilt 2026-11-30
+56,cidātmikā,va,0.9,0,Śrīvidyārṇava durgāmātṛkā 3.3-5 (M00217 L4667-4674): 35 consonant powers ka-kṣa in order; rebuilt 2026-11-30
+56,girijā,śa,0.9,0,Śrīvidyārṇava durgāmātṛkā 3.3-5 (M00217 L4667-4674): 35 consonant powers ka-kṣa in order; rebuilt 2026-11-30
+56,bhāratī,ṣa,0.9,0,Śrīvidyārṇava durgāmātṛkā 3.3-5 (M00217 L4667-4674): 35 consonant powers ka-kṣa in order; rebuilt 2026-11-30
+56,lakṣmī,sa,0.9,0,Śrīvidyārṇava durgāmātṛkā 3.3-5 (M00217 L4667-4674): 35 consonant powers ka-kṣa in order; rebuilt 2026-11-30
+56,śacī,ha,0.9,0,Śrīvidyārṇava durgāmātṛkā 3.3-5 (M00217 L4667-4674): 35 consonant powers ka-kṣa in order; rebuilt 2026-11-30
+56,saṃjñā,ḻa,0.9,0,Śrīvidyārṇava durgāmātṛkā 3.3-5 (M00217 L4667-4674): 35 consonant powers ka-kṣa in order; rebuilt 2026-11-30
+56,vibhāvarī,kṣa,0.9,0,Śrīvidyārṇava durgāmātṛkā 3.3-5 (M00217 L4667-4674): 35 consonant powers ka-kṣa in order; rebuilt 2026-11-30
 57,sarasvatī,a,0.85,0,hand rebuild: Śrīvidyārṇava sarasvatīmātṛkā 3-1..3-7 (L4678-4698): 16 + 34 (no ḻa); backup
 57,mantraśaktiḥ,ā,0.85,0,hand rebuild: Śrīvidyārṇava sarasvatīmātṛkā 3-1..3-7 (L4678-4698): 16 + 34 (no ḻa); backup
 57,vedamātā,i,0.85,0,hand rebuild: Śrīvidyārṇava sarasvatīmātṛkā 3-1..3-7 (L4678-4698): 16 + 34 (no ḻa); backup
@@ -3084,40 +3118,57 @@ tradition_id,term,letter,confidence,is_variant,source_line
 63,śaśinī,ha,0.85,0,hand rebuild: Śrīvidyārṇava pañcadaśī (sundarī) mātṛkā 3-1..3-8 (L4919-4940): 16 + 35; backup
 63,śāradā,ḻa,0.85,0,hand rebuild: Śrīvidyārṇava pañcadaśī (sundarī) mātṛkā 3-1..3-8 (L4919-4940): 16 + 35; backup
 63,candramaṇḍalamadhyagā,kṣa,0.85,0,hand rebuild: Śrīvidyārṇava pañcadaśī (sundarī) mātṛkā 3-1..3-8 (L4919-4940): 16 + 35; backup
-64,nādinī,ā,0.8,0,
-64,grasinī,i,0.8,0,
-64,priyadarśinī,ī,0.8,0,
-64,nivṛttiḥ,u,0.8,0,
-64,supratiṣṭhā,ū,0.8,0,
-64,guhyaśaktiḥ,ṛ,0.8,0,
-64,vajriṇī,ṝ,0.8,0,
-64,kapālinī,ḷ,0.8,0,
-64,jñānaśaktiḥ,aṃ,0.8,0,
-64,kriyā,aḥ,0.8,0,
-64,gāyatrī,ka,0.8,0,
-64,icchā,kha,0.8,0,
-64,muṇḍamālinī,ga,0.8,0,
-64,phaṭkārī,gha,0.8,0,
-64,vaṣaṭkārī,ṅa,0.8,0,
-64,svadhā,ca,0.8,0,
-64,svāhā,cha,0.8,0,
-64,hutipriyā,ja,0.8,0,
-64,vāmā,jha,0.8,0,
-64,raudrī,ṭa,0.8,0,
-64,brahmavādinī,ṭha,0.8,0,
-64,vedamayī,ḍa,0.8,0,
-64,jayantī,ḍha,0.8,0,
-64,raktadantikā,ṇa,0.8,0,
-64,jagajjaitrī,ta,0.8,0,
-64,caitanyamayī,tha,0.8,0,
-64,viśvaprabodhinī,da,0.8,0,
-64,kṣamā,dha,0.8,0,
-64,nidrā,na,0.8,0,
-64,rudraśaktiḥ,pa,0.8,0,
-64,huṃkārī,pha,0.8,0,
-64,viśvayoniḥ,ba,0.8,0,
-64,trayīmayī,bha,0.8,0,
-64,saṃsārabhayahantrī,ma,0.8,0,
+64,mālinī,a,0.9,0,Śrīvidyārṇava mālinyādimātṛkā 3.1-7 (M00217 L4944-4960): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 35 kādiśaktayaḥ; rebuilt 2026-11-30
+64,nādinī,ā,0.9,0,Śrīvidyārṇava mālinyādimātṛkā 3.1-7 (M00217 L4944-4960): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 35 kādiśaktayaḥ; rebuilt 2026-11-30
+64,grasinī,i,0.9,0,Śrīvidyārṇava mālinyādimātṛkā 3.1-7 (M00217 L4944-4960): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 35 kādiśaktayaḥ; rebuilt 2026-11-30
+64,priyadarśinī,ī,0.9,0,Śrīvidyārṇava mālinyādimātṛkā 3.1-7 (M00217 L4944-4960): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 35 kādiśaktayaḥ; rebuilt 2026-11-30
+64,nivṛtti,u,0.9,0,Śrīvidyārṇava mālinyādimātṛkā 3.1-7 (M00217 L4944-4960): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 35 kādiśaktayaḥ; rebuilt 2026-11-30
+64,supratiṣṭhā,ū,0.9,0,Śrīvidyārṇava mālinyādimātṛkā 3.1-7 (M00217 L4944-4960): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 35 kādiśaktayaḥ; rebuilt 2026-11-30
+64,vidyā,ṛ,0.9,0,Śrīvidyārṇava mālinyādimātṛkā 3.1-7 (M00217 L4944-4960): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 35 kādiśaktayaḥ; rebuilt 2026-11-30
+64,śānti,ṝ,0.9,0,Śrīvidyārṇava mālinyādimātṛkā 3.1-7 (M00217 L4944-4960): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 35 kādiśaktayaḥ; rebuilt 2026-11-30
+64,cāmuṇḍā,ḷ,0.9,0,Śrīvidyārṇava mālinyādimātṛkā 3.1-7 (M00217 L4944-4960): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 35 kādiśaktayaḥ; rebuilt 2026-11-30
+64,guhyaśakti,ḹ,0.9,0,Śrīvidyārṇava mālinyādimātṛkā 3.1-7 (M00217 L4944-4960): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 35 kādiśaktayaḥ; rebuilt 2026-11-30
+64,vajriṇī,e,0.9,0,Śrīvidyārṇava mālinyādimātṛkā 3.1-7 (M00217 L4944-4960): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 35 kādiśaktayaḥ; rebuilt 2026-11-30
+64,karālinī,ai,0.9,0,Śrīvidyārṇava mālinyādimātṛkā 3.1-7 (M00217 L4944-4960): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 35 kādiśaktayaḥ; rebuilt 2026-11-30
+64,kapālinī,o,0.9,0,Śrīvidyārṇava mālinyādimātṛkā 3.1-7 (M00217 L4944-4960): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 35 kādiśaktayaḥ; rebuilt 2026-11-30
+64,śivā,au,0.9,0,Śrīvidyārṇava mālinyādimātṛkā 3.1-7 (M00217 L4944-4960): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 35 kādiśaktayaḥ; rebuilt 2026-11-30
+64,jñānaśakti,aṃ,0.9,0,Śrīvidyārṇava mālinyādimātṛkā 3.1-7 (M00217 L4944-4960): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 35 kādiśaktayaḥ; rebuilt 2026-11-30
+64,kriyā,aḥ,0.9,0,Śrīvidyārṇava mālinyādimātṛkā 3.1-7 (M00217 L4944-4960): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 35 kādiśaktayaḥ; rebuilt 2026-11-30
+64,gāyatrī,ka,0.9,0,Śrīvidyārṇava mālinyādimātṛkā 3.1-7 (M00217 L4944-4960): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 35 kādiśaktayaḥ; rebuilt 2026-11-30
+64,icchā,kha,0.9,0,Śrīvidyārṇava mālinyādimātṛkā 3.1-7 (M00217 L4944-4960): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 35 kādiśaktayaḥ; rebuilt 2026-11-30
+64,sāvitrī,ga,0.9,0,Śrīvidyārṇava mālinyādimātṛkā 3.1-7 (M00217 L4944-4960): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 35 kādiśaktayaḥ; rebuilt 2026-11-30
+64,dehinī,gha,0.9,0,Śrīvidyārṇava mālinyādimātṛkā 3.1-7 (M00217 L4944-4960): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 35 kādiśaktayaḥ; rebuilt 2026-11-30
+64,muṇḍamālinī,ṅa,0.9,0,Śrīvidyārṇava mālinyādimātṛkā 3.1-7 (M00217 L4944-4960): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 35 kādiśaktayaḥ; rebuilt 2026-11-30
+64,phaṭkārī,ca,0.9,0,Śrīvidyārṇava mālinyādimātṛkā 3.1-7 (M00217 L4944-4960): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 35 kādiśaktayaḥ; rebuilt 2026-11-30
+64,vaṣaṭkārī,cha,0.9,0,Śrīvidyārṇava mālinyādimātṛkā 3.1-7 (M00217 L4944-4960): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 35 kādiśaktayaḥ; rebuilt 2026-11-30
+64,svadhā,ja,0.9,0,Śrīvidyārṇava mālinyādimātṛkā 3.1-7 (M00217 L4944-4960): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 35 kādiśaktayaḥ; rebuilt 2026-11-30
+64,svāhā,jha,0.9,0,Śrīvidyārṇava mālinyādimātṛkā 3.1-7 (M00217 L4944-4960): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 35 kādiśaktayaḥ; rebuilt 2026-11-30
+64,āhutipriyā,ña,0.9,0,Śrīvidyārṇava mālinyādimātṛkā 3.1-7 (M00217 L4944-4960): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 35 kādiśaktayaḥ; rebuilt 2026-11-30
+64,vāmā,ṭa,0.9,0,Śrīvidyārṇava mālinyādimātṛkā 3.1-7 (M00217 L4944-4960): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 35 kādiśaktayaḥ; rebuilt 2026-11-30
+64,jyeṣṭhā,ṭha,0.9,0,Śrīvidyārṇava mālinyādimātṛkā 3.1-7 (M00217 L4944-4960): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 35 kādiśaktayaḥ; rebuilt 2026-11-30
+64,raudrī,ḍa,0.9,0,Śrīvidyārṇava mālinyādimātṛkā 3.1-7 (M00217 L4944-4960): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 35 kādiśaktayaḥ; rebuilt 2026-11-30
+64,brahmāṇī,ḍha,0.9,0,Śrīvidyārṇava mālinyādimātṛkā 3.1-7 (M00217 L4944-4960): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 35 kādiśaktayaḥ; rebuilt 2026-11-30
+64,brahmavādinī,ṇa,0.9,0,Śrīvidyārṇava mālinyādimātṛkā 3.1-7 (M00217 L4944-4960): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 35 kādiśaktayaḥ; rebuilt 2026-11-30
+64,jayā,ta,0.9,0,Śrīvidyārṇava mālinyādimātṛkā 3.1-7 (M00217 L4944-4960): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 35 kādiśaktayaḥ; rebuilt 2026-11-30
+64,vedamayī,tha,0.9,0,Śrīvidyārṇava mālinyādimātṛkā 3.1-7 (M00217 L4944-4960): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 35 kādiśaktayaḥ; rebuilt 2026-11-30
+64,durgā,da,0.9,0,Śrīvidyārṇava mālinyādimātṛkā 3.1-7 (M00217 L4944-4960): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 35 kādiśaktayaḥ; rebuilt 2026-11-30
+64,jayantī,dha,0.9,0,Śrīvidyārṇava mālinyādimātṛkā 3.1-7 (M00217 L4944-4960): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 35 kādiśaktayaḥ; rebuilt 2026-11-30
+64,raktadantikā,na,0.9,0,Śrīvidyārṇava mālinyādimātṛkā 3.1-7 (M00217 L4944-4960): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 35 kādiśaktayaḥ; rebuilt 2026-11-30
+64,jagajjaitrī,pa,0.9,0,Śrīvidyārṇava mālinyādimātṛkā 3.1-7 (M00217 L4944-4960): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 35 kādiśaktayaḥ; rebuilt 2026-11-30
+64,caitanyamayī,pha,0.9,0,Śrīvidyārṇava mālinyādimātṛkā 3.1-7 (M00217 L4944-4960): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 35 kādiśaktayaḥ; rebuilt 2026-11-30
+64,viśvaprabodhinī,ba,0.9,0,Śrīvidyārṇava mālinyādimātṛkā 3.1-7 (M00217 L4944-4960): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 35 kādiśaktayaḥ; rebuilt 2026-11-30
+64,kṣamā,bha,0.9,0,Śrīvidyārṇava mālinyādimātṛkā 3.1-7 (M00217 L4944-4960): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 35 kādiśaktayaḥ; rebuilt 2026-11-30
+64,śānti,ma,0.9,0,Śrīvidyārṇava mālinyādimātṛkā 3.1-7 (M00217 L4944-4960): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 35 kādiśaktayaḥ; rebuilt 2026-11-30
+64,dayā,ya,0.9,0,Śrīvidyārṇava mālinyādimātṛkā 3.1-7 (M00217 L4944-4960): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 35 kādiśaktayaḥ; rebuilt 2026-11-30
+64,nidrā,ra,0.9,0,Śrīvidyārṇava mālinyādimātṛkā 3.1-7 (M00217 L4944-4960): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 35 kādiśaktayaḥ; rebuilt 2026-11-30
+64,rudraśakti,la,0.9,0,Śrīvidyārṇava mālinyādimātṛkā 3.1-7 (M00217 L4944-4960): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 35 kādiśaktayaḥ; rebuilt 2026-11-30
+64,parāyaṇā,va,0.9,0,Śrīvidyārṇava mālinyādimātṛkā 3.1-7 (M00217 L4944-4960): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 35 kādiśaktayaḥ; rebuilt 2026-11-30
+64,huṃkārī,śa,0.9,0,Śrīvidyārṇava mālinyādimātṛkā 3.1-7 (M00217 L4944-4960): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 35 kādiśaktayaḥ; rebuilt 2026-11-30
+64,khecarī,ṣa,0.9,0,Śrīvidyārṇava mālinyādimātṛkā 3.1-7 (M00217 L4944-4960): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 35 kādiśaktayaḥ; rebuilt 2026-11-30
+64,māyā,sa,0.9,0,Śrīvidyārṇava mālinyādimātṛkā 3.1-7 (M00217 L4944-4960): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 35 kādiśaktayaḥ; rebuilt 2026-11-30
+64,viśvayoni,ha,0.9,0,Śrīvidyārṇava mālinyādimātṛkā 3.1-7 (M00217 L4944-4960): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 35 kādiśaktayaḥ; rebuilt 2026-11-30
+64,trayīmayī,ḻa,0.9,0,Śrīvidyārṇava mālinyādimātṛkā 3.1-7 (M00217 L4944-4960): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 35 kādiśaktayaḥ; rebuilt 2026-11-30
+64,saṃsārabhayahantrī,kṣa,0.9,0,Śrīvidyārṇava mālinyādimātṛkā 3.1-7 (M00217 L4944-4960): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 35 kādiśaktayaḥ; rebuilt 2026-11-30
 65,śāmbhavī,a,0.85,0,hand rebuild: Śrīvidyārṇava śāmbhavīmātṛkā 3-1..3-6 (L5039-5051): 16 + 35 (pañcavaktrogrā = pañcavaktrā + ugrā); old table dropped māyā and khecarī; backup
 65,tāmasī,ā,0.85,0,hand rebuild: Śrīvidyārṇava śāmbhavīmātṛkā 3-1..3-6 (L5039-5051): 16 + 35 (pañcavaktrogrā = pañcavaktrā + ugrā); old table dropped māyā and khecarī; backup
 65,māyā,i,0.85,0,hand rebuild: Śrīvidyārṇava śāmbhavīmātṛkā 3-1..3-6 (L5039-5051): 16 + 35 (pañcavaktrogrā = pañcavaktrā + ugrā); old table dropped māyā and khecarī; backup
@@ -3220,47 +3271,55 @@ tradition_id,term,letter,confidence,is_variant,source_line
 66,vinodinī,ha,0.85,0,hand rebuild: Śrīvidyārṇava kālarātrimātṛkā 3-1..3-7 (L5061-5080): 16 + 35; backup
 66,pañcabāṇā,ḻa,0.85,0,hand rebuild: Śrīvidyārṇava kālarātrimātṛkā 3-1..3-7 (L5061-5080): 16 + 35; backup
 66,parotsāhā,kṣa,0.85,0,hand rebuild: Śrīvidyārṇava kālarātrimātṛkā 3-1..3-7 (L5061-5080): 16 + 35; backup
-67,pratyaṅgirā,a,0.8,0,
-67,siṃhamukhī,ā,0.8,0,
-67,jvālāmukhī,i,0.8,0,
-67,vaiṣṇavī,ī,0.8,0,
-67,nārasiṃhī,u,0.8,0,
-67,śāṅkarī,ṛ,0.8,0,
-67,ardhamātrā,ṝ,0.8,0,
-67,śūlinī,ḷ,0.8,0,
-67,śumbhamardinī,ḹ,0.8,0,
-67,śaśāṅkadhāriṇī,e,0.8,0,
-67,bhīṣikā,ai,0.8,0,
-67,kapālinī,o,0.8,0,
-67,vīrā,ka,0.8,0,
-67,mahājvālā,kha,0.8,0,
-67,viśvarūpiṇī,ga,0.8,0,
-67,stutyā,gha,0.8,0,
-67,jvalinī,ṅa,0.8,0,
-67,tamisrā,ca,0.8,0,
-67,sarvatomukhī,cha,0.8,0,
-67,vareṇyā,ja,0.8,0,
-67,totulā,jha,0.8,0,
-67,mukhyā,ña,0.8,0,
-67,vātītā,ṭa,0.8,0,
-67,nṛmuṇḍamālā,ṭha,0.8,0,
-67,siṃhī,ḍa,0.8,0,
-67,hantrī,ḍha,0.8,0,
-67,bhīmā,ṇa,0.8,0,
-67,khaṇḍinī,ta,0.8,0,
-67,tāriṇī,tha,0.8,0,
-67,bhayadā,da,0.8,0,
-67,drāviṇī,dha,0.8,0,
-67,mṛtyurūpiṇī,na,0.8,0,
-67,tyutkārī,pa,0.8,0,
-67,mṛtyuhariṇī,pha,0.8,0,
-67,tyunnatā,ba,0.8,0,
-67,natipriyā,bha,0.8,0,
-67,ñārṇarūpā,ya,0.8,0,
-67,haṃsinī,ra,0.8,0,
-67,śikhaṇḍinī,la,0.8,0,
-67,kuṇḍinī,va,0.8,0,
-67,kṣāntirūpā,śa,0.8,0,
+67,pratyaṅgirā,a,0.9,0,Śrīvidyārṇava pratyaṅgirāmātṛkā 3.1-6 (M00217 L4780-4800): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+67,siṃhamukhī,ā,0.9,0,Śrīvidyārṇava pratyaṅgirāmātṛkā 3.1-6 (M00217 L4780-4800): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+67,jvālāmukhī,i,0.9,0,Śrīvidyārṇava pratyaṅgirāmātṛkā 3.1-6 (M00217 L4780-4800): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+67,śivā,ī,0.9,0,Śrīvidyārṇava pratyaṅgirāmātṛkā 3.1-6 (M00217 L4780-4800): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+67,vaiṣṇavī,u,0.9,0,Śrīvidyārṇava pratyaṅgirāmātṛkā 3.1-6 (M00217 L4780-4800): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+67,nārasiṃhī,ū,0.9,0,Śrīvidyārṇava pratyaṅgirāmātṛkā 3.1-6 (M00217 L4780-4800): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+67,trimātrā,ṛ,0.9,0,Śrīvidyārṇava pratyaṅgirāmātṛkā 3.1-6 (M00217 L4780-4800): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+67,śāṅkarī,ṝ,0.9,0,Śrīvidyārṇava pratyaṅgirāmātṛkā 3.1-6 (M00217 L4780-4800): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+67,parā,ḷ,0.9,0,Śrīvidyārṇava pratyaṅgirāmātṛkā 3.1-6 (M00217 L4780-4800): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+67,ardhamātrā,ḹ,0.9,0,Śrīvidyārṇava pratyaṅgirāmātṛkā 3.1-6 (M00217 L4780-4800): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+67,bhagavatī,e,0.9,0,Śrīvidyārṇava pratyaṅgirāmātṛkā 3.1-6 (M00217 L4780-4800): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+67,śūlinī,ai,0.9,0,Śrīvidyārṇava pratyaṅgirāmātṛkā 3.1-6 (M00217 L4780-4800): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+67,śumbhamardinī,o,0.9,0,Śrīvidyārṇava pratyaṅgirāmātṛkā 3.1-6 (M00217 L4780-4800): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+67,śaśāṅkadhāriṇī,au,0.9,0,Śrīvidyārṇava pratyaṅgirāmātṛkā 3.1-6 (M00217 L4780-4800): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+67,bhīṣikā,aṃ,0.9,0,Śrīvidyārṇava pratyaṅgirāmātṛkā 3.1-6 (M00217 L4780-4800): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+67,kapālinī,aḥ,0.9,0,Śrīvidyārṇava pratyaṅgirāmātṛkā 3.1-6 (M00217 L4780-4800): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+67,ugrā,ka,0.9,0,Śrīvidyārṇava pratyaṅgirāmātṛkā 3.1-6 (M00217 L4780-4800): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+67,vīrā,kha,0.9,0,Śrīvidyārṇava pratyaṅgirāmātṛkā 3.1-6 (M00217 L4780-4800): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+67,mahājvālā,ga,0.9,0,Śrīvidyārṇava pratyaṅgirāmātṛkā 3.1-6 (M00217 L4780-4800): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+67,hākinī,gha,0.9,0,Śrīvidyārṇava pratyaṅgirāmātṛkā 3.1-6 (M00217 L4780-4800): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+67,viśvarūpiṇī,ṅa,0.9,0,Śrīvidyārṇava pratyaṅgirāmātṛkā 3.1-6 (M00217 L4780-4800): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+67,stutyā,ca,0.9,0,Śrīvidyārṇava pratyaṅgirāmātṛkā 3.1-6 (M00217 L4780-4800): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+67,jvalinī,cha,0.9,0,Śrīvidyārṇava pratyaṅgirāmātṛkā 3.1-6 (M00217 L4780-4800): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+67,lakṣmī,ja,0.9,0,Śrīvidyārṇava pratyaṅgirāmātṛkā 3.1-6 (M00217 L4780-4800): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+67,tamisrā,jha,0.9,0,Śrīvidyārṇava pratyaṅgirāmātṛkā 3.1-6 (M00217 L4780-4800): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+67,sarvatomukhī,ña,0.9,0,Śrīvidyārṇava pratyaṅgirāmātṛkā 3.1-6 (M00217 L4780-4800): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+67,vareṇyā,ṭa,0.9,0,Śrīvidyārṇava pratyaṅgirāmātṛkā 3.1-6 (M00217 L4780-4800): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+67,totulā,ṭha,0.9,0,Śrīvidyārṇava pratyaṅgirāmātṛkā 3.1-6 (M00217 L4780-4800): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+67,mukhyā,ḍa,0.9,0,Śrīvidyārṇava pratyaṅgirāmātṛkā 3.1-6 (M00217 L4780-4800): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+67,vātītā,ḍha,0.9,0,Śrīvidyārṇava pratyaṅgirāmātṛkā 3.1-6 (M00217 L4780-4800): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+67,nṛmuṇḍamālā,ṇa,0.9,0,Śrīvidyārṇava pratyaṅgirāmātṛkā 3.1-6 (M00217 L4780-4800): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+67,siṃhī,ta,0.9,0,Śrīvidyārṇava pratyaṅgirāmātṛkā 3.1-6 (M00217 L4780-4800): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+67,hantrī,tha,0.9,0,Śrīvidyārṇava pratyaṅgirāmātṛkā 3.1-6 (M00217 L4780-4800): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+67,bhīmā,da,0.9,0,Śrīvidyārṇava pratyaṅgirāmātṛkā 3.1-6 (M00217 L4780-4800): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+67,khaṇḍinī,dha,0.9,0,Śrīvidyārṇava pratyaṅgirāmātṛkā 3.1-6 (M00217 L4780-4800): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+67,tāriṇī,na,0.9,0,Śrīvidyārṇava pratyaṅgirāmātṛkā 3.1-6 (M00217 L4780-4800): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+67,bhayadā,pa,0.9,0,Śrīvidyārṇava pratyaṅgirāmātṛkā 3.1-6 (M00217 L4780-4800): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+67,drāviṇī,pha,0.9,0,Śrīvidyārṇava pratyaṅgirāmātṛkā 3.1-6 (M00217 L4780-4800): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+67,mṛtyurūpiṇī,ba,0.9,0,Śrīvidyārṇava pratyaṅgirāmātṛkā 3.1-6 (M00217 L4780-4800): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+67,tyutkārī,bha,0.9,0,Śrīvidyārṇava pratyaṅgirāmātṛkā 3.1-6 (M00217 L4780-4800): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+67,mṛtyuhariṇī,ma,0.9,0,Śrīvidyārṇava pratyaṅgirāmātṛkā 3.1-6 (M00217 L4780-4800): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+67,tyunnatā,ya,0.9,0,Śrīvidyārṇava pratyaṅgirāmātṛkā 3.1-6 (M00217 L4780-4800): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+67,natipriyā,ra,0.9,0,Śrīvidyārṇava pratyaṅgirāmātṛkā 3.1-6 (M00217 L4780-4800): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+67,mālinī,la,0.9,0,Śrīvidyārṇava pratyaṅgirāmātṛkā 3.1-6 (M00217 L4780-4800): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+67,ñārṇarūpā,va,0.9,0,Śrīvidyārṇava pratyaṅgirāmātṛkā 3.1-6 (M00217 L4780-4800): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+67,haṃsinī,śa,0.9,0,Śrīvidyārṇava pratyaṅgirāmātṛkā 3.1-6 (M00217 L4780-4800): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+67,śikhaṇḍinī,ṣa,0.9,0,Śrīvidyārṇava pratyaṅgirāmātṛkā 3.1-6 (M00217 L4780-4800): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+67,kuṇḍinī,sa,0.9,0,Śrīvidyārṇava pratyaṅgirāmātṛkā 3.1-6 (M00217 L4780-4800): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
+67,kṣāntirūpā,ha,0.9,0,Śrīvidyārṇava pratyaṅgirāmātṛkā 3.1-6 (M00217 L4780-4800): 16 vowel powers (svarāṇāṃ śaktayaḥ) + 33 for ka-ha; rebuilt 2026-11-30
 68,bhavānī,a,0.85,0,"hand rebuild: Śrīvidyārṇava bhavānī (durgā) mātṛkā 3-1..3-8 (L4804-4826): 16 + 34 (no ḻa); count depends on reading vedavāgvādinīśvarī as two names (vedavāgvādinī, īśvarī): LOWER CONFIDENCE in the consonant slots after brahmasantānā; backup"
 68,anantā,ā,0.85,0,"hand rebuild: Śrīvidyārṇava bhavānī (durgā) mātṛkā 3-1..3-8 (L4804-4826): 16 + 34 (no ḻa); count depends on reading vedavāgvādinīśvarī as two names (vedavāgvādinī, īśvarī): LOWER CONFIDENCE in the consonant slots after brahmasantānā; backup"
 68,śarabhī,i,0.85,0,"hand rebuild: Śrīvidyārṇava bhavānī (durgā) mātṛkā 3-1..3-8 (L4804-4826): 16 + 34 (no ḻa); count depends on reading vedavāgvādinīśvarī as two names (vedavāgvādinī, īśvarī): LOWER CONFIDENCE in the consonant slots after brahmasantānā; backup"
@@ -3311,42 +3370,57 @@ tradition_id,term,letter,confidence,is_variant,source_line
 68,mahādevī,sa,0.6,0,"hand rebuild: Śrīvidyārṇava bhavānī (durgā) mātṛkā 3-1..3-8 (L4804-4826): 16 + 34 (no ḻa); count depends on reading vedavāgvādinīśvarī as two names (vedavāgvādinī, īśvarī): LOWER CONFIDENCE in the consonant slots after brahmasantānā; backup"
 68,sarvasattvapravartikā,ha,0.6,0,"hand rebuild: Śrīvidyārṇava bhavānī (durgā) mātṛkā 3-1..3-8 (L4804-4826): 16 + 34 (no ḻa); count depends on reading vedavāgvādinīśvarī as two names (vedavāgvādinī, īśvarī): LOWER CONFIDENCE in the consonant slots after brahmasantānā; backup"
 68,hiraṇyavarṇarūpā,kṣa,0.6,0,"hand rebuild: Śrīvidyārṇava bhavānī (durgā) mātṛkā 3-1..3-8 (L4804-4826): 16 + 34 (no ḻa); count depends on reading vedavāgvādinīśvarī as two names (vedavāgvādinī, īśvarī): LOWER CONFIDENCE in the consonant slots after brahmasantānā; backup"
-69,modinī,ā,0.8,0,
-69,madanonmādinī,i,0.8,0,
-69,khecarī,u,0.8,0,
-69,ghaṇṭikā,ū,0.8,0,
-69,kalāvatī,ṛ,0.8,0,
-69,kledinī,ṝ,0.8,0,
-69,śivadūtī,ḷ,0.8,0,
-69,bhagā,ḹ,0.8,0,
-69,vidyeśī,e,0.8,0,
-69,mahālakṣmīḥ,ai,0.8,0,
-69,sureśvarī,aṃ,0.8,0,
-69,kulamālinī,ka,0.8,0,
-69,vaṣaṭkārī,ga,0.8,0,
-69,piṅgalā,gha,0.8,0,
-69,bhagasarpiṇī,ṅa,0.8,0,
-69,nīlapatākā,ca,0.8,0,
-69,siddheśvarī,ja,0.8,0,
-69,amoghā,jha,0.8,0,
-69,ratnamālinī,ña,0.8,0,
-69,bhagamālā,ṭa,0.8,0,
-69,raudrī,ṭha,0.8,0,
-69,vyomeśvarī,ḍa,0.8,0,
-69,ambikā,ḍha,0.8,0,
-69,aṭṭahāsā,ṇa,0.8,0,
-69,āpyāyinī,ta,0.8,0,
-69,vajreśī,tha,0.8,0,
-69,kṣobhiṇī,da,0.8,0,
-69,stambhinī,na,0.8,0,
-69,anāmā,pa,0.8,0,
-69,raktā,pha,0.8,0,
-69,śuklā,ba,0.8,0,
-69,saṃvartikā,bha,0.8,0,
-69,aghorā,ya,0.8,0,
-69,ghorayā,ra,0.8,0,
-69,bimbādibhairavī,la,0.8,0,
-69,sarvākarṣiṇikā,va,0.8,0,
+69,kāminī,a,0.5,0,"Śrīvidyārṇava tripurāmātṛkā 3.1-8 (M00217 L3864-3888), names in text order; rebuilt 2026-11-30. UNCERTAIN at the vowel/consonant junction: the text says fifty, which fits 15 vowel names (madanonmādinī as one) + 35, or 16 + 34"
+69,modinī,ā,0.5,0,"Śrīvidyārṇava tripurāmātṛkā 3.1-8 (M00217 L3864-3888), names in text order; rebuilt 2026-11-30. UNCERTAIN at the vowel/consonant junction: the text says fifty, which fits 15 vowel names (madanonmādinī as one) + 35, or 16 + 34"
+69,madanā,i,0.5,0,"Śrīvidyārṇava tripurāmātṛkā 3.1-8 (M00217 L3864-3888), names in text order; rebuilt 2026-11-30. UNCERTAIN at the vowel/consonant junction: the text says fifty, which fits 15 vowel names (madanonmādinī as one) + 35, or 16 + 34"
+69,unmādinī,ī,0.5,0,"Śrīvidyārṇava tripurāmātṛkā 3.1-8 (M00217 L3864-3888), names in text order; rebuilt 2026-11-30. UNCERTAIN at the vowel/consonant junction: the text says fifty, which fits 15 vowel names (madanonmādinī as one) + 35, or 16 + 34"
+69,drāviṇī,u,0.5,0,"Śrīvidyārṇava tripurāmātṛkā 3.1-8 (M00217 L3864-3888), names in text order; rebuilt 2026-11-30. UNCERTAIN at the vowel/consonant junction: the text says fifty, which fits 15 vowel names (madanonmādinī as one) + 35, or 16 + 34"
+69,khecarī,ū,0.5,0,"Śrīvidyārṇava tripurāmātṛkā 3.1-8 (M00217 L3864-3888), names in text order; rebuilt 2026-11-30. UNCERTAIN at the vowel/consonant junction: the text says fifty, which fits 15 vowel names (madanonmādinī as one) + 35, or 16 + 34"
+69,ghaṇṭikā,ṛ,0.5,0,"Śrīvidyārṇava tripurāmātṛkā 3.1-8 (M00217 L3864-3888), names in text order; rebuilt 2026-11-30. UNCERTAIN at the vowel/consonant junction: the text says fifty, which fits 15 vowel names (madanonmādinī as one) + 35, or 16 + 34"
+69,kalāvatī,ṝ,0.5,0,"Śrīvidyārṇava tripurāmātṛkā 3.1-8 (M00217 L3864-3888), names in text order; rebuilt 2026-11-30. UNCERTAIN at the vowel/consonant junction: the text says fifty, which fits 15 vowel names (madanonmādinī as one) + 35, or 16 + 34"
+69,kledinī,ḷ,0.5,0,"Śrīvidyārṇava tripurāmātṛkā 3.1-8 (M00217 L3864-3888), names in text order; rebuilt 2026-11-30. UNCERTAIN at the vowel/consonant junction: the text says fifty, which fits 15 vowel names (madanonmādinī as one) + 35, or 16 + 34"
+69,śivadūtī,ḹ,0.5,0,"Śrīvidyārṇava tripurāmātṛkā 3.1-8 (M00217 L3864-3888), names in text order; rebuilt 2026-11-30. UNCERTAIN at the vowel/consonant junction: the text says fifty, which fits 15 vowel names (madanonmādinī as one) + 35, or 16 + 34"
+69,subhagā,e,0.5,0,"Śrīvidyārṇava tripurāmātṛkā 3.1-8 (M00217 L3864-3888), names in text order; rebuilt 2026-11-30. UNCERTAIN at the vowel/consonant junction: the text says fifty, which fits 15 vowel names (madanonmādinī as one) + 35, or 16 + 34"
+69,bhagā,ai,0.5,0,"Śrīvidyārṇava tripurāmātṛkā 3.1-8 (M00217 L3864-3888), names in text order; rebuilt 2026-11-30. UNCERTAIN at the vowel/consonant junction: the text says fifty, which fits 15 vowel names (madanonmādinī as one) + 35, or 16 + 34"
+69,vidyeśī,o,0.5,0,"Śrīvidyārṇava tripurāmātṛkā 3.1-8 (M00217 L3864-3888), names in text order; rebuilt 2026-11-30. UNCERTAIN at the vowel/consonant junction: the text says fifty, which fits 15 vowel names (madanonmādinī as one) + 35, or 16 + 34"
+69,mahālakṣmī,au,0.5,0,"Śrīvidyārṇava tripurāmātṛkā 3.1-8 (M00217 L3864-3888), names in text order; rebuilt 2026-11-30. UNCERTAIN at the vowel/consonant junction: the text says fifty, which fits 15 vowel names (madanonmādinī as one) + 35, or 16 + 34"
+69,kaulinī,aṃ,0.5,0,"Śrīvidyārṇava tripurāmātṛkā 3.1-8 (M00217 L3864-3888), names in text order; rebuilt 2026-11-30. UNCERTAIN at the vowel/consonant junction: the text says fifty, which fits 15 vowel names (madanonmādinī as one) + 35, or 16 + 34"
+69,sureśvarī,aḥ,0.5,0,"Śrīvidyārṇava tripurāmātṛkā 3.1-8 (M00217 L3864-3888), names in text order; rebuilt 2026-11-30. UNCERTAIN at the vowel/consonant junction: the text says fifty, which fits 15 vowel names (madanonmādinī as one) + 35, or 16 + 34"
+69,kulamālinī,ka,0.7,0,"Śrīvidyārṇava tripurāmātṛkā 3.1-8 (M00217 L3864-3888), names in text order; rebuilt 2026-11-30. UNCERTAIN at the vowel/consonant junction: the text says fifty, which fits 15 vowel names (madanonmādinī as one) + 35, or 16 + 34"
+69,vyāpinī,kha,0.7,0,"Śrīvidyārṇava tripurāmātṛkā 3.1-8 (M00217 L3864-3888), names in text order; rebuilt 2026-11-30. UNCERTAIN at the vowel/consonant junction: the text says fifty, which fits 15 vowel names (madanonmādinī as one) + 35, or 16 + 34"
+69,bhagā,ga,0.7,0,"Śrīvidyārṇava tripurāmātṛkā 3.1-8 (M00217 L3864-3888), names in text order; rebuilt 2026-11-30. UNCERTAIN at the vowel/consonant junction: the text says fifty, which fits 15 vowel names (madanonmādinī as one) + 35, or 16 + 34"
+69,vāgīśī,gha,0.7,0,"Śrīvidyārṇava tripurāmātṛkā 3.1-8 (M00217 L3864-3888), names in text order; rebuilt 2026-11-30. UNCERTAIN at the vowel/consonant junction: the text says fifty, which fits 15 vowel names (madanonmādinī as one) + 35, or 16 + 34"
+69,vaṣaṭkārī,ṅa,0.7,0,"Śrīvidyārṇava tripurāmātṛkā 3.1-8 (M00217 L3864-3888), names in text order; rebuilt 2026-11-30. UNCERTAIN at the vowel/consonant junction: the text says fifty, which fits 15 vowel names (madanonmādinī as one) + 35, or 16 + 34"
+69,piṅgalā,ca,0.7,0,"Śrīvidyārṇava tripurāmātṛkā 3.1-8 (M00217 L3864-3888), names in text order; rebuilt 2026-11-30. UNCERTAIN at the vowel/consonant junction: the text says fifty, which fits 15 vowel names (madanonmādinī as one) + 35, or 16 + 34"
+69,bhagasarpiṇī,cha,0.7,0,"Śrīvidyārṇava tripurāmātṛkā 3.1-8 (M00217 L3864-3888), names in text order; rebuilt 2026-11-30. UNCERTAIN at the vowel/consonant junction: the text says fifty, which fits 15 vowel names (madanonmādinī as one) + 35, or 16 + 34"
+69,sundarī,ja,0.7,0,"Śrīvidyārṇava tripurāmātṛkā 3.1-8 (M00217 L3864-3888), names in text order; rebuilt 2026-11-30. UNCERTAIN at the vowel/consonant junction: the text says fifty, which fits 15 vowel names (madanonmādinī as one) + 35, or 16 + 34"
+69,nīlapatākā,jha,0.7,0,"Śrīvidyārṇava tripurāmātṛkā 3.1-8 (M00217 L3864-3888), names in text order; rebuilt 2026-11-30. UNCERTAIN at the vowel/consonant junction: the text says fifty, which fits 15 vowel names (madanonmādinī as one) + 35, or 16 + 34"
+69,tripurā,ña,0.7,0,"Śrīvidyārṇava tripurāmātṛkā 3.1-8 (M00217 L3864-3888), names in text order; rebuilt 2026-11-30. UNCERTAIN at the vowel/consonant junction: the text says fifty, which fits 15 vowel names (madanonmādinī as one) + 35, or 16 + 34"
+69,siddheśvarī,ṭa,0.7,0,"Śrīvidyārṇava tripurāmātṛkā 3.1-8 (M00217 L3864-3888), names in text order; rebuilt 2026-11-30. UNCERTAIN at the vowel/consonant junction: the text says fifty, which fits 15 vowel names (madanonmādinī as one) + 35, or 16 + 34"
+69,amoghā,ṭha,0.7,0,"Śrīvidyārṇava tripurāmātṛkā 3.1-8 (M00217 L3864-3888), names in text order; rebuilt 2026-11-30. UNCERTAIN at the vowel/consonant junction: the text says fifty, which fits 15 vowel names (madanonmādinī as one) + 35, or 16 + 34"
+69,ratnamālinī,ḍa,0.7,0,"Śrīvidyārṇava tripurāmātṛkā 3.1-8 (M00217 L3864-3888), names in text order; rebuilt 2026-11-30. UNCERTAIN at the vowel/consonant junction: the text says fifty, which fits 15 vowel names (madanonmādinī as one) + 35, or 16 + 34"
+69,maṅgalā,ḍha,0.7,0,"Śrīvidyārṇava tripurāmātṛkā 3.1-8 (M00217 L3864-3888), names in text order; rebuilt 2026-11-30. UNCERTAIN at the vowel/consonant junction: the text says fifty, which fits 15 vowel names (madanonmādinī as one) + 35, or 16 + 34"
+69,bhagamālā,ṇa,0.7,0,"Śrīvidyārṇava tripurāmātṛkā 3.1-8 (M00217 L3864-3888), names in text order; rebuilt 2026-11-30. UNCERTAIN at the vowel/consonant junction: the text says fifty, which fits 15 vowel names (madanonmādinī as one) + 35, or 16 + 34"
+69,nityā,ta,0.7,0,"Śrīvidyārṇava tripurāmātṛkā 3.1-8 (M00217 L3864-3888), names in text order; rebuilt 2026-11-30. UNCERTAIN at the vowel/consonant junction: the text says fifty, which fits 15 vowel names (madanonmādinī as one) + 35, or 16 + 34"
+69,raudrī,tha,0.7,0,"Śrīvidyārṇava tripurāmātṛkā 3.1-8 (M00217 L3864-3888), names in text order; rebuilt 2026-11-30. UNCERTAIN at the vowel/consonant junction: the text says fifty, which fits 15 vowel names (madanonmādinī as one) + 35, or 16 + 34"
+69,vyomeśvarī,da,0.7,0,"Śrīvidyārṇava tripurāmātṛkā 3.1-8 (M00217 L3864-3888), names in text order; rebuilt 2026-11-30. UNCERTAIN at the vowel/consonant junction: the text says fifty, which fits 15 vowel names (madanonmādinī as one) + 35, or 16 + 34"
+69,ambikā,dha,0.7,0,"Śrīvidyārṇava tripurāmātṛkā 3.1-8 (M00217 L3864-3888), names in text order; rebuilt 2026-11-30. UNCERTAIN at the vowel/consonant junction: the text says fifty, which fits 15 vowel names (madanonmādinī as one) + 35, or 16 + 34"
+69,aṭṭahāsā,na,0.7,0,"Śrīvidyārṇava tripurāmātṛkā 3.1-8 (M00217 L3864-3888), names in text order; rebuilt 2026-11-30. UNCERTAIN at the vowel/consonant junction: the text says fifty, which fits 15 vowel names (madanonmādinī as one) + 35, or 16 + 34"
+69,āpyāyinī,pa,0.7,0,"Śrīvidyārṇava tripurāmātṛkā 3.1-8 (M00217 L3864-3888), names in text order; rebuilt 2026-11-30. UNCERTAIN at the vowel/consonant junction: the text says fifty, which fits 15 vowel names (madanonmādinī as one) + 35, or 16 + 34"
+69,vajreśī,pha,0.7,0,"Śrīvidyārṇava tripurāmātṛkā 3.1-8 (M00217 L3864-3888), names in text order; rebuilt 2026-11-30. UNCERTAIN at the vowel/consonant junction: the text says fifty, which fits 15 vowel names (madanonmādinī as one) + 35, or 16 + 34"
+69,kṣobhiṇī,ba,0.7,0,"Śrīvidyārṇava tripurāmātṛkā 3.1-8 (M00217 L3864-3888), names in text order; rebuilt 2026-11-30. UNCERTAIN at the vowel/consonant junction: the text says fifty, which fits 15 vowel names (madanonmādinī as one) + 35, or 16 + 34"
+69,śāmbhavī,bha,0.7,0,"Śrīvidyārṇava tripurāmātṛkā 3.1-8 (M00217 L3864-3888), names in text order; rebuilt 2026-11-30. UNCERTAIN at the vowel/consonant junction: the text says fifty, which fits 15 vowel names (madanonmādinī as one) + 35, or 16 + 34"
+69,stambhinī,ma,0.7,0,"Śrīvidyārṇava tripurāmātṛkā 3.1-8 (M00217 L3864-3888), names in text order; rebuilt 2026-11-30. UNCERTAIN at the vowel/consonant junction: the text says fifty, which fits 15 vowel names (madanonmādinī as one) + 35, or 16 + 34"
+69,anāmā,ya,0.7,0,"Śrīvidyārṇava tripurāmātṛkā 3.1-8 (M00217 L3864-3888), names in text order; rebuilt 2026-11-30. UNCERTAIN at the vowel/consonant junction: the text says fifty, which fits 15 vowel names (madanonmādinī as one) + 35, or 16 + 34"
+69,raktā,ra,0.7,0,"Śrīvidyārṇava tripurāmātṛkā 3.1-8 (M00217 L3864-3888), names in text order; rebuilt 2026-11-30. UNCERTAIN at the vowel/consonant junction: the text says fifty, which fits 15 vowel names (madanonmādinī as one) + 35, or 16 + 34"
+69,śuklā,la,0.7,0,"Śrīvidyārṇava tripurāmātṛkā 3.1-8 (M00217 L3864-3888), names in text order; rebuilt 2026-11-30. UNCERTAIN at the vowel/consonant junction: the text says fifty, which fits 15 vowel names (madanonmādinī as one) + 35, or 16 + 34"
+69,aparājitā,va,0.7,0,"Śrīvidyārṇava tripurāmātṛkā 3.1-8 (M00217 L3864-3888), names in text order; rebuilt 2026-11-30. UNCERTAIN at the vowel/consonant junction: the text says fifty, which fits 15 vowel names (madanonmādinī as one) + 35, or 16 + 34"
+69,saṃvartikā,śa,0.7,0,"Śrīvidyārṇava tripurāmātṛkā 3.1-8 (M00217 L3864-3888), names in text order; rebuilt 2026-11-30. UNCERTAIN at the vowel/consonant junction: the text says fifty, which fits 15 vowel names (madanonmādinī as one) + 35, or 16 + 34"
+69,vimalā,ṣa,0.7,0,"Śrīvidyārṇava tripurāmātṛkā 3.1-8 (M00217 L3864-3888), names in text order; rebuilt 2026-11-30. UNCERTAIN at the vowel/consonant junction: the text says fifty, which fits 15 vowel names (madanonmādinī as one) + 35, or 16 + 34"
+69,aghorā,sa,0.7,0,"Śrīvidyārṇava tripurāmātṛkā 3.1-8 (M00217 L3864-3888), names in text order; rebuilt 2026-11-30. UNCERTAIN at the vowel/consonant junction: the text says fifty, which fits 15 vowel names (madanonmādinī as one) + 35, or 16 + 34"
+69,ghorā,ha,0.7,0,"Śrīvidyārṇava tripurāmātṛkā 3.1-8 (M00217 L3864-3888), names in text order; rebuilt 2026-11-30. UNCERTAIN at the vowel/consonant junction: the text says fifty, which fits 15 vowel names (madanonmādinī as one) + 35, or 16 + 34"
+69,bimbādibhairavī,ḻa,0.7,0,"Śrīvidyārṇava tripurāmātṛkā 3.1-8 (M00217 L3864-3888), names in text order; rebuilt 2026-11-30. UNCERTAIN at the vowel/consonant junction: the text says fifty, which fits 15 vowel names (madanonmādinī as one) + 35, or 16 + 34"
+69,sarvākarṣiṇikā,kṣa,0.7,0,"Śrīvidyārṇava tripurāmātṛkā 3.1-8 (M00217 L3864-3888), names in text order; rebuilt 2026-11-30. UNCERTAIN at the vowel/consonant junction: the text says fifty, which fits 15 vowel names (madanonmādinī as one) + 35, or 16 + 34"
 70,śrīḥ,a,0.8,0,
 70,māyā,ā,0.8,0,
 70,kamalā,i,0.8,0,
@@ -3359,7 +3433,7 @@ tradition_id,term,letter,confidence,is_variant,source_line
 70,ramā,e,0.8,0,
 70,nārāyaṇapriyā,o,0.8,0,
 70,siddhalakṣmīḥ,au,0.8,0,
-70,mahālakṣmīḥ,aṃ,0.8,0,
+70,mahālakṣmīḥ,aḥ,0.8,0,"Śrīvidyārṇava prapañcamātṛkā 3.1-18 (M00217 L4024-4070), two names per letter, 51 pairs; corrected 2026-11-30"
 70,āryā,ka,0.8,0,
 70,umā,kha,0.8,0,
 70,caṇḍikā,ga,0.8,0,
@@ -3393,7 +3467,10 @@ tradition_id,term,letter,confidence,is_variant,source_line
 70,gāyatrī,ṣa,0.8,0,
 70,vākpradā,sa,0.8,0,
 70,śāradā,ha,0.8,0,
-70,bhāratī,kṣa,0.8,0,
+70,bhāratī,ḻa,0.8,0,"Śrīvidyārṇava prapañcamātṛkā 3.1-18 (M00217 L4024-4070), two names per letter, 51 pairs; corrected 2026-11-30"
+70,padmā,ai,0.9,0,"Śrīvidyārṇava prapañcamātṛkā 3.1-18 (M00217 L4024-4070), two names per letter, 51 pairs; corrected 2026-11-30"
+70,māyā,ḹ,0.9,0,"Śrīvidyārṇava prapañcamātṛkā 3.1-18 (M00217 L4024-4070), two names per letter, 51 pairs; corrected 2026-11-30"
+70,vidyātmikā,kṣa,0.9,0,"Śrīvidyārṇava prapañcamātṛkā 3.1-18 (M00217 L4024-4070), two names per letter, 51 pairs; corrected 2026-11-30"
 71,prapañcarūpā,a,0.8,0,
 71,dvīparūpā,ā,0.8,0,
 71,abdhirūpiṇī,i,0.8,0,
@@ -3406,8 +3483,8 @@ tradition_id,term,letter,confidence,is_variant,source_line
 71,guhārūpā,ḹ,0.8,0,
 71,nadīrūpā,e,0.8,0,
 71,caturarūpā,ai,0.8,0,
-71,svedajarūpiṇī,o,0.8,0,
-71,āṇḍajarūpiṇī,au,0.8,0,
+71,svedajarūpiṇī,au,0.8,0,"Śrīvidyārṇava prapañcamātṛkā 3.1-18 (M00217 L4024-4070), two names per letter, 51 pairs; corrected 2026-11-30"
+71,āṇḍajarūpiṇī,aṃ,0.8,0,"Śrīvidyārṇava prapañcamātṛkā 3.1-18 (M00217 L4024-4070), two names per letter, 51 pairs; corrected 2026-11-30"
 71,lavarūpā,ka,0.8,0,
 71,truṭirūpā,kha,0.8,0,
 71,kalārūpā,ga,0.8,0,
@@ -3441,68 +3518,57 @@ tradition_id,term,letter,confidence,is_variant,source_line
 71,guṇatrayasvarūpiṇī,ṣa,0.8,0,
 71,antaḥkaraṇarūpā,sa,0.8,0,
 71,avasthātrayarūpā,ha,0.8,0,
-71,saptadhātusvarūpā,kṣa,0.8,0,
-72,kuleśī,a,0.8,0,
-72,kulanandā,ā,0.8,0,
-72,vāgīśī,i,0.8,0,
-72,bhairavī,ī,0.8,0,
-72,umā,u,0.8,0,
-72,śrīḥ,ū,0.8,0,
-72,śāntikā,ṛ,0.8,0,
-72,caṇḍā,ṝ,0.8,0,
-72,dhūmrā,ḷ,0.8,0,
-72,kālī,ḹ,0.8,0,
-72,kapālinī,e,0.8,0,
-72,karālinī,aṃ,0.8,0,
-72,vāgvādinī,aḥ,0.8,0,
-72,nakulī,ka,0.8,0,
-72,bhadrakālī,kha,0.8,0,
-72,śaśiprabhā,ga,0.8,0,
-72,pratyaṅgirā,gha,0.8,0,
-72,siddhalakṣmīḥ,ṅa,0.8,0,
-72,amṛteśī,ca,0.8,0,
-72,caṇḍikā,cha,0.8,0,
-72,khecarī,ja,0.8,0,
-72,bhūcarī,jha,0.8,0,
-72,siddhā,ña,0.8,0,
-72,kāmākṣī,ṭa,0.8,0,
-72,hiṃgulā,ṭha,0.8,0,
-72,vasā,ḍa,0.8,0,
-72,jayā,ḍha,0.8,0,
-72,vijayā,ṇa,0.8,0,
-72,ajitā,ta,0.8,0,
-72,nityā,tha,0.8,0,
-72,aparājitā,da,0.8,0,
-72,vilāsinī,dha,0.8,0,
-72,ghorā,na,0.8,0,
-72,citrā,pa,0.8,0,
-72,mugdhā,pha,0.8,0,
-72,dhaneśvarī,ba,0.8,0,
-72,someśvarī,bha,0.8,0,
-72,mahācaṇḍā,ma,0.8,0,
-72,vidyā,ya,0.8,0,
-72,haṃsī,ra,0.8,0,
-72,vināyikā,la,0.8,0,
-72,vedagarbhā,va,0.8,0,
-72,bhīmā,śa,0.8,0,
-72,ugrā,ṣa,0.8,0,
-72,vaidyā,sa,0.8,0,
-72,sadgatiḥ,ha,0.8,0,
-72,ugreśvarī,kṣa,0.8,0,
-72,candragarbhā,ext-51,0.8,0,
-72,jyotsnā,ext-52,0.8,0,
-72,satyā,ext-53,0.8,0,
-72,yaśovatī,ext-54,0.8,0,
-72,kulikā,ext-55,0.8,0,
-72,kāminī,ext-56,0.8,0,
-72,kāmyā,ext-57,0.8,0,
-72,jñānavatī,ext-58,0.8,0,
-72,ḍākinī,ext-59,0.8,0,
-72,rākiṇī,ext-60,0.8,0,
-72,lākinī,ext-61,0.8,0,
-72,kākinī,ext-62,0.8,0,
-72,śākinī,ext-63,0.8,0,
-72,hākinī,ext-64,0.8,0,
+71,saptadhātusvarūpā,ḻa,0.8,0,"Śrīvidyārṇava prapañcamātṛkā 3.1-18 (M00217 L4024-4070), two names per letter, 51 pairs; corrected 2026-11-30"
+71,udbhijjasvarūpiṇī,o,0.9,0,"Śrīvidyārṇava prapañcamātṛkā 3.1-18 (M00217 L4024-4070), two names per letter, 51 pairs; corrected 2026-11-30"
+71,jarāyujasvarūpā,aḥ,0.9,0,"Śrīvidyārṇava prapañcamātṛkā 3.1-18 (M00217 L4024-4070), two names per letter, 51 pairs; corrected 2026-11-30"
+71,doṣatrayasvarūpā,kṣa,0.9,0,"Śrīvidyārṇava prapañcamātṛkā 3.1-18 (M00217 L4024-4070), two names per letter, 51 pairs; corrected 2026-11-30"
+72,kuleśī,a,0.4,0,"[UNCERTAIN: the list is for a 63-sound alphabet (triṣaṣṭyakṣarāṇām, 64 powers) with a lacuna after kapālinī; mapping onto the 50-letter order is an assumption]"
+72,kulanandā,ā,0.4,0,"[UNCERTAIN: the list is for a 63-sound alphabet (triṣaṣṭyakṣarāṇām, 64 powers) with a lacuna after kapālinī; mapping onto the 50-letter order is an assumption]"
+72,vāgīśī,i,0.4,0,"[UNCERTAIN: the list is for a 63-sound alphabet (triṣaṣṭyakṣarāṇām, 64 powers) with a lacuna after kapālinī; mapping onto the 50-letter order is an assumption]"
+72,bhairavī,ī,0.4,0,"[UNCERTAIN: the list is for a 63-sound alphabet (triṣaṣṭyakṣarāṇām, 64 powers) with a lacuna after kapālinī; mapping onto the 50-letter order is an assumption]"
+72,umā,u,0.4,0,"[UNCERTAIN: the list is for a 63-sound alphabet (triṣaṣṭyakṣarāṇām, 64 powers) with a lacuna after kapālinī; mapping onto the 50-letter order is an assumption]"
+72,śrīḥ,ū,0.4,0,"[UNCERTAIN: the list is for a 63-sound alphabet (triṣaṣṭyakṣarāṇām, 64 powers) with a lacuna after kapālinī; mapping onto the 50-letter order is an assumption]"
+72,śāntikā,ṛ,0.4,0,"[UNCERTAIN: the list is for a 63-sound alphabet (triṣaṣṭyakṣarāṇām, 64 powers) with a lacuna after kapālinī; mapping onto the 50-letter order is an assumption]"
+72,caṇḍā,ṝ,0.4,0,"[UNCERTAIN: the list is for a 63-sound alphabet (triṣaṣṭyakṣarāṇām, 64 powers) with a lacuna after kapālinī; mapping onto the 50-letter order is an assumption]"
+72,dhūmrā,ḷ,0.4,0,"[UNCERTAIN: the list is for a 63-sound alphabet (triṣaṣṭyakṣarāṇām, 64 powers) with a lacuna after kapālinī; mapping onto the 50-letter order is an assumption]"
+72,kālī,ḹ,0.4,0,"[UNCERTAIN: the list is for a 63-sound alphabet (triṣaṣṭyakṣarāṇām, 64 powers) with a lacuna after kapālinī; mapping onto the 50-letter order is an assumption]"
+72,kapālinī,e,0.4,0,"[UNCERTAIN: the list is for a 63-sound alphabet (triṣaṣṭyakṣarāṇām, 64 powers) with a lacuna after kapālinī; mapping onto the 50-letter order is an assumption]"
+72,karālinī,aṃ,0.4,0,"[UNCERTAIN: the list is for a 63-sound alphabet (triṣaṣṭyakṣarāṇām, 64 powers) with a lacuna after kapālinī; mapping onto the 50-letter order is an assumption]"
+72,vāgvādinī,aḥ,0.4,0,"[UNCERTAIN: the list is for a 63-sound alphabet (triṣaṣṭyakṣarāṇām, 64 powers) with a lacuna after kapālinī; mapping onto the 50-letter order is an assumption]"
+72,nakulī,ka,0.4,0,"[UNCERTAIN: the list is for a 63-sound alphabet (triṣaṣṭyakṣarāṇām, 64 powers) with a lacuna after kapālinī; mapping onto the 50-letter order is an assumption]"
+72,bhadrakālī,kha,0.4,0,"[UNCERTAIN: the list is for a 63-sound alphabet (triṣaṣṭyakṣarāṇām, 64 powers) with a lacuna after kapālinī; mapping onto the 50-letter order is an assumption]"
+72,śaśiprabhā,ga,0.4,0,"[UNCERTAIN: the list is for a 63-sound alphabet (triṣaṣṭyakṣarāṇām, 64 powers) with a lacuna after kapālinī; mapping onto the 50-letter order is an assumption]"
+72,pratyaṅgirā,gha,0.4,0,"[UNCERTAIN: the list is for a 63-sound alphabet (triṣaṣṭyakṣarāṇām, 64 powers) with a lacuna after kapālinī; mapping onto the 50-letter order is an assumption]"
+72,siddhalakṣmīḥ,ṅa,0.4,0,"[UNCERTAIN: the list is for a 63-sound alphabet (triṣaṣṭyakṣarāṇām, 64 powers) with a lacuna after kapālinī; mapping onto the 50-letter order is an assumption]"
+72,amṛteśī,ca,0.4,0,"[UNCERTAIN: the list is for a 63-sound alphabet (triṣaṣṭyakṣarāṇām, 64 powers) with a lacuna after kapālinī; mapping onto the 50-letter order is an assumption]"
+72,caṇḍikā,cha,0.4,0,"[UNCERTAIN: the list is for a 63-sound alphabet (triṣaṣṭyakṣarāṇām, 64 powers) with a lacuna after kapālinī; mapping onto the 50-letter order is an assumption]"
+72,khecarī,ja,0.4,0,"[UNCERTAIN: the list is for a 63-sound alphabet (triṣaṣṭyakṣarāṇām, 64 powers) with a lacuna after kapālinī; mapping onto the 50-letter order is an assumption]"
+72,bhūcarī,jha,0.4,0,"[UNCERTAIN: the list is for a 63-sound alphabet (triṣaṣṭyakṣarāṇām, 64 powers) with a lacuna after kapālinī; mapping onto the 50-letter order is an assumption]"
+72,siddhā,ña,0.4,0,"[UNCERTAIN: the list is for a 63-sound alphabet (triṣaṣṭyakṣarāṇām, 64 powers) with a lacuna after kapālinī; mapping onto the 50-letter order is an assumption]"
+72,kāmākṣī,ṭa,0.4,0,"[UNCERTAIN: the list is for a 63-sound alphabet (triṣaṣṭyakṣarāṇām, 64 powers) with a lacuna after kapālinī; mapping onto the 50-letter order is an assumption]"
+72,hiṃgulā,ṭha,0.4,0,"[UNCERTAIN: the list is for a 63-sound alphabet (triṣaṣṭyakṣarāṇām, 64 powers) with a lacuna after kapālinī; mapping onto the 50-letter order is an assumption]"
+72,vasā,ḍa,0.4,0,"[UNCERTAIN: the list is for a 63-sound alphabet (triṣaṣṭyakṣarāṇām, 64 powers) with a lacuna after kapālinī; mapping onto the 50-letter order is an assumption]"
+72,jayā,ḍha,0.4,0,"[UNCERTAIN: the list is for a 63-sound alphabet (triṣaṣṭyakṣarāṇām, 64 powers) with a lacuna after kapālinī; mapping onto the 50-letter order is an assumption]"
+72,vijayā,ṇa,0.4,0,"[UNCERTAIN: the list is for a 63-sound alphabet (triṣaṣṭyakṣarāṇām, 64 powers) with a lacuna after kapālinī; mapping onto the 50-letter order is an assumption]"
+72,ajitā,ta,0.4,0,"[UNCERTAIN: the list is for a 63-sound alphabet (triṣaṣṭyakṣarāṇām, 64 powers) with a lacuna after kapālinī; mapping onto the 50-letter order is an assumption]"
+72,nityā,tha,0.4,0,"[UNCERTAIN: the list is for a 63-sound alphabet (triṣaṣṭyakṣarāṇām, 64 powers) with a lacuna after kapālinī; mapping onto the 50-letter order is an assumption]"
+72,aparājitā,da,0.4,0,"[UNCERTAIN: the list is for a 63-sound alphabet (triṣaṣṭyakṣarāṇām, 64 powers) with a lacuna after kapālinī; mapping onto the 50-letter order is an assumption]"
+72,vilāsinī,dha,0.4,0,"[UNCERTAIN: the list is for a 63-sound alphabet (triṣaṣṭyakṣarāṇām, 64 powers) with a lacuna after kapālinī; mapping onto the 50-letter order is an assumption]"
+72,ghorā,na,0.4,0,"[UNCERTAIN: the list is for a 63-sound alphabet (triṣaṣṭyakṣarāṇām, 64 powers) with a lacuna after kapālinī; mapping onto the 50-letter order is an assumption]"
+72,citrā,pa,0.4,0,"[UNCERTAIN: the list is for a 63-sound alphabet (triṣaṣṭyakṣarāṇām, 64 powers) with a lacuna after kapālinī; mapping onto the 50-letter order is an assumption]"
+72,mugdhā,pha,0.4,0,"[UNCERTAIN: the list is for a 63-sound alphabet (triṣaṣṭyakṣarāṇām, 64 powers) with a lacuna after kapālinī; mapping onto the 50-letter order is an assumption]"
+72,dhaneśvarī,ba,0.4,0,"[UNCERTAIN: the list is for a 63-sound alphabet (triṣaṣṭyakṣarāṇām, 64 powers) with a lacuna after kapālinī; mapping onto the 50-letter order is an assumption]"
+72,someśvarī,bha,0.4,0,"[UNCERTAIN: the list is for a 63-sound alphabet (triṣaṣṭyakṣarāṇām, 64 powers) with a lacuna after kapālinī; mapping onto the 50-letter order is an assumption]"
+72,mahācaṇḍā,ma,0.4,0,"[UNCERTAIN: the list is for a 63-sound alphabet (triṣaṣṭyakṣarāṇām, 64 powers) with a lacuna after kapālinī; mapping onto the 50-letter order is an assumption]"
+72,vidyā,ya,0.4,0,"[UNCERTAIN: the list is for a 63-sound alphabet (triṣaṣṭyakṣarāṇām, 64 powers) with a lacuna after kapālinī; mapping onto the 50-letter order is an assumption]"
+72,haṃsī,ra,0.4,0,"[UNCERTAIN: the list is for a 63-sound alphabet (triṣaṣṭyakṣarāṇām, 64 powers) with a lacuna after kapālinī; mapping onto the 50-letter order is an assumption]"
+72,vināyikā,la,0.4,0,"[UNCERTAIN: the list is for a 63-sound alphabet (triṣaṣṭyakṣarāṇām, 64 powers) with a lacuna after kapālinī; mapping onto the 50-letter order is an assumption]"
+72,vedagarbhā,va,0.4,0,"[UNCERTAIN: the list is for a 63-sound alphabet (triṣaṣṭyakṣarāṇām, 64 powers) with a lacuna after kapālinī; mapping onto the 50-letter order is an assumption]"
+72,bhīmā,śa,0.4,0,"[UNCERTAIN: the list is for a 63-sound alphabet (triṣaṣṭyakṣarāṇām, 64 powers) with a lacuna after kapālinī; mapping onto the 50-letter order is an assumption]"
+72,ugrā,ṣa,0.4,0,"[UNCERTAIN: the list is for a 63-sound alphabet (triṣaṣṭyakṣarāṇām, 64 powers) with a lacuna after kapālinī; mapping onto the 50-letter order is an assumption]"
+72,vaidyā,sa,0.4,0,"[UNCERTAIN: the list is for a 63-sound alphabet (triṣaṣṭyakṣarāṇām, 64 powers) with a lacuna after kapālinī; mapping onto the 50-letter order is an assumption]"
+72,sadgatiḥ,ha,0.4,0,"[UNCERTAIN: the list is for a 63-sound alphabet (triṣaṣṭyakṣarāṇām, 64 powers) with a lacuna after kapālinī; mapping onto the 50-letter order is an assumption]"
+72,ugreśvarī,kṣa,0.4,0,"[UNCERTAIN: the list is for a 63-sound alphabet (triṣaṣṭyakṣarāṇām, 64 powers) with a lacuna after kapālinī; mapping onto the 50-letter order is an assumption]"
 73,amṛtā,a,0.8,0,
 73,mānadā,ā,0.8,0,
 73,pūṣā,i,0.8,0,

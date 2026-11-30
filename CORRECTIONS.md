@@ -30,6 +30,15 @@ Found in a source-by-source check of the code tables against their e-texts (scri
 - **Table 92 (Mātṛkārṇanighaṇṭu)**: checked row by row against the letter sections of the e-text (M00626); one mis-split
   name removed (calā, from "citracārī ca lakṣmī"), one duplicate removed (naraṇa), one spelling restored (ālija).
 - **Table 99 (Uddhārakośa)**: three names restored to the e-text's reading (dhrauva, vaiṣṭaraśravabīja, cārvaṅgī).
+- **Śrīvidyārṇava letter lists (tables 18-72)**: each list not already rebuilt by hand was read against its verses.
+  Tables 36, 37, 52, 64, 67 (and the consonants of 54 and 56, the vowels of 50) had dropped names that occur twice or
+  were hard to split, so the following names slid onto the wrong letters; rebuilt in text order. 69 rebuilt, with its
+  vowel/consonant boundary marked uncertain (the text's count of fifty fits two readings). 18, 42, 70, 71 had a few
+  wrong or missing rows (fixed); 19, 33, 44, 46, 60 checked and correct. Where a list in the text has more or fewer
+  names than letters (47, 50, 51, the vowels of 54 and 56) the rows are kept with confidence 0.5 and a note. Table 72
+  (the Tārā list, for a 63-sound alphabet with a lacuna) is marked uncertain and its 14 "ext-NN" rows, which were not
+  letters, are withheld. Table 14 relabelled: its source is a manuscript compilation (Kuladīpikā, then the
+  Tripurāsārasamuccaya with the Saṃpradāyadīpikā), and most rows come from the latter.
 - **Table 2**: provenance traced (the Manoramā's decodes, Muktabodha M00122).
 - **Dates** replaced with sourced ones: Śāradātilaka probably 12th c. (Sanderson 2014: 82); Kāmikāgama after the 12th c.
   (Sanderson 2014: 89); Ahirbudhnya Saṃhitā after c. 1000, not 3rd-5th c. (Sanderson 2009: 70); Prāṇatoṣiṇī AD 1820,
@@ -37,9 +46,11 @@ Found in a source-by-source check of the code tables against their e-texts (scri
   AD 1690-1785, Sanderson 2014: 72); Tantrābhidhāna lexicons: date unknown.
 - **Documentation**: LICENSES.md said every code-table row carries its e-text line; most rows do not, and table 99's
   numbers are verse numbers. Now described exactly.
-- **Effect on the benchmarks**: P3 set A top-1 rose from 0.393 to 0.411 (top-5 unchanged at 0.607); the letter
-  channel's shuffled null on holdout v2 fell from 0.090 to 0.084 (top-5); the shuffled-phrase null's false-positive
-  rate for the bīja channel moved from 0.476 to 0.497. Entries: 10,682 -> 10,625.
+- **Effect on the benchmarks**: with the corrected tables the decoder scores a little lower on gold set A: top-1
+  0.357 and top-5 0.589 with the item's own tables excluded (v0.1.0: 0.393, 0.607), top-5 0.786 with them included
+  (0.821). No single correction accounts for the drop (removing any one corrected table moves set A by at most two of
+  its 56 items); the v0.1.0 figures were measured on tables that contained the errors listed here. The shuffled-phrase
+  null's false-positive rate for the bīja channel moved from 0.476 to 0.492. Entries: 10,682 -> 10,691.
 
 References: A. Sanderson, "The Śaiva Age", in S. Einoo (ed.), *Genesis and Development of Tantrism* (Tokyo 2009);
 A. Sanderson, "The Śaiva Literature", *Journal of Indological Studies* (2012-2013), pp. 1-113; T. Goudriaan and
