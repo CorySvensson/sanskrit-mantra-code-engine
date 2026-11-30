@@ -30,6 +30,7 @@ NAMES = False  # seed-name lexicon (data/name_lexicon.csv): '<name>-bīja' -> b�
 NAME_EXCLUDE_FILES = frozenset()   # set per item by the evaluator: a book's own files never support its own items
 FORMULA = False  # derivation-formula rows of the inline keys as code-books (keys.formula_codebooks)
 INLINE = False  # inline-key code-books in the key store (set by callers / evaluators)
+ANTA = False  # "X-ānta" = the letter after X (Padoux 1978: 72 n. 3; Kavaleuskaya 2020: 69, 72); off by default in v0.2-dev
 BRIDGE = False  # MW synonym bridge: +0.02 top5 / -0.02 top1 on set A = noise; needs a cleaned gloss dictionary first
 STOP = {"idaṃ", "idam", "etat", "etad", "tat", "tad", "tadeva", "eva", "hi", "ca", "tu", "api", "vā", "iti", "ityapi", "atha", "tataḥ",
         "tena", "tasmāt", "tasmāttena", "tenaiva", "yathā", "sarvadā", "devi", "deva", "śive", "pārvati", "maheśvari", "parameśvari",
@@ -77,6 +78,33 @@ def letter_name(tok):
     for w, L in LETTER_WORDS.items():
         if tok.startswith(w): return L
     return None
+
+ANTA_RE = re.compile(r"^([a-zāīūṛṝḷḹṅñṭḍṇśṣ]{1,14}?)ānt(?:a|aṃ|am|aḥ|o|ena|asya|e|āt|āḥ|au)?$")
+def anta_shift(tok, idx, _inner=False):
+    """'X-ānta' (not itself a known code word) -> each letter X can stand for, moved one place on (50-letter order).
+    'X-āntānta' moves two places (Bhāskararāya on VM 1.82: śāntānta = sa)."""
+    if not _inner and (tok in idx or any(f in idx for f in stem_forms(tok))): return None
+    m = ANTA_RE.match(tok)
+    if not m: return None
+    head = m.group(1)
+    d = None
+    if ANTA_RE.match(head + "a"):
+        d = anta_shift(head + "a", idx, _inner=True)
+    if d is None:
+        for h in (head + "a", head, head + "ā"):
+            ln = letter_name(h) or (h if h in P.MATRKA50 and len(h) > 1 else None)
+            if ln: d = {ln: 1.0}; break
+            if h in idx: d = idx[h]; break
+    if d is None:
+        segs = segment(head + "a", idx, mincov=0.7)
+        if len(segs) == 1: d = segs[0][1]
+    if not d: return None
+    order = P.MATRKA50; out = {}
+    for L, w in d.items():
+        L = "aṃ" if L == "ṃ" else "aḥ" if L == "ḥ" else L
+        if L in order and order.index(L) + 1 < len(order):
+            nx = order[order.index(L) + 1]; out[nx] = out.get(nx, 0) + w
+    return out or None
 
 def segment(tok, idx, maxlen=24, minlen=4, mincov=0.6):
     if tok in STOP: return []
@@ -211,7 +239,8 @@ def evidence(phrase, exclude=frozenset()):
     for tok in tokens(phrase):
         ln = letter_name(tok)
         if ln: ev[ln] = max(ev[ln], 1.0); units += 1; unit_sets.append({ln}); UNIT_W.setdefault(phrase, []).append({ln: 1.0}); continue
-        segs = segment(tok, idx)
+        ad = anta_shift(tok, idx) if ANTA else None
+        segs = [("anta:" + tok, ad)] if ad else segment(tok, idx)
         if not segs and BRIDGE:
             bd, g = bridged(tok, exclude)
             if bd: segs = [(f"~{g}", bd)]
