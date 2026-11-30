@@ -17,12 +17,12 @@ def test_p3_set_a(p3):
     a, b = p3["A"]["own_excluded"], p3["A"]["own_included"]
     assert a["n_nonleaky"] == 56
     assert (r3(a["top1"]), r3(a["top5"])) == (0.357, 0.589)   # v0.1.1: 0.393 -> 0.357 after the table corrections (CORRECTIONS.md)
-    assert (r3(b["top1"]), r3(b["top5"])) == (0.679, 0.786)   # v0.1.1: top-5 0.821 -> 0.786
-    assert r3(p3["fp_prose"]) == 0.030 and r3(p3["fp_shuffled"]) == 0.497   # v0.1.1: 0.476 -> 0.497 after the table fixes listed in CORRECTIONS.md
+    assert (r3(b["top1"]), r3(b["top5"])) == (0.661, 0.768)   # v0.1.1 (v0.1.0 top-5 0.821)
+    assert r3(p3["fp_prose"]) == 0.035 and r3(p3["fp_shuffled"]) == 0.492   # v0.1.1 (v0.1.0: 0.035, 0.476)
 
 
 def test_p3_set_b(p3):
-    assert (p3["B"]["n"], p3["B"]["support"], p3["B"]["rank1"]) == (73, 0.781, 0.699)
+    assert (p3["B"]["n"], p3["B"]["support"], p3["B"]["rank1"]) == (73, 0.808, 0.726)   # v0.1.1 (v0.1.0: 0.781, 0.699)
 
 
 @needs_mw
@@ -37,8 +37,8 @@ def test_p3_gate_fails_as_preregistered(p3):
 
 def test_holdout_v2_letter_channel():
     r = holdout_v2.evaluate()
-    assert (r["n"], r3(r["top1"]), r3(r["top5"])) == (31, 0.677, 1.0)
-    assert (r3(r["null_top1"]), r3(r["null_top5"])) == (0.026, 0.077)   # v0.1.1 (v0.1.0: 0.019, 0.090)
+    assert (r["n"], r3(r["top1"]), r3(r["top5"])) == (31, 0.71, 1.0)   # v0.1.1 (v0.1.0: 0.677)
+    assert (r3(r["null_top1"]), r3(r["null_top5"])) == (0.026, 0.084)   # v0.1.1 (v0.1.0: 0.019, 0.090)
 
 
 def test_seed_sequence_holdouts():

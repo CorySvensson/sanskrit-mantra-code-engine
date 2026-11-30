@@ -2,12 +2,14 @@
 
 Errors found after release are listed here, with what was changed. Reports are welcome (see the README for contact).
 
-## Which code tables have been checked (as of v0.1.1, 2026-12-01)
+## How the code tables were checked (v0.1.1, 2026-12-01)
 
-Checked row by row against the verses or letter sections of their e-text: tables 1, 3-6, 14 (relabelled), 15-17,
-18-72, 81, 92, 98, 99; table 82 identified as an index. Not yet checked row by row, and to be treated as unverified
-until a later release says otherwise: 2 (provenance traced only), 7-13, 73-80, 83-91, 93-97, 100. Each later release
-moves tables from the second list to the first and lists what changed.
+Every row of every code table (1-100) was read against the source the table names: the verse or prose list, the
+commentary's own gloss ("X is Y-kāra"), or worship formulas that state each letter ("kaṃ ... namaḥ"). Each row is now
+one of: confirmed; corrected (letter, or name restored to the source's reading); kept with confidence 0.5 or 0.6
+because the source does not settle it (for example a list with fewer names than letters, or a reading the e-text
+garbles); or withheld from the release because the source does not support it. Withheld rows are kept, with the reason
+for each, in the maintainer's records (not shipped), and will be restored if a source is found.
 
 ## v0.1.1 (data corrections to v0.1.0)
 
@@ -56,6 +58,29 @@ Found in a source-by-source check of the code tables against their e-texts (scri
   (Sanderson 2014: 89); Ahirbudhnya Saṃhitā after c. 1000, not 3rd-5th c. (Sanderson 2009: 70); Prāṇatoṣiṇī AD 1820,
   Tattvacintāmaṇi AD 1577, Devīrahasya late medieval Kashmir (Sanderson 2014: 81); Setubandha 18th c. (Bhāskararāya
   AD 1690-1785, Sanderson 2014: 72); Tantrābhidhāna lexicons: date unknown.
+- **Second pass (2026-12-01), every remaining table read row by row** (tables 2, 7-14, 73-91, 93-100; the earlier
+  tables re-read):
+  - Lists in which one name had been dropped, so that every following name sat one letter early: table 87 (herbs of
+    the Prapañcasāra; the e-text's prose list omits kakkola, 42 rows moved), table 94 (Kāma names; bhrama dropped,
+    20 rows), table 95 (Gaṇeśa names; dvidanta dropped and śūra-vīra merged, 39 rows), table 97 (Kṣetrapāla names,
+    10 rows; the list's own rule is that each name begins with its letter).
+  - Letter groups merged under a neighbouring heading: table 81 (the edition prints the ṣa verses under śa and the
+    ḻa verses under la; 24 + 16 rows moved), table 93 (the ā names had been filed under a and the i names under ā;
+    10 rows), table 8 (the kośa line "aḥ śrīkaṇṭhaḥ ..." is the letter a in the nominative, not visarga; 4 rows).
+  - Rows that were not code words: tables 75-79 (placeholder position labels instead of letters; the same names with
+    their letters are table 84) withheld; in table 8 three names of substances (camphor, saffron) and in table 82 a
+    misprint and debris; table 98 "tattvaga" (a mis-split of "yat tvagātmane pāline": the name is pālin).
+  - Names restored to the source's reading: table 1 (five misprints in the editor's printed table, replaced by the
+    readings of Mahīdāsa's verse; "halā" is "ilā grāsaḥ", two names), table 11 (ilā = ḻa), table 88 (akrūreśa, not
+    "amakrūreśa"), table 98 (khaḍgīśa), and a few others.
+  - Tables whose letters were confirmed in full by an independent statement in the text: 2, 7, 12, 15-17, 73, 74, 80,
+    83, 84, 85, 89, 90, 99 (most with a few rows withheld or marked uncertain).
+  - Uncertain rows (confidence 0.5): where a list has fewer or more names than letters (Śrīvidyārṇava 42, 44, 46,
+    52, 61, 67 and those noted above), where two recensions differ (95, 96), or where the e-text reading is unclear.
+  - Effect on the benchmarks (same items, same thresholds): gold set A with the item's own tables excluded is
+    unchanged (top-1 0.357, top-5 0.589); with them included top-1 0.661, top-5 0.768; set B support 0.808, rank-1
+    0.726 (was 0.781, 0.699); holdout v2 letter channel top-1 0.710 (was 0.677); prose false-positive rate 0.035.
+    Tables: 99 -> 94; entries 10,682 (v0.1.0) -> 10,360.
 - **Documentation**: LICENSES.md said every code-table row carries its e-text line; most rows do not, and table 99's
   numbers are verse numbers. Now described exactly.
 - **Effect on the benchmarks**: with the corrected tables the decoder scores a little lower on gold set A: top-1
@@ -64,7 +89,7 @@ Found in a source-by-source check of the code tables against their e-texts (scri
   its 56 items); the v0.1.0 figures were measured on tables that contained the errors listed here. Other figures:
   prose false-positive rate 0.030 (0.035); seed-sequence v5 precision 0.635 (0.656); letter-channel shuffled null on
   holdout v2 0.026 / 0.077 (0.019 / 0.090); shuffled-phrase rate for the bīja channel 0.497 (0.476).
-  Entries: 10,682 -> 10,482.
+  Entries after the first pass: 10,482.
 
 References: A. Sanderson, "The Śaiva Age", in S. Einoo (ed.), *Genesis and Development of Tantrism* (Tokyo 2009);
 A. Sanderson, "The Śaiva Literature", *Journal of Indological Studies* (2012-2013), pp. 1-113; T. Goudriaan and
