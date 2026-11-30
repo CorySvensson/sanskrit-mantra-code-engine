@@ -82,6 +82,11 @@ Found in a source-by-source check of the code tables against their e-texts (scri
     unchanged (top-1 0.357, top-5 0.589); with them included top-1 0.661, top-5 0.768; set B support 0.808, rank-1
     0.726 (was 0.781, 0.699); holdout v2 letter channel top-1 0.710 (was 0.677); prose false-positive rate 0.035.
     Tables: 99 -> 94; entries 10,682 (v0.1.0) -> 10,353.
+- **Inline keys (the fifteen letter tables stated inside single texts), re-read 2026-12-01**: Kubjikāmata 21 (key
+  576): the ga row listed the yoginīs of gha (21.27-28); corrected to those of ga (21.25-26). Kubjikāmata 25.226 (key
+  572): pala, not palala. Kubjikāmata 17.94-109 (key 570): eight rows whose letter follows from the order rather than
+  a stated pairing now have `verified` = 0. Saṅgītaratnākara 1.3.6 (key 1252): the pairing is stated; `verified` = 1.
+  The other keys were confirmed row by row against their verses.
 - **Documentation**: LICENSES.md said every code-table row carries its e-text line; most rows do not, and table 99's
   numbers are verse numbers. Now described exactly.
 - **Effect on the benchmarks**: with the corrected tables the decoder scores a little lower on gold set A: top-1
