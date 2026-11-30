@@ -18,7 +18,9 @@ Found in a source-by-source check of the code tables against their e-texts (scri
   p. 41), which runs two names together ("vāryu") and is one place off against the verse (Mātṛkānighaṇṭu 56) and against
   the Manoramā commentary on the Tantrarāja (1603-04). Corrected to the verse order; "raya" (ta) marked uncertain.
 - **Table 98 (Kāmikāgama mātṛkā-nyāsa)**: 26 rows removed whose "terms" were English labels for grid positions
-  ("brahma-center" and the like), not code words; the remaining rows were checked against Kāmika Pūrvabhāga 6.140-167.
+  ("brahma-center" and the like), not code words; 25 rows assigning letters to the direction guardians could not be
+  located in the Kāmika and are withheld until traced. The remaining 50 rows (the fifty Rudras) were checked against
+  Kāmika Pūrvabhāga 6.120-167.
 - **Table 2**: provenance traced (the Manoramā's decodes, Muktabodha M00122).
 - **Dates** replaced with sourced ones: Śāradātilaka probably 12th c. (Sanderson 2014: 82); Kāmikāgama after the 12th c.
   (Sanderson 2014: 89); Ahirbudhnya Saṃhitā after c. 1000, not 3rd-5th c. (Sanderson 2009: 70); Prāṇatoṣiṇī AD 1820,
@@ -27,7 +29,7 @@ Found in a source-by-source check of the code tables against their e-texts (scri
 - **Documentation**: LICENSES.md said every code-table row carries its e-text line; most rows do not, and table 99's
   numbers are verse numbers. Now described exactly.
 - **Effect on the benchmarks**: none on the decoder's accuracy (P3 sets A and B unchanged); the shuffled-phrase null's
-  false-positive rate moved from 0.476 to 0.487. Entries: 10,682 -> 10,646.
+  false-positive rate moved from 0.476 to 0.497. Entries: 10,682 -> 10,621.
 
 References: A. Sanderson, "The Śaiva Age", in S. Einoo (ed.), *Genesis and Development of Tantrism* (Tokyo 2009);
 A. Sanderson, "The Śaiva Literature", *Journal of Indological Studies* (2012-2013), pp. 1-113; T. Goudriaan and

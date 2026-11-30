@@ -18,7 +18,7 @@ def test_p3_set_a(p3):
     assert a["n_nonleaky"] == 56
     assert (r3(a["top1"]), r3(a["top5"])) == (0.393, 0.607)
     assert (r3(b["top1"]), r3(b["top5"])) == (0.679, 0.821)
-    assert r3(p3["fp_prose"]) == 0.035 and r3(p3["fp_shuffled"]) == 0.487   # v0.1.1: 0.476 -> 0.487 after the table fixes listed in CORRECTIONS.md
+    assert r3(p3["fp_prose"]) == 0.035 and r3(p3["fp_shuffled"]) == 0.497   # v0.1.1: 0.476 -> 0.497 after the table fixes listed in CORRECTIONS.md
 
 
 def test_p3_set_b(p3):
