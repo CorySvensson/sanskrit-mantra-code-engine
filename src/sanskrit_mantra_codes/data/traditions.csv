@@ -13,8 +13,8 @@ id,key,name,method_type,family,approx_date,source_text,source_etext,etext_licenc
 12,nigamasara,Nigamasāranirṇaya,mantroddhara,srividya,16th-18th c. CE,nigamasāranirṇaya,Muktabodha M00321,facts from a pre-modern work; extracted from Muktabodha e-text M00321 (CC BY-NC 4.0),678,31
 13,tattvacintamani,Tattvacintāmaṇi,mantroddhara,srividya,AD 1577 (Sanderson 2014: 81),tattvacintāmaṇi chapters 01 thru 05,Muktabodha M00085,facts from a pre-modern work; extracted from Muktabodha e-text M00085 (CC BY-NC 4.0),806,96
 14,kuladipika,Kuladīpikā,mantroddhara,srividya,16th-18th c. CE,kuladīpikā,Muktabodha M0230,facts from a pre-modern work; extracted from Muktabodha e-text M0230 (CC BY-NC 4.0),607,69
-15,matrika_kala,Mātṛkā-kalā,mantroddhara,saradatilaka,11th c. CE,tantrarājatantra,Muktabodha M00122,facts from a pre-modern work; extracted from Muktabodha e-text M00122 (CC BY-NC 4.0),412,49
-16,st_50_kala,ŚT 50-kalā,mantroddhara,saradatilaka,"probably 12th c., Orissa (Sanderson 2014: 82)",śāradātilaka,Muktabodha M00077,facts from a pre-modern work; extracted from Muktabodha e-text M00077 (CC BY-NC 4.0),884,46
+15,matrika_kala,Mātṛkā-kalā,mantroddhara,saradatilaka,11th c. CE,tantrarājatantra,Muktabodha M00122,facts from a pre-modern work; extracted from Muktabodha e-text M00122 (CC BY-NC 4.0),412,50
+16,st_50_kala,ŚT 50-kalā,mantroddhara,saradatilaka,"probably 12th c., Orissa (Sanderson 2014: 82)",śāradātilaka,Muktabodha M00077,facts from a pre-modern work; extracted from Muktabodha e-text M00077 (CC BY-NC 4.0),884,51
 17,st_surya_kala,ŚT sūrya-kalā,atbash,saradatilaka,"probably 12th c., Orissa (Sanderson 2014: 82)",śāradātilaka,Muktabodha M00077,facts from a pre-modern work; extracted from Muktabodha e-text M00077 (CC BY-NC 4.0),884,24
 18,svt_saiva,ŚVT Śaiva,mantroddhara,svt,12th-16th c. CE,śrīvidyārṇavatantra,Muktabodha M00217,facts from a pre-modern work; extracted from Muktabodha e-text M00217 (CC BY-NC 4.0),917,51
 19,svt_vaisnava,ŚVT Vaiṣṇava,mantroddhara,svt,12th-16th c. CE,śrīvidyārṇavatantra,Muktabodha M00217,facts from a pre-modern work; extracted from Muktabodha e-text M00217 (CC BY-NC 4.0),917,51

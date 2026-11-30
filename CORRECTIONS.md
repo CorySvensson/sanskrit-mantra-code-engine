@@ -21,6 +21,12 @@ Found in a source-by-source check of the code tables against their e-texts (scri
   ("brahma-center" and the like), not code words; 25 rows assigning letters to the direction guardians could not be
   located in the Kāmika and are withheld until traced. The remaining 50 rows (the fifty Rudras) were checked against
   Kāmika Pūrvabhāga 6.120-167.
+- **Tables 15-17 (kalā lists)**: table 16 (Śāradātilaka's fifty kalās) put four of the sixteen vowel kalās on
+  ṣa-kṣa and labelled the other twelve with levels of sound (nāda, śakti ...) instead of vowels; corrected to ŚT
+  1.24-28 with Rāghavabhaṭṭa ("oṃ aṃ nivṛttyai namaḥ"), and the five ṣa-group kalās (pītā ... anantā) added. Table 17
+  (solar kalās) had the backward half (bha back to ḍa) wrong for seven names; corrected to ŚT 1.14 with Rāghavabhaṭṭa
+  ("kaṃ bhaṃ tapinyai namaḥ"). Table 15 (Tantrarāja kalās): the fire kalā jvālinī = va restored and havyavahā = ḻa
+  (it was labelled with the vowel ḷ).
 - **Table 2**: provenance traced (the Manoramā's decodes, Muktabodha M00122).
 - **Dates** replaced with sourced ones: Śāradātilaka probably 12th c. (Sanderson 2014: 82); Kāmikāgama after the 12th c.
   (Sanderson 2014: 89); Ahirbudhnya Saṃhitā after c. 1000, not 3rd-5th c. (Sanderson 2009: 70); Prāṇatoṣiṇī AD 1820,
@@ -28,8 +34,9 @@ Found in a source-by-source check of the code tables against their e-texts (scri
   AD 1690-1785, Sanderson 2014: 72); Tantrābhidhāna lexicons: date unknown.
 - **Documentation**: LICENSES.md said every code-table row carries its e-text line; most rows do not, and table 99's
   numbers are verse numbers. Now described exactly.
-- **Effect on the benchmarks**: none on the decoder's accuracy (P3 sets A and B unchanged); the shuffled-phrase null's
-  false-positive rate moved from 0.476 to 0.497. Entries: 10,682 -> 10,621.
+- **Effect on the benchmarks**: P3 set A top-1 rose from 0.393 to 0.411 (top-5 unchanged at 0.607); the letter
+  channel's shuffled null on holdout v2 fell from 0.090 to 0.084 (top-5); the shuffled-phrase null's false-positive
+  rate for the bīja channel moved from 0.476 to 0.497. Entries: 10,682 -> 10,627.
 
 References: A. Sanderson, "The Śaiva Age", in S. Einoo (ed.), *Genesis and Development of Tantrism* (Tokyo 2009);
 A. Sanderson, "The Śaiva Literature", *Journal of Indological Studies* (2012-2013), pp. 1-113; T. Goudriaan and

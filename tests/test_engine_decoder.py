@@ -16,7 +16,7 @@ def r3(x): return round(x, 3)
 def test_p3_set_a(p3):
     a, b = p3["A"]["own_excluded"], p3["A"]["own_included"]
     assert a["n_nonleaky"] == 56
-    assert (r3(a["top1"]), r3(a["top5"])) == (0.393, 0.607)
+    assert (r3(a["top1"]), r3(a["top5"])) == (0.411, 0.607)   # v0.1.1: 0.393 -> 0.411 after the kalā-table fixes (CORRECTIONS.md)
     assert (r3(b["top1"]), r3(b["top5"])) == (0.679, 0.821)
     assert r3(p3["fp_prose"]) == 0.035 and r3(p3["fp_shuffled"]) == 0.497   # v0.1.1: 0.476 -> 0.497 after the table fixes listed in CORRECTIONS.md
 
@@ -38,7 +38,7 @@ def test_p3_gate_fails_as_preregistered(p3):
 def test_holdout_v2_letter_channel():
     r = holdout_v2.evaluate()
     assert (r["n"], r3(r["top1"]), r3(r["top5"])) == (31, 0.677, 1.0)
-    assert (r3(r["null_top1"]), r3(r["null_top5"])) == (0.019, 0.090)
+    assert (r3(r["null_top1"]), r3(r["null_top5"])) == (0.019, 0.084)   # v0.1.1: 0.090 -> 0.084
 
 
 def test_seed_sequence_holdouts():

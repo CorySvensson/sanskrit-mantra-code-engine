@@ -29,7 +29,7 @@ tradition_id,term,letter,confidence,is_variant,source_line
 1,kuḥ,ḍa,0.9,0,"Mahīdāsa, Mātṛkānighaṇṭu 56 (M00366 L6444-6445) counted in order, confirmed by the Manoramā on Tantrarāja (1603) for vāyu, nāda, vyoma, gotrā, toya, śūnya; corrected 2026-11-30 (Avalon printed table p. 41 merges vār+dyu)"
 1,pāthaḥ,ḍha,0.9,0,"Mahīdāsa, Mātṛkānighaṇṭu 56 (M00366 L6444-6445) counted in order, confirmed by the Manoramā on Tantrarāja (1603) for vāyu, nāda, vyoma, gotrā, toya, śūnya; corrected 2026-11-30 (Avalon printed table p. 41 merges vār+dyu)"
 1,vyoma,ṇa,0.9,0,"Mahīdāsa, Mātṛkānighaṇṭu 56 (M00366 L6444-6445) counted in order, confirmed by the Manoramā on Tantrarāja (1603) for vāyu, nāda, vyoma, gotrā, toya, śūnya; corrected 2026-11-30 (Avalon printed table p. 41 merges vār+dyu)"
-1,rayaḥ,ta,0.6,0,"Mahīdāsa, Mātṛkānighaṇṭu 56 (M00366 L6444-6445) counted in order, confirmed by the Manoramā on Tantrarāja (1603) for vāyu, nāda, vyoma, gotrā, toya, śūnya; corrected 2026-11-30 (Avalon printed table p. 41 merges vār+dyu); READING UNCERTAIN (""vyomato rayaḥ""; Avalon: tārakaḥ)"
+1,rayaḥ,ta,0.9,0,"Mahīdāsa, Mātṛkānighaṇṭu 56 (M00366 L6444-6445) counted in order, confirmed by the Manoramā on Tantrarāja (1603) for vāyu, nāda, vyoma, gotrā, toya, śūnya; corrected 2026-11-30 (Avalon printed table p. 41 merges vār+dyu); confirmed by Tantrarāja 3.2 (raya = air letter ta) as quoted in ŚVT M00217 L4975"
 1,śikhī,tha,0.9,0,"Mahīdāsa, Mātṛkānighaṇṭu 56 (M00366 L6444-6445) counted in order, confirmed by the Manoramā on Tantrarāja (1603) for vāyu, nāda, vyoma, gotrā, toya, śūnya; corrected 2026-11-30 (Avalon printed table p. 41 merges vār+dyu)"
 1,gotrā,da,0.9,0,"Mahīdāsa, Mātṛkānighaṇṭu 56 (M00366 L6444-6445) counted in order, confirmed by the Manoramā on Tantrarāja (1603) for vāyu, nāda, vyoma, gotrā, toya, śūnya; corrected 2026-11-30 (Avalon printed table p. 41 merges vār+dyu)"
 1,toyam,dha,0.9,0,"Mahīdāsa, Mātṛkānighaṇṭu 56 (M00366 L6444-6445) counted in order, confirmed by the Manoramā on Tantrarāja (1603) for vāyu, nāda, vyoma, gotrā, toya, śūnya; corrected 2026-11-30 (Avalon printed table p. 41 merges vār+dyu)"
@@ -822,8 +822,9 @@ tradition_id,term,letter,confidence,is_variant,source_line
 15,suśrīḥ,ṣa,0.9,0,
 15,surūpā,sa,0.9,0,
 15,kapilā,ha,0.9,0,
-15,havyavahā,ḷ,0.9,0,
+15,havyavahā,ḻa,0.9,0,"Tantrarāja 4.28-29 (M00122 L13088-13092): yādikṣānta, ten fire kalās; corrected 2026-11-30 (was the vowel ḷ)"
 15,kavyavahā,kṣa,0.9,0,
+15,jvālinī,va,0.9,0,"Tantrarāja 4.28-29 (M00122 L13088-13092), fourth fire kalā; added 2026-11-30 (the name also stands in the solar list)"
 16,sṛṣṭi,ka,0.85,0,
 16,buddhi,kha,0.85,0,
 16,smṛti,ga,0.85,0,
@@ -854,22 +855,27 @@ tradition_id,term,letter,confidence,is_variant,source_line
 16,kriyā,la,0.85,0,
 16,utkārī,va,0.85,0,
 16,mṛtyu,śa,0.85,0,
-16,nivṛtti,ṣa,0.85,0,
-16,pratiṣṭhā,sa,0.85,0,
-16,vidyā,ha,0.85,0,
-16,śāntyatītā,kṣa,0.85,0,
-16,indhikā,nāda,0.85,0,
-16,dīpikā,nāda,0.85,0,
-16,recikā,nāda,0.85,0,
-16,mocikā,nāda,0.85,0,
-16,parā,nāda-upper,0.85,0,
-16,sūkṣmā,nādānta,0.85,0,
-16,sūkṣmāmṛtā,nādānta,0.85,0,
-16,jñānāmṛtā,śakti,0.85,0,
-16,āpyāyinī,śakti,0.85,0,
-16,vyāpinī,vyāpinī,0.85,0,
-16,vyomarūpā,samanā,0.85,0,
-16,anantā,unmanā,0.85,0,
+16,nivṛtti,a,0.85,0,"Śāradātilaka 1.24-28 (M00077 L2836-2847); vowel order per Rāghavabhaṭṭa ""oṃ aṃ nivṛttyai namaḥ"" (L13311); corrected 2026-11-30"
+16,pratiṣṭhā,ā,0.85,0,"Śāradātilaka 1.24-28 (M00077 L2836-2847); vowel order per Rāghavabhaṭṭa ""oṃ aṃ nivṛttyai namaḥ"" (L13311); corrected 2026-11-30"
+16,vidyā,i,0.85,0,"Śāradātilaka 1.24-28 (M00077 L2836-2847); vowel order per Rāghavabhaṭṭa ""oṃ aṃ nivṛttyai namaḥ"" (L13311); corrected 2026-11-30"
+16,śānti,ī,0.85,0,"Śāradātilaka 1.24-28 (M00077 L2836-2847); vowel order per Rāghavabhaṭṭa ""oṃ aṃ nivṛttyai namaḥ"" (L13311); corrected 2026-11-30"
+16,indhikā,u,0.85,0,"Śāradātilaka 1.24-28 (M00077 L2836-2847); vowel order per Rāghavabhaṭṭa ""oṃ aṃ nivṛttyai namaḥ"" (L13311); corrected 2026-11-30"
+16,dīpikā,ū,0.85,0,"Śāradātilaka 1.24-28 (M00077 L2836-2847); vowel order per Rāghavabhaṭṭa ""oṃ aṃ nivṛttyai namaḥ"" (L13311); corrected 2026-11-30"
+16,recikā,ṛ,0.85,0,"Śāradātilaka 1.24-28 (M00077 L2836-2847); vowel order per Rāghavabhaṭṭa ""oṃ aṃ nivṛttyai namaḥ"" (L13311); corrected 2026-11-30"
+16,mocikā,ṝ,0.85,0,"Śāradātilaka 1.24-28 (M00077 L2836-2847); vowel order per Rāghavabhaṭṭa ""oṃ aṃ nivṛttyai namaḥ"" (L13311); corrected 2026-11-30"
+16,parā,ḷ,0.85,0,"Śāradātilaka 1.24-28 (M00077 L2836-2847); vowel order per Rāghavabhaṭṭa ""oṃ aṃ nivṛttyai namaḥ"" (L13311); corrected 2026-11-30"
+16,sūkṣmā,ḹ,0.85,0,"Śāradātilaka 1.24-28 (M00077 L2836-2847); vowel order per Rāghavabhaṭṭa ""oṃ aṃ nivṛttyai namaḥ"" (L13311); corrected 2026-11-30"
+16,sūkṣmāmṛtā,e,0.85,0,"Śāradātilaka 1.24-28 (M00077 L2836-2847); vowel order per Rāghavabhaṭṭa ""oṃ aṃ nivṛttyai namaḥ"" (L13311); corrected 2026-11-30"
+16,jñānāmṛtā,ai,0.85,0,"Śāradātilaka 1.24-28 (M00077 L2836-2847); vowel order per Rāghavabhaṭṭa ""oṃ aṃ nivṛttyai namaḥ"" (L13311); corrected 2026-11-30"
+16,āpyāyinī,o,0.85,0,"Śāradātilaka 1.24-28 (M00077 L2836-2847); vowel order per Rāghavabhaṭṭa ""oṃ aṃ nivṛttyai namaḥ"" (L13311); corrected 2026-11-30"
+16,vyāpinī,au,0.85,0,"Śāradātilaka 1.24-28 (M00077 L2836-2847); vowel order per Rāghavabhaṭṭa ""oṃ aṃ nivṛttyai namaḥ"" (L13311); corrected 2026-11-30"
+16,vyomarūpā,aṃ,0.85,0,"Śāradātilaka 1.24-28 (M00077 L2836-2847); vowel order per Rāghavabhaṭṭa ""oṃ aṃ nivṛttyai namaḥ"" (L13311); corrected 2026-11-30"
+16,anantā,aḥ,0.85,0,"Śāradātilaka 1.24-28 (M00077 L2836-2847); vowel order per Rāghavabhaṭṭa ""oṃ aṃ nivṛttyai namaḥ"" (L13311); corrected 2026-11-30"
+16,pītā,ṣa,0.9,0,"Śāradātilaka 1.24 (M00077 L2836-2837), the five bindu kalās of the ṣa-group; added 2026-11-30"
+16,śvetā,sa,0.9,0,"Śāradātilaka 1.24 (M00077 L2836-2837), the five bindu kalās of the ṣa-group; added 2026-11-30"
+16,aruṇā,ha,0.9,0,"Śāradātilaka 1.24 (M00077 L2836-2837), the five bindu kalās of the ṣa-group; added 2026-11-30"
+16,asitā,ḻa,0.9,0,"Śāradātilaka 1.24 (M00077 L2836-2837), the five bindu kalās of the ṣa-group; added 2026-11-30"
+16,anantā,kṣa,0.9,0,"Śāradātilaka 1.24 (M00077 L2836-2837), the five bindu kalās of the ṣa-group; added 2026-11-30"
 17,tapinī,ka,0.9,0,
 17,tāpinī,kha,0.9,0,
 17,dhūmrā,ga,0.9,0,
@@ -886,13 +892,13 @@ tradition_id,term,letter,confidence,is_variant,source_line
 17,tāpinī,ba,0.9,0,
 17,dhūmrā,pha,0.9,0,
 17,marīci,pa,0.9,0,
-17,jvālinī,ma,0.9,0,
-17,ruci,la,0.9,0,
-17,suṣumṇā,ra,0.9,0,
-17,bhogadā,ya,0.9,0,
-17,viśvā,va,0.9,0,
-17,bodhinī,śa,0.9,0,
-17,dhāriṇī,ṣa,0.9,0,
+17,jvālinī,na,0.9,0,"Śāradātilaka 1.14 (M00077 L2742-2744) with Rāghavabhaṭṭa L2749-2752 (""kakārād anulomena ... bhakārād vilomena ... kaṃ bhaṃ tapinyai namaḥ""); corrected 2026-11-30"
+17,ruci,dha,0.9,0,"Śāradātilaka 1.14 (M00077 L2742-2744) with Rāghavabhaṭṭa L2749-2752 (""kakārād anulomena ... bhakārād vilomena ... kaṃ bhaṃ tapinyai namaḥ""); corrected 2026-11-30"
+17,suṣumṇā,da,0.9,0,"Śāradātilaka 1.14 (M00077 L2742-2744) with Rāghavabhaṭṭa L2749-2752 (""kakārād anulomena ... bhakārād vilomena ... kaṃ bhaṃ tapinyai namaḥ""); corrected 2026-11-30"
+17,bhogadā,tha,0.9,0,"Śāradātilaka 1.14 (M00077 L2742-2744) with Rāghavabhaṭṭa L2749-2752 (""kakārād anulomena ... bhakārād vilomena ... kaṃ bhaṃ tapinyai namaḥ""); corrected 2026-11-30"
+17,viśvā,ta,0.9,0,"Śāradātilaka 1.14 (M00077 L2742-2744) with Rāghavabhaṭṭa L2749-2752 (""kakārād anulomena ... bhakārād vilomena ... kaṃ bhaṃ tapinyai namaḥ""); corrected 2026-11-30"
+17,bodhinī,ṇa,0.9,0,"Śāradātilaka 1.14 (M00077 L2742-2744) with Rāghavabhaṭṭa L2749-2752 (""kakārād anulomena ... bhakārād vilomena ... kaṃ bhaṃ tapinyai namaḥ""); corrected 2026-11-30"
+17,dhāriṇī,ḍha,0.9,0,"Śāradātilaka 1.14 (M00077 L2742-2744) with Rāghavabhaṭṭa L2749-2752 (""kakārād anulomena ... bhakārād vilomena ... kaṃ bhaṃ tapinyai namaḥ""); corrected 2026-11-30"
 17,kṣamā,ḍa,0.9,0,
 18,śrīkaṇṭha,a,0.85,0,
 18,ananta,ā,0.85,0,

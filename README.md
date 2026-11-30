@@ -7,7 +7,7 @@ decoders benchmarked on stated-plaintext gold sets and a composer that writes me
 
 What is in it:
 
-- **The codes.** 99 code tables (10,621 entries) that map code words to letters: the mantroddhāra code words of
+- **The codes.** 99 code tables (10,627 entries) that map code words to letters: the mantroddhāra code words of
   the Tantrābhidhāna, Śāradātilaka, Śrīvidyārṇava, Devīrahasya, Mātṛkārṇanighaṇṭu, Uddhārakośa, Prāṇatoṣiṇī and
   others; element and number tables; a reversed-alphabet table; herb and mineral codes; bīja compounds. Each table names its source
   text, its e-text and that e-text's licence.
@@ -88,11 +88,11 @@ tables (and any table copied from the same book) are removed before its items ar
 |---|---|---|---|
 | P1 method round-trip: 300 random plaintexts per method, top-3 encodings, plaintext must be in the decoded readings | 37 / 37 methods; stated exemplars 25 / 26 | exactness test | `test_engine_methods.py::test_roundtrip`, `::test_exemplars` |
 | method chains: one substitution method followed by up to 3 structural methods, decoded right to left | 500 / 500 | exactness test | `test_engine_methods.py::test_chains` |
-| P3 blind bīja decoder, gold set A (56 stated derivations, own excluded) | top-1 0.393, top-5 0.607 | prose false-positive rate 0.035 at the prose-calibrated threshold | `test_engine_decoder.py::test_p3_set_a` |
+| P3 blind bīja decoder, gold set A (56 stated derivations, own excluded) | top-1 0.411, top-5 0.607 (v0.1.0: 0.393) | prose false-positive rate 0.035 at the prose-calibrated threshold | `test_engine_decoder.py::test_p3_set_a` |
 | P3, same items, own tables included | top-1 0.679, top-5 0.821 | | `::test_p3_set_a` |
 | P3 set B: 73 code words whose letter the text states (own source excluded) | support 0.781, rank-1 0.699 | | `::test_p3_set_b` |
 | P3 set C: 7 structural cases with printed plaintext, method unnamed | 7 / 7 | structural false-positive rate 0.05 on prose | `::test_p3_set_c` (needs MW) |
-| letter channel, holdout v2 (31 Prāṇatoṣiṇī letter-name blocks, frozen before tuning) | top-1 0.677, top-5 1.000 | names shuffled across blocks: top-1 0.019, top-5 0.090 | `::test_holdout_v2_letter_channel` |
+| letter channel, holdout v2 (31 Prāṇatoṣiṇī letter-name blocks, frozen before tuning) | top-1 0.677, top-5 1.000 | names shuffled across blocks: top-1 0.019, top-5 0.084 | `::test_holdout_v2_letter_channel` |
 | seed-sequence decoder, Merutantra editor's brackets, final split (52 never-inspected items, 189 coded seeds) | recall 0.302, precision 0.613 | | `::test_seed_sequence_holdouts` |
 | seed-sequence decoder, Phetkāriṇī editor's parentheses (a second book, 23 items, 140 coded seeds) | recall 0.286, precision 0.656 | | `::test_seed_sequence_holdouts` |
 | P4 metre: śloka rule + vidyut weights on the first 600 Viṣṇu Purāṇa verses (573 śloka-shaped) | 571 recognised (0.997) | weights shuffled within each verse: 0.002 | `test_engine_grammar.py::test_p4_meter` |
@@ -107,7 +107,7 @@ tables (and any table copied from the same book) are removed before its items ar
 ## Honest failures and nulls
 
 - **The P3 gate was fixed before tuning and is failed.** It asked for set A top-5 >= 0.70 and top-1 >= 0.50
-  with own tables excluded; the decoder reaches top-5 0.607 and top-1 0.393. The first run scored 0.46 and 0.28; part of the
+  with own tables excluded; the decoder reaches top-5 0.607 and top-1 0.411 (0.393 in v0.1.0, before the table corrections in CORRECTIONS.md). The first run scored 0.46 and 0.28; part of the
   gain came from correcting mislabelled gold items (an errata file, applied without editing the frozen set) and
   part from decoder changes made after seeing the misses. Both are disclosed in the gold files. The test
   `test_p3_gate_fails_as_preregistered` keeps this visible.
