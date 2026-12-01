@@ -155,9 +155,12 @@ Tests that need Monier-Williams, vidyut or the Digital Corpus of Sanskrit are sk
 - **17 of the 37 methods have no worked example stated in a text yet** (the method test prints the list).
 - **The three Ahirbudhnya Saṃhitā lists (Pāñcarātra) are still in the common pool**, although they belong to the same
   family as the Pāñcarātra family key; whether to move them is still to be measured.
-- **Family keys are not yet shown to help their own texts.** Mixed into the common pool they lowered the scores (top
-  five 0.607 to 0.589 and code-word first place 0.699 to 0.685, measured before the 0.1.1 corrections), so they are
-  kept apart; a test on Pāñcarātra passages read with the Pāñcarātra key alone is still to be run.
+- **Family keys do not yet help their own texts.** Mixed into the common pool they lowered the scores (top five 0.607 to
+  0.589 and code-word first place 0.699 to 0.685, measured before the 0.1.1 corrections), so they are kept apart. Used
+  alone, on six Lakṣmītantra seed descriptions whose seed the 1959 editor states (a test fixed in advance, 2026-12-01),
+  the Pāñcarātra key found the seed in the top five once, the same as the common pool: with only its own 179 terms the
+  reader cannot divide printed compounds such as paramātmānamādāya. A mode that takes the family's values where it has
+  them and the common vocabulary elsewhere is planned for 0.3.
 - **The "X-anta" reading is off by default** (`decoder.ANTA = True` to use it). It reads "X-anta" as the letter after
   X (Padoux 1978: 72 n. 3, on Netra Tantra 2.21 with Kṣemarāja; Kovalevskaya 2020: 69, 72). On the Jayadrathayāmala ṭīkā it moves the first-place count
   from 0 of 7 seeds to 1 of 7, too few items to switch it on.
