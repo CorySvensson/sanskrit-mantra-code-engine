@@ -2,7 +2,7 @@
 
 Errors found after release are listed here, with what was changed. Reports are welcome (see the README for contact).
 
-## How the code tables were checked (v0.1.1, 2026-12-01)
+## How the code tables were checked (v0.1.1, 2026-11-30)
 
 Every row of every code table (1-100; the family keys 101-103 likewise before v0.2.0) was read against the source the table names: the verse or prose list, the
 commentary's own gloss ("X is Y-kāra"), or worship formulas that state each letter ("kaṃ ... namaḥ"). Each row is now
@@ -58,7 +58,7 @@ Found in a source-by-source check of the code tables against their e-texts (scri
   (Sanderson 2014: 89); Ahirbudhnya Saṃhitā after c. 1000, not 3rd-5th c. (Sanderson 2009: 70); Prāṇatoṣiṇī AD 1820,
   Tattvacintāmaṇi AD 1577, Devīrahasya late medieval Kashmir (Sanderson 2014: 81); Setubandha 18th c. (Bhāskararāya
   AD 1690-1785, Sanderson 2014: 72); Tantrābhidhāna lexicons: date unknown.
-- **Second pass (2026-12-01), every remaining table read row by row** (tables 2, 7-14, 73-91, 93-100; the earlier
+- **Second pass (2026-11-30), every remaining table read row by row** (tables 2, 7-14, 73-91, 93-100; the earlier
   tables re-read):
   - Lists in which one name had been dropped, so that every following name sat one letter early: table 87 (herbs of
     the Prapañcasāra; the e-text's prose list omits kakkola, 42 rows moved), table 94 (Kāma names; bhrama dropped,
@@ -82,12 +82,12 @@ Found in a source-by-source check of the code tables against their e-texts (scri
     unchanged (top-1 0.357, top-5 0.589); with them included top-1 0.661, top-5 0.768; set B (now 72 items) support 0.833, rank-1
     0.736 (was 73 items, 0.781, 0.699); holdout v2 letter channel top-1 0.710 (was 0.677); prose false-positive rate 0.035.
     Tables: 99 -> 94; entries 10,682 (v0.1.0) -> 10,353.
-- **Inline keys (the fifteen letter tables stated inside single texts), re-read 2026-12-01**: Kubjikāmata 21 (key
+- **Inline keys (the fifteen letter tables stated inside single texts), re-read 2026-11-30**: Kubjikāmata 21 (key
   576): the ga row listed the yoginīs of gha (21.27-28); corrected to those of ga (21.25-26). Kubjikāmata 25.226 (key
   572): pala, not palala. Kubjikāmata 17.94-109 (key 570): eight rows whose letter follows from the order rather than
   a stated pairing now have `verified` = 0. Saṅgītaratnākara 1.3.6 (key 1252): the pairing is stated; `verified` = 1.
   The other keys were confirmed row by row against their verses.
-- **Stated code words (codeword_cribs.csv), re-read 2026-12-01**: 71 of 73 confirmed in the commentary passages;
+- **Stated code words (codeword_cribs.csv), re-read 2026-11-30**: 71 of 73 confirmed in the commentary passages;
   bhūmi = va corrected to ba (the commentary writes va for ba: the seed is blūṃ, and it glosses bhūmi = ba elsewhere);
   vāta = o withheld (inferred from a decoded syllable, never stated). Gold set B therefore has 72 items.
 - **Numeric constants**: two descriptions were wrong. 25,920 is the traditional round figure for the precession cycle
