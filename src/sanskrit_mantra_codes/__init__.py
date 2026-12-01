@@ -12,6 +12,6 @@ Two layers:
 The toolkit implements methods and scanners. It makes no claim that any text carries a hidden message; a scanner
 hit is a place to read, checked against a shuffle null.
 """
-__version__ = "0.2.0"
+__version__ = "0.2.1"
 
 from .methods import REGISTRY  # noqa: E402,F401

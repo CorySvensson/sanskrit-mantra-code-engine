@@ -25,7 +25,7 @@ def _entries_by_tradition():
     return dict(out)
 
 # Family keys read the code words differently from the common key (register R001) and lower the pooled benchmarks
-# when mixed in (v0.2-dev, tests 156-157); they are left out of the common pool and used only when asked for.
+# when mixed in (README, "Limits and failed tests"); they are left out of the common pool and used only when asked for.
 FAMILY_KEYS = frozenset({"pancaratra", "vidyapitha_sakta"})
 
 @functools.lru_cache(None)

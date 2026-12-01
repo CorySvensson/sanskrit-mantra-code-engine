@@ -68,7 +68,11 @@ def compose(payload, tid=82, seed=0, max_nodes=200000):
     lng = lambda x: x.replace("i", "ī").replace("u", "ū")
     keyw = {lng(f) for t in inv for f in (t, nominative(t))}
     fill = [f for f in FILLERS if lng(f) not in keyw]
-    return compose_slots(cand, seed=seed, max_nodes=max_nodes, fillers=fill)
+    # the payload is guaranteed only if the keyed reader gets it back from the PRINTED verse: check, else try other seeds
+    for attempt in range(5):
+        res = compose_slots(cand, seed=seed + 1000 * attempt, max_nodes=max_nodes, fillers=fill)
+        if res and keyed_decode_unsandhi(res[0], tid=tid) == list(payload): return res
+    return None
 
 def compose_slots(cand, seed=0, max_nodes=200000, fillers=None, after=None):
     """generic composer: cand[i] = the allowed surface words for payload slot i (in order). after[i] = an optional
@@ -147,6 +151,9 @@ def pausa_variants(t):
     if t.endswith("ā"): out += [t[:-1] + "ai", t[:-1] + "āḥ"]   # vai eva -> vā eva (6.1.78 + 8.3.19)
     if t.endswith("a"): out.append(t + "ḥ")            # -aḥ before a vowel other than a drops the visarga (8.3.17-19)
     if t.endswith(("ī", "ū")): out += [t[:-1] + "i", t[:-1] + "u"]   # i/u + i/u fused long (6.1.101): left word keeps its short vowel
+    if t.endswith("ī"): out.append(t[:-1] + "iḥ")      # -iḥ before r: visarga dropped, vowel lengthened (8.3.14, 6.3.111)
+    if t.endswith("ū"): out.append(t[:-1] + "uḥ")
+    if t[-1:] in ("j", "c", "l", "n", "ḍ"): out.append(t[:-1] + "t")   # final t assimilated to the next sound (8.4.40, 8.4.60, 8.4.45, 8.4.41)
     return out
 
 def split_known(tok, vocab, depth=6):
@@ -167,7 +174,7 @@ def keyed_decode_unsandhi(lines, tid=82):
     for f in FILLERS: vocab[f] = {"·"}
     out = []
     import itertools
-    for tok in " ".join(lines).replace("'", "").split():
+    for tok in " ".join(lines).replace(" '", " a").replace("'", "").split():
         segs = list(itertools.islice(split_known(tok, vocab), 60))
         if not segs: continue
         # fewest pieces first; then the reading with the most particles (a particle is never a code-word in this key)

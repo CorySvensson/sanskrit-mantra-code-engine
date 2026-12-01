@@ -1,4 +1,4 @@
-"""'X-ānta' = the letter after X (Padoux 1978: 72 n. 3; Kavaleuskaya 2020: 69, 72).
+"""'X-ānta' = the letter after X (Kovalevskaya 2020: 69, 72).
 Cases from commentators' own glosses: Bhāskararāya on Vāmakeśvarīmata 1.82 (śāntānta = sa), the Jayadrathayāmala
 mālāmantra ṭīkā (varuṇa = va, its end śa), Kṣemarāja on Netra Tantra 6.34 (sānta = ha)."""
 from sanskrit_mantra_codes.engine import decoder as D

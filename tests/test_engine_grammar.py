@@ -32,8 +32,8 @@ def test_p4_sandhi_junctions(capsys):
 def test_p5_cover_verse():
     from sanskrit_mantra_codes.engine.bench import p5_cover
     r = p5_cover.main()
-    assert (r["composed"], r["scan"], r["keyed_exact"], r["blind_exact"]) == (18, 18, 18, 5)
-    assert round(r["blind_per_letter"], 2) == 0.38
+    assert (r["composed"], r["scan"], r["keyed_exact"], r["blind_exact"]) == (18, 18, 18, 9)   # v0.2.1 (v0.1.1-v0.2.0 misreported 18/18; actual 14)
+    assert round(r["blind_per_letter"], 2) == 0.58
 
 
 @needs_vidyut

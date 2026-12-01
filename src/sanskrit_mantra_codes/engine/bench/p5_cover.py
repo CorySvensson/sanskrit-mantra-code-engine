@@ -10,7 +10,7 @@ def blind(lines):
     for f, d in D.index().items(): vocab[f] = d
     for f in Gen.FILLERS: vocab[f] = None
     out = []
-    for tok in " ".join(lines).replace("'", "").split():
+    for tok in " ".join(lines).replace(" '", " a").replace("'", "").split():
         import itertools
         segs = list(itertools.islice(Gen.split_known(tok, vocab), 60))
         if not segs: continue

@@ -2,6 +2,25 @@
 
 Errors found after release are listed here, with what was changed. Reports are welcome (see the README for contact).
 
+## v0.2.1 (2026-11-30): a benchmark misreported since v0.1.1, and its causes
+
+- **The code-word composer's figure was wrong in 0.1.1 and 0.2.0.** The README said all 18 composed verses were read
+  back exactly with the key; after the table corrections of 0.1.1 it was 14 of 18. The test that checks this figure
+  needs vidyut's data and had been skipped in the runs made before release, so the change went unnoticed. All tests
+  are now run with Monier-Williams, vidyut and the Digital Corpus of Sanskrit installed before a release.
+- **Causes, all fixed:** (1) the reader did not undo three sandhi changes the composer produces: final t assimilated
+  to a following j, c, l, n or ḍ (8.4.40, 8.4.60, 8.4.45, 8.4.41), and -iḥ / -uḥ lengthened before r with the visarga
+  dropped (8.3.14, 6.3.111); (2) the reader dropped the avagraha instead of restoring the elided a (dāmo 'mṛto ->
+  amṛtaḥ); the unkeyed reader in the benchmark had the same fault; (3) four code words were entered with h for the
+  visarga, as the e-text writes them: dāmah, tapanādih, rudrakāntih (table 82, the Tantrābhidhāna index) and somavāh
+  (table 8). A Sanskrit word cannot end in h after a vowel, so these are ḥ; corrected.
+- **The composer now checks its own output:** a code-word verse is returned only if the keyed reader recovers the
+  hidden text from the printed verse; otherwise it tries again (up to five times) or returns nothing.
+- **New figures:** 18 composed, 18 scan, 18 read back exactly with the key; without the key, 0.58 of the letters and
+  9 of 18 verses exactly (0.1.1-0.2.0 reported 0.38 and 5). All other benchmark figures are unchanged.
+- **A citation removed:** the "X-ānta" note cited "Padoux 1978: 72 n. 3", which we had not read; it now cites only
+  Kovalevskaya 2020, pp. 69 and 72, checked against the article.
+
 ## How the code tables were checked (v0.1.1, 2026-11-30)
 
 Every row of every code table (1-100; the family keys 101-103 likewise before v0.2.0) was read against the source the table names: the verse or prose list, the

@@ -2,38 +2,49 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24704292.svg)](https://doi.org/10.5281/zenodo.24704292)
 
-Version 0.2.0 (2026-11-30): adds three family keys and an optional "X-ānta" decoder channel; benchmarks unchanged from 0.1.1. Version 0.1.1 corrected the code tables of 0.1.0, see [CORRECTIONS.md](CORRECTIONS.md), which also lists the tables not yet checked row by row. Python package: `sanskrit_mantra_codes` (`pip install .`).
+Tantric texts often do not write a mantra out. They describe it in code. A verse of the Tantrābhidhāna reads
+"standing on blood, sky-mouthed, adorned by Dhūmrabhairavī, joined with nāda and bindu" (kṣatajastho vyomavaktro
+dhūmrabhairavyalaṅkṛtaḥ nādabindusamāyuktaḥ): each phrase names one letter, and together they spell hrīṃ. The rules for reading these descriptions are called
+mantroddhāra ("extracting the mantra"), and the dictionaries that list the code words (the Tantrābhidhāna,
+Mātṛkārṇanighaṇṭu, Uddhārakośa and others) disagree with one another in places.
 
-A Python library of the letter codes and concealment methods described in Sanskrit mantra literature, with
-decoders benchmarked on stated-plaintext gold sets and a composer that writes metrical verse carrying a payload.
+This library collects those code-word dictionaries, each table tied to its text, verse or line, and the e-text it
+was read from; implements the methods of concealment the texts describe as working encode / decode functions; and
+measures how well a program can read coded descriptions, using passages whose answer the text or its editor prints.
 
-What is in it:
+**For Sanskritists who do not program:** the tables are plain CSV files in
+[`src/sanskrit_mantra_codes/data/`](src/sanskrit_mantra_codes/data/) (`cipher_entries.csv`: code word, letter,
+source; `traditions.csv`: which text each table comes from), and [CORRECTIONS.md](CORRECTIONS.md) records how every
+table was checked against its source and what was changed. Corrections and missing sources are very welcome.
 
-- **The codes.** 94 code tables (10,353 entries) that map code words to letters: the mantroddhāra code words of
-  the Tantrābhidhāna, Śāradātilaka, Śrīvidyārṇava, Devīrahasya, Mātṛkārṇanighaṇṭu, Uddhārakośa, Prāṇatoṣiṇī and
-  others; element and number tables; a reversed-alphabet table; herb and mineral codes; bīja compounds. Each table names its source
-  text, its e-text and that e-text's licence.
-- **Family keys (v0.2).** Three tables that read code words differently from the common key, kept out of the pooled
-  decoder and used only when asked for (`decoder.KEY_FAMILY = "pancaratra"` or `"vidyapitha_sakta"`): the letter names
-  of the Jayākhya Saṃhitā 6.32-57 and its copy in the Lakṣmītantra 25 (Pāñcarātra), and the ṭīkā on the 290-syllable
-  mālāmantra of the Jayadrathayāmala (312 entries in all). Each row was read against its verse before release.
-- **The methods.** All 37 registered methods as executable encode / decode pairs: mantroddhāra code words,
-  saṃpuṭa (enclosing a mantra between seed syllables), vidarbha and grathana (interleaving), viparīta (reversal),
-  vyatyasta (positional swap), rodhana (enclosure), utkīlana (un-sealing), yoga / pallava (prefix and suffix),
-  citrabandha figures, the knight's-walk grid, acrostics, kaṭapayādi, Āryabhaṭa and bhūtasaṃkhyā numerals,
-  phonetic equivalence classes, Pāṇinian pratyāhāra letter codes, and others. Every method is round-trip tested.
-- **Decoders.** A blind decoder that reads a coded bīja description (a phrase such as "the fire-letter on the
-  sky-mouth, with nāda and bindu") and proposes the seed syllable; a seed-sequence decoder that reads a coded
-  mantra description and lists its seeds in order; a structural decoder that tries each method unnamed. Each is
-  scored on frozen sets whose plaintext the text or its editor prints, against shuffled nulls.
-- **A composer.** Writes anuṣṭubh (śloka) verses that scan and are sandhi-correct as printed, carrying a payload
-  as code words, as an acrostic, as kaṭapayādi digits, as a bhūtasaṃkhyā number, or interleaved at keyed
-  positions; readers recover the payload from the printed verse.
-- **The method toolkit.** One module per method with a corpus scanner and its shuffle null, a multi-layer decode
-  pipeline, a word segmenter for unspaced e-texts, and the Śāradātilaka suitability check (see METHODS.md).
+Version 0.2.1 (2026-11-30). Python package `sanskrit_mantra_codes`. Changes are listed in
+[CORRECTIONS.md](CORRECTIONS.md).
 
-The library implements methods and measures them. It makes no claim that any particular text carries a hidden
-message; a scanner hit is a place to read, counted only against its null.
+## What is in it
+
+- **The code tables.** 94 code tables (10,353 entries) that map code words to letters: the mantroddhāra
+  dictionaries of the Tantrābhidhāna, Śāradātilaka, Śrīvidyārṇava, Devīrahasya, Mātṛkārṇanighaṇṭu, Uddhārakośa,
+  Prāṇatoṣiṇī and others; element and number tables; a reversed-alphabet table; herb and mineral codes; bīja
+  compounds.
+- **Family keys.** Three tables that read code words differently from the common key, kept apart and used only when
+  asked for: the letter names of the Jayākhya Saṃhitā 6.32-57 and its copy in Lakṣmītantra 25 (Pāñcarātra), and
+  the ṭīkā on the 290-syllable mālāmantra of the Jayadrathayāmala (312 entries in all).
+- **The methods.** All 37 methods as encode / decode pairs: mantroddhāra code words; saṃpuṭa (enclosing a mantra
+  between seed syllables); vidarbha and grathana (interleaving); viparīta (reversal); vyatyasta (swapping positions);
+  rodhana (enclosure); utkīlana (un-sealing); yoga and pallava (prefix and suffix); citrabandha figures; the
+  knight's-walk grid; acrostics; kaṭapayādi, Āryabhaṭa and bhūtasaṃkhyā numerals; phonetic equivalence classes;
+  Pāṇini's pratyāhāra letter codes; and others. Each method is tested by encoding and decoding random text.
+- **Readers.** A reader for a coded seed-syllable (bīja) description; a reader that lists the seeds of a coded
+  mantra description in order; and a reader that tries each concealment method in turn on a passage.
+- **A verse composer.** Writes anuṣṭubh (śloka) verses that scan and are joined by correct sandhi, with a hidden
+  text carried as code words, as an acrostic, as kaṭapayādi digits, as a bhūtasaṃkhyā number, or at agreed
+  positions. The hidden text is read back from the printed verse.
+- **Corpus scanners.** One module per method that searches e-texts for its pattern and compares the count with
+  shuffled text (see METHODS.md).
+
+The library implements the methods and measures them. It makes no claim that any particular text carries a hidden
+message; a scanner hit is a place to read, counted only against shuffled text.
+
 
 ## Install
 
@@ -85,63 +96,71 @@ Command-line benchmarks: `python -m sanskrit_mantra_codes.engine.bench.<name>` w
 `p3_decoder`, `holdout_v2`, `seq_holdouts`, `p4_meter`, `p4_sandhi`, `p4_boundary`, `p5_cover`, `p5_acrostic`,
 `p5_katapayadi`, `p5_number`, `p5_interleave`.
 
-## Benchmarks
+## How well it works
 
-Every number below is reproduced by the named test (in `tests/`). "Own excluded" means the source book's own
-tables (and any table copied from the same book) are removed before its items are decoded.
+Each figure is reproduced by the test named in the last column (in `tests/`). The test sets are passages whose
+answer is printed by the text itself or by its editor, frozen before the readers were tuned unless stated. "Own
+tables removed" means the tables taken from the same book (and any copy of them) are left out before its passages
+are read, so the reader cannot simply look the answer up.
 
-| benchmark | result | null / control | test |
+| what is measured | result | comparison | test |
 |---|---|---|---|
-| P1 method round-trip: 300 random plaintexts per method, top-3 encodings, plaintext must be in the decoded readings | 37 / 37 methods; stated exemplars 25 / 26 | exactness test | `test_engine_methods.py::test_roundtrip`, `::test_exemplars` |
-| method chains: one substitution method followed by up to 3 structural methods, decoded right to left | 500 / 500 | exactness test | `test_engine_methods.py::test_chains` |
-| P3 blind bīja decoder, gold set A (56 stated derivations, own excluded) | top-1 0.357, top-5 0.589 (v0.1.0: 0.393, 0.607, before the table corrections) | prose false-positive rate 0.035 at the prose-calibrated threshold (v0.1.0: 0.035) | `test_engine_decoder.py::test_p3_set_a` |
-| P3, same items, own tables included | top-1 0.661, top-5 0.768 (v0.1.0: 0.821) | | `::test_p3_set_a` |
-| P3 set B: 72 code words whose letter the text states (own source excluded) | support 0.833, rank-1 0.736 (v0.1.0, 73 items: 0.781, 0.699) | | `::test_p3_set_b` |
-| P3 set C: 7 structural cases with printed plaintext, method unnamed | 7 / 7 | structural false-positive rate 0.05 on prose | `::test_p3_set_c` (needs MW) |
-| letter channel, holdout v2 (31 Prāṇatoṣiṇī letter-name blocks, frozen before tuning) | top-1 0.710, top-5 1.000 (v0.1.0: 0.677) | names shuffled across blocks: top-1 0.026, top-5 0.084 | `::test_holdout_v2_letter_channel` |
-| seed-sequence decoder, Merutantra editor's brackets, final split (52 never-inspected items, 189 coded seeds) | recall 0.302, precision 0.613 | | `::test_seed_sequence_holdouts` |
-| seed-sequence decoder, Phetkāriṇī editor's parentheses (a second book, 23 items, 140 coded seeds) | recall 0.286, precision 0.635 (v0.1.0: 0.656) | | `::test_seed_sequence_holdouts` |
-| P4 metre: śloka rule + vidyut weights on the first 600 Viṣṇu Purāṇa verses (573 śloka-shaped) | 571 recognised (0.997) | weights shuffled within each verse: 0.002 | `test_engine_grammar.py::test_p4_meter` |
-| P4 sandhi, exact sentences: 1,000 epic sentences re-joined from DCS's separated words | 0.752 | plain concatenation 0.037 | `::test_p4_sandhi_sentences` (needs DCS) |
-| P4 sandhi, junctions: 11,266 junctions of 2,000 epic sentences | 0.994 (changed junctions 0.993, n = 5,200) | no sandhi 0.538 | `::test_p4_sandhi_junctions` (needs DCS) |
-| P5 code-word cover verse: 20 random 3-6 letter payloads | 18 composed, 18 scan, 18 read exactly with the key | blind (no key) per-letter 0.38, exact 5 | `::test_p5_cover_verse` |
-| P5 acrostic: 30 four-syllable payloads | 30 composed, 30 scan, 30 read back from print | 33 of 48 letters can open a word in the vocabulary | `::test_p5_acrostic` |
-| P5 kaṭapayādi number: 30 numbers of 3-10 digits | 28 composed, 28 scan, 28 read exactly from print | read from the unjoined words: 25 (sandhi moved 12 of 179 digits) | `::test_p5_katapayadi` |
-| P5 bhūtasaṃkhyā number: 30 numbers 10-9999 | 28 composed, 28 scan, 27 read exactly by the keyed reader | number-word runs in 0.005 of 600 real verses; keyed reader fires on 0.000 | `::test_p5_number` (slow, `SMC_SLOW=1`) |
-| P5 interleave at keyed positions: 30 payloads of 4-5 syllables | 15 composed, 15 scan, 15 read exactly | | `::test_p5_interleave` (slow, `SMC_SLOW=1`) |
+| Every method, encoding then decoding 300 random texts | 37 of 37 methods recover the text; 25 of 26 worked examples stated in the texts | | `test_engine_methods.py::test_roundtrip`, `::test_exemplars` |
+| Chains: one code-word method followed by up to three structural methods, undone in reverse order | 500 of 500 | | `test_engine_methods.py::test_chains` |
+| Seed-syllable reader: 56 coded seed descriptions with the answer printed, own tables removed | right answer first 0.357, in the top five 0.589 | fires on ordinary prose 0.035 of the time | `test_engine_decoder.py::test_p3_set_a` |
+| The same 56, own tables included | first 0.661, top five 0.768 | | `::test_p3_set_a` |
+| 72 single code words whose letter the text states, own source removed | some table supports the stated letter 0.833; it ranks first 0.736 | | `::test_p3_set_b` |
+| 7 passages concealed by a structural method that the text does not name | 7 of 7 found | fires on prose 0.05 of the time | `::test_p3_set_c` (needs Monier-Williams) |
+| Letter-name blocks of the Prāṇatoṣiṇī (31, set aside before tuning) | first 0.710, top five 1.000 | names shuffled between blocks: 0.026, 0.084 | `::test_holdout_v2_letter_channel` |
+| Seed lists in the Merutantra editor's brackets (52 never-inspected items, 189 coded seeds) | recall 0.302, precision 0.613 | | `::test_seed_sequence_holdouts` |
+| Seed lists in the Phetkāriṇī editor's parentheses (a second book: 23 items, 140 coded seeds) | recall 0.286, precision 0.635 | | `::test_seed_sequence_holdouts` |
+| Metre: the śloka rule on the first 600 verses of the Viṣṇu Purāṇa (573 of śloka shape) | 571 recognised (0.997) | syllable weights shuffled within each verse: 0.002 | `test_engine_grammar.py::test_p4_meter` |
+| Sandhi, whole sentences: 1,000 epic sentences re-joined from the separated words of the Digital Corpus of Sanskrit | 0.752 exact | words simply run together: 0.037 | `::test_p4_sandhi_sentences` (needs DCS) |
+| Sandhi, single junctions: 11,266 word junctions in 2,000 epic sentences | 0.994 (junctions where the sound changes: 0.993, n = 5,200) | no sandhi applied: 0.538 | `::test_p4_sandhi_junctions` (needs DCS) |
+| Composer, code words: 20 random hidden texts of 3-6 letters | 18 composed, 18 scan, 18 read back exactly with the key | without the key: 0.58 of the letters, 9 of 18 verses exactly | `::test_p5_cover_verse` |
+| Composer, acrostic: 30 four-syllable hidden texts | 30 composed, 30 scan, 30 read back from the printed verse | 33 of 48 letters can begin a word in the vocabulary | `::test_p5_acrostic` |
+| Composer, kaṭapayādi number: 30 numbers of 3-10 digits | 28 composed, 28 scan, 28 read back exactly | read from the unjoined words: 25 (sandhi moved 12 of 179 digits) | `::test_p5_katapayadi` |
+| Composer, bhūtasaṃkhyā number: 30 numbers from 10 to 9999 | 28 composed, 28 scan, 27 read back exactly with the key | runs of number words occur in 0.005 of 600 real verses; the keyed reader fires on none | `::test_p5_number` (slow: `SMC_SLOW=1`) |
+| Composer, syllables at agreed positions: 30 hidden texts of 4-5 syllables | 15 composed, 15 scan, 15 read back exactly | | `::test_p5_interleave` (slow: `SMC_SLOW=1`) |
 
-## Honest failures and nulls
+Tests that need Monier-Williams, vidyut or the Digital Corpus of Sanskrit are skipped when those are not installed
+(see Install). The figures above were checked with all three installed.
 
-- **The P3 gate was fixed before tuning and is failed.** It asked for set A top-5 >= 0.70 and top-1 >= 0.50
-  with own tables excluded; the decoder reaches top-5 0.589 and top-1 0.357 (0.607 and 0.393 in v0.1.0, before the table corrections in CORRECTIONS.md). The first run scored 0.46 and 0.28; part of the
-  gain came from correcting mislabelled gold items (an errata file, applied without editing the frozen set) and
-  part from decoder changes made after seeing the misses. Both are disclosed in the gold files. The test
+## Limits and failed tests
+
+- **The seed-syllable reader failed the target set before tuning.** The target was top five 0.70 and first 0.50
+  with own tables removed; it reaches 0.589 and 0.357 (0.607 and 0.393 before the table corrections of 0.1.1). The
+  first run scored 0.46 and 0.28. Part of the gain came from correcting mislabelled test items (listed in an errata
+  file; the frozen set itself is unchanged) and part from changes made after seeing the misses. The test
   `test_p3_gate_fails_as_preregistered` keeps this visible.
-- **Shuffled code-word phrases are not a fair null for the bīja channel** (false-positive rate 0.492): any
-  arrangement of code words is itself a valid encoding of some letter string, so a "salad" decodes. Prose is the
-  fair null (0.035; v0.1.0: 0.035). The pre-registered shuffled-phrase criterion is reported as failed, not redefined.
-- **Seed-sequence decoder: the dev split overfit.** Dev recall 0.434 against final 0.302. Most remaining misses
-  are not recoverable from the verse alone (the mantra continues in the next verse; Vedic mantras named by their
-  opening words).
-- **Negative results kept in the code, off by default:** composing a seed from per-unit letters lowered set A
-  (top-1 / top-5 0.32 / 0.48 and 0.21 / 0.45 at two weights, against 0.39 / 0.61); an MW synonym bridge moved top-5 by +0.02 and top-1 by -0.02
-  (noise); inline-key code books gave no gain.
-- **A blind reader cannot recover a composed cover verse.** With the key the payload reads exactly; without it
-  the pooled decoder gets 0.38 of the letters. The code is many-to-many, so this is a property of the method.
-- **P5 interleave fails half the time by metre.** Most failures put a long-vowel payload syllable on a slot the
-  śloka rule fixes as light; a keyed interleave constrains which keys can carry which syllables.
-- **One exemplar fails:** the Mātṛkātantra reading of śiva as the letter śa is held only in that text's own key;
-  every code table here reads śiva as ha, u or a.
-- **Rank-1 for set-valued methods depends on Python's hash seed.** Methods whose decode returns an unordered
-  equivalence class (phonetic equivalence, varga-element) have a rank-1 rate that varies between processes;
-  support, the P1 criterion, does not.
-- **17 of the 37 methods have no stated-plaintext exemplar yet** (P1 prints the list).
-- **Family keys are not yet shown to help their own texts.** Pooling them into the common key lowered P3 (set A top-5
-  0.607 to 0.589, set B rank-1 0.699 to 0.685, measured before the 0.1.1 corrections), so they ship separately; a holdout
-  of Pāñcarātra recipes decoded with the Pāñcarātra key alone is still to be run.
-- **The "X-ānta" channel is off by default** (`decoder.ANTA = True` to use it). It reads "X-ānta" as the letter after X
-  (Padoux 1978: 72 n. 3; Kavaleuskaya 2020: 69, 72). On the Jayadrathayāmala ṭīkā holdout it moves rank-1 from 0 of 7
-  to 1 of 7 seeds and leaves P3 unchanged: too few items to switch it on.
+- **Shuffled code words are not a fair comparison for the seed reader** (it fires on 0.492 of them): any string of
+  code words is itself a valid code for some letters. Ordinary prose is the fair comparison (0.035). The planned
+  shuffled-phrase criterion is reported as failed, not redefined.
+- **The seed-list reader was over-fitted to its development set:** recall 0.434 there, 0.302 on the final set. Most
+  remaining misses cannot be recovered from the verse alone (the mantra continues in the next verse, or a Vedic
+  mantra is named by its opening words).
+- **Ideas that did not help are kept in the code, switched off:** building a seed from letter-by-letter readings
+  lowered the scores; a synonym bridge through Monier-Williams moved the top-five rate by +0.02 and the first-place
+  rate by -0.02 (noise); the tables found inside single texts added nothing.
+- **Without the key, a code-word verse is only partly recoverable:** with the key the hidden text reads back exactly; without it, the pooled reader recovers
+  0.58 of the letters and 9 of 18 verses exactly. The codes are many-to-many, so
+  this is a property of the method, not only of this reader.
+- **Syllables at agreed positions fail half the time because of the metre:** most failures put a long syllable of
+  the hidden text where the śloka needs a light one. Choosing the positions with the metre in mind would help.
+- **One worked example fails:** the Mātṛkātantra reads śiva as the letter śa, but only in that text's own key;
+  every table here reads śiva as ha, u or a.
+- **First-place rates for methods that return an unordered set** (phonetic equivalence, element classes) vary
+  between runs, because Python orders sets differently from run to run; whether the right answer is in the set does
+  not vary.
+- **17 of the 37 methods have no worked example stated in a text yet** (the method test prints the list).
+- **The three Ahirbudhnya Saṃhitā lists (Pāñcarātra) are still in the common pool**, although they belong to the same
+  family as the Pāñcarātra family key; whether to move them is still to be measured.
+- **Family keys are not yet shown to help their own texts.** Mixed into the common pool they lowered the scores (top
+  five 0.607 to 0.589 and code-word first place 0.699 to 0.685, measured before the 0.1.1 corrections), so they are
+  kept apart; a test on Pāñcarātra passages read with the Pāñcarātra key alone is still to be run.
+- **The "X-ānta" reading is off by default** (`decoder.ANTA = True` to use it). It reads "X-ānta" as the letter after
+  X (Kovalevskaya 2020: 69, 72). On the Jayadrathayāmala ṭīkā it moves the first-place count
+  from 0 of 7 seeds to 1 of 7, too few items to switch it on.
 
 ## Data
 
@@ -172,6 +191,8 @@ licence (Apache-2.0) does not cover them.
   e-texts reproduce. The Kubjikāmata keys are read from GRETIL's e-text; the Saṅgītaratnākara key from Wikisource.
 - Scholarship on mantroddhāra: A. Padoux, *Tantric Mantras* (Routledge 2011), pp. 13-14, on the conventional letter
   names and the teacher's role in reading them; Padoux, *Tāntrikābhidhānakośa* I (2000), s.v. uddhāra.
+- A. Kovalevskaya (Kavaleuskaya), "Extraction of Mantras", *Etnografia* 2020 no. 4 (10), pp. 59-79: the code-word and
+  letter-grid methods, and "X-anta" for the letter after X (pp. 69, 72).
 - Related Sanskrit computing work: SanskritShala (IIT Kharagpur), Samsaadhanii (University of Hyderabad),
   sanskrit_parser, and the survey by A. Pradeep and R. Mamidi, "Sandarśana", *ACM Computing Surveys* 57(10) (2025).
   As far as we found, none of these covers mantroddhāra code words, letter grids or verse payloads.
@@ -186,7 +207,7 @@ licence (Apache-2.0) does not cover them.
 ## Author
 
 Cory Svensson. ORCID [0009-0007-1628-6065](https://orcid.org/0009-0007-1628-6065).
-Contact: C.J.Svensson@proton.me. Citation: see CITATION.cff; DOI for all versions [10.5281/zenodo.24704292](https://doi.org/10.5281/zenodo.24704292) (v0.2.0: 10.5281/zenodo.24704293).
+Contact: C.J.Svensson@proton.me. Citation: see CITATION.cff; DOI (all versions): [10.5281/zenodo.24704292](https://doi.org/10.5281/zenodo.24704292).
 
 ## Licence
 
