@@ -116,8 +116,8 @@ Found in a source-by-source check of the code tables against their e-texts (scri
   into which the Śatapatha Brāhmaṇa (10.4.2.20, 23) rearranges the Ṛgveda, not the Ṛgveda's verse count.
 - **Documentation**: LICENSES.md said every code-table row carries its e-text line; most rows do not, and table 99's
   numbers are verse numbers. Now described exactly.
-- **Effect on the benchmarks after the first pass** (superseded by the figures after the second pass, above, which are
-  the ones in the README): with the corrected tables the decoder scores a little lower on gold set A: top-1
+- **Effect on the benchmarks after the first pass** (where the second-pass figures above differ, they supersede these;
+  the README gives the figures the tests assert): with the corrected tables the decoder scores a little lower on gold set A: top-1
   0.357 and top-5 0.589 with the item's own tables excluded (v0.1.0: 0.393, 0.607), top-5 0.786 with them included
   (0.821). No single correction accounts for the drop (removing any one corrected table moves set A by at most two of
   its 56 items); the v0.1.0 figures were measured on tables that contained the errors listed here. Other figures:

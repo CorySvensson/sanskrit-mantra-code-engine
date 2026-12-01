@@ -5,9 +5,9 @@ Definition: Tantrarāja-tantra 3.55-57 (the verse describes its own method; Wood
 1<->8, 2<->4, 3<->6, 5<->7, which is its own inverse.
 
 Ported unchanged:
-  * PERM8 and `unscramble` from an earlier scanner script;
+  * PERM8 and `unscramble` from an earlier scanner;
   * BAD_ONSET, `bad_onsets`, `mw_cov`, `score`, `evaluate` (the PRONG B fingerprint) from
-    an earlier scanner script.
+    an earlier scanner.
 Changed: `scan` works on text you pass in, splits on danda / newline as the project does for
 passages, and takes an optional lexicon. Without a lexicon only the onset test is used.
 A string that improves under the swap is a candidate; the project found most flagged sites

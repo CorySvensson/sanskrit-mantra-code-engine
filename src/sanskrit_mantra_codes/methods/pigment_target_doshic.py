@@ -1,4 +1,5 @@
-"""Pigment-target doṣic cipher (registry key: pigment_target_doshic). Tier 3 candidate.
+"""Pigment-target doṣic cipher (registry key: pigment_target_doshic). A stated
+correspondence, tested where texts describe it; no covert instance is claimed.
 
 Definition (registry, Yantracintāmaṇi A1.9, A1.22, A1.16): the animal whose blood is used as
 ink names the defect targeted: donkey blood (khara-rakta) -> stupidity / delusion (mohana),

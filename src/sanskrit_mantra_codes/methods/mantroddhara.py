@@ -5,10 +5,10 @@ cosmological term). The tradition's key lexicons include the Tantrābhidhāna (A
 and the Agni Purāṇa ch. 316 (registry source_refs).
 
 The method is a codebook: without the codebook the text is unreadable by construction, so
-no key-free decoder exists. This module wraps the ported decode pipeline (`Codebook`,
-an earlier scanner script): `decode` returns the consensus letter stream; `encode` writes one
-code-word per letter from a codebook you give. No codebook data ships here.
-`scan` is the key-free presence screen (scanners/presence.py, port of an earlier scanner script),
+no key-free decoder exists. This module wraps the decode pipeline (`Codebook`): `decode` returns the consensus letter stream; `encode` writes one
+code-word per letter from a codebook you give. The code tables ship in data/cipher_entries.csv
+(`sanskrit_mantra_codes.db.load_codebook(db.default_db())`).
+`scan` is the key-free presence screen (scanners/presence.py),
 which flags a text that uses cipher metalanguage far more than ordinary Sanskrit. It is a
 screen, not a decoder; its recall on the project's labelled positives was 46.3 % (19 / 41).
 """

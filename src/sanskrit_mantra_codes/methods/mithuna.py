@@ -1,10 +1,10 @@
 """Mithuna, the deity-pair cipher (registry key: mithuna).
 
 Definition (registry, Śrīvidyā lineage): a divine couple (a god and goddess named together)
-stands for one letter; the pair, not either name, is the unit. The registry knows 3 couples.
+stands for one letter; the pair, not either name, is the unit.
 
-Table status. The project database's 3-row `mithuna` table maps single deity names
-(rudra, viṣṇu, īśvara), not couples, so it does not match the definition. But the corpus does
+Table status. The shipped `mithuna` table (table 10 of data/cipher_entries.csv, 5 rows) maps single deity
+names (viṣṇu, rudra, brahmā, pṛthivī, rudrāṇī), not couples, so it does not match the definition. But the corpus does
 hold couple -> letter tables in plain sight: the mātṛkā nyāsa series in which each letter is
 installed with a god-goddess pair in the dual dative, "<letter>ṃ <god><goddess>(ā|ī|ū)bhyāṃ namaḥ"
 (the śrīkaṇṭhādi Rudra-Śakti series, the keśavādi Viṣṇu-Śakti series, the 51 Kāma-Rati

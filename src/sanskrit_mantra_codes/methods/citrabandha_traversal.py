@@ -7,8 +7,8 @@ read along a path. Ardhabhrama ("half rotation"), 342.36-40: in the 4 x 8 layout
 
 Ported unchanged:
   * `verses`, `citra_sig` (gomūtrikā and sarvatobhadra signatures) from
-    an earlier scanner script (M4);
-  * `ardha` from an earlier scanner script.
+    an earlier scanner;
+  * `ardha` from an earlier scanner.
 Signatures are machine-checkable constraints only. Figures that need a printed diagram
 (wheel, lotus, the weapon figures) are not covered. No encode is defined (composing such a
 verse is a poet's task); `decode` returns the grid rows of a 32-syllable verse.

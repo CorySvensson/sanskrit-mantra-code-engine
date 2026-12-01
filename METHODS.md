@@ -38,7 +38,7 @@ be reproduced from it.
   orientation, colour or substance) so that they can be encoded and decoded.
 - Many scanners report attestation (the text names the method), not covert instances. That is stated per row.
 - The code tables the scanners use ship in `data/cipher_entries.csv` and `data/mantra_codes.sqlite` (licences in
-  `data/LICENSES.md`); pass a table to a scanner, for example from `sanskrit_mantra_codes.db.load_codebook(db.default_db())`.
+  `data/LICENSES.md`); pass one table to a scanner as a dict, for example `sanskrit_mantra_codes.db.load_codebook(db.default_db()).trad_tables["varnaushadhi"]` (tables are keyed by the `key` column of `traditions.csv`).
 
 ## Table
 
@@ -64,10 +64,10 @@ be reproduced from it.
 | `adhomukha_orientation` | no (physical placement) | yes (new) | orientation word near a yantra / writing / burial word (shift null); hostile-act association (shift null) | Yantracintāmaṇi (face-down placement); Śāradātilaka commentary (rule stated) | Attestation and rule test only. |
 | `color_element_constraint` | no (physical pigment) | yes (new) | colour word near a pigment word; nearest act word; concordance with the registry mapping vs label null | Yantracintāmaṇi (pigment lists) | Mapping holds for 4 of 5 pairs; red -> māraṇa is below chance (research corpus). |
 | `pigment_target_doshic` | no (physical ink) | yes (new) | animal or self blood compounds (and genitive forms) with the nearest target word; concordance vs label null; shift null | Yantracintāmaṇi (animal-substrate pigments) | The stated correspondence is tested where texts describe it; no covert instance is claimed. |
-| `bhutalipi` | no in the toolkit (attestation only); yes in the engine | yes (attestation census) | lines naming bhūtalipi | Siddhasārasvata via the Śrīvidyārṇava; Prāṇatoṣiṇī | The engine permutes the letters within groups of the alphabet; its variant B reproduces the Prāṇatoṣiṇī's order for the consonant groups (kha ka gha ga ṅa ..., Muktabodha M00070 L9666-9671). Variant A and the handling of the vowel groups are not yet tied to a source. |
+| `bhutalipi` | no in the toolkit (attestation only); yes in the engine | yes (attestation census) | lines naming bhūtalipi | Siddhasārasvata via the Śrīvidyārṇava; Prāṇatoṣiṇī | The engine reads 42 letters in nine groups (5, 4, 5, the five stop groups, 3) in the order "last, first, second, penultimate, third" (variant A), as the Śrīvidyārṇava states (3.3-3.6, Muktabodha M00217 L5003-5013). Variant B (2, 1, 4, 3, 5) matches the Prāṇatoṣiṇī's order for the five stop groups only (kha ka gha ga ṅa ..., M00070 L9666-9671); its other groups differ. |
 | `varada_semantic` | partial (`decode(bija, table)` phoneme split with a caller table) | yes (new) | phoneme name + definitional word; 3+ glosses = table; shift null | Varadā-tantra Mantrārthābhidhāna (Tantrābhidhāna, Avalon) | Cannot separate meaning tables from code-name lexicons. |
 | `varga_element_constraint` | partial (`decode(word, element_words)` gives the allowed letters) | yes (new) | codebook concordance test of the registry groups (label null); plural element-letter compound attestation | Sva-tantra / Rudrayāmala varṇa-saṃjñā (Tantrābhidhāna) | Registry groups not supported by the code tables (21% concordant; research corpus). |
-| `acrostic_extraction` | yes | yes | verse-initial stream vs targets and lexicon, verse-order shuffle null, z >= 4 | Vīrāgama vv. 95-97 (registry) | Positive needs z >= 4 and a human reading. Devanagari input is not transliterated here. |
+| `acrostic_extraction` | yes | yes | verse-initial stream vs targets and lexicon, verse-order shuffle null, z >= 4 | Vīrāgama vv. 95-97 | Positive needs z >= 4 and a human reading. Devanagari input is not transliterated here. |
 | `vyatyasta_krama` | yes (involution 1-8, 2-4, 3-6, 5-7) | yes | impossible-onset segments that improve under the swap (lexicon optional) | Tantrarāja-tantra 3.55-57; Avalon (J. Woodroffe) edition, 1919, key | Most flagged sites in the research corpus were discussions of the method. |
 | `grathana_interleave` | yes | yes | fixed syllable in every 2nd slot, >= 5 periods | Śāradātilaka vv. 136-137; Tantrarāja v. 72; Kubjikāmata 4.32 | |
 | `vidarbha_interleave` | yes | yes | fixed pair in every 3rd slot, >= 5 periods | Śāradātilaka v. 138; Tantrarāja v. 72; Kubjikāmata 4.33; Agni Purāṇa 342.32 | |
@@ -91,6 +91,6 @@ the claim (circular shift, label permutation, key permutation, or syllables shuf
 stated sensitivity limit (`tests/test_d2_scanners.py`). Each was also run over a research corpus; those results are not
 part of this package. Three of them are physical methods (face-down placement, colour, pigment): their scanners test
 the stated correspondence where texts describe it, since a physical choice leaves no covert trace in a text. The
-element-word list that `varga_element_constraint` needs is not shipped; the other tables are (see Summary).
+element-word list that `varga_element_constraint` needs and the couple tables for `mithuna` are not shipped; the other tables are (see Summary).
 Shared code: `scanners/sites.py` (character-level matching, so unspaced e-texts are covered) and `methods/_positional.py`,
 `_cooc.py`, `_table.py`, `_yojana.py`.

@@ -4,7 +4,7 @@ Definition: the mantra's letters are written in reverse order (Devīrahasya / Ud
 citing the Vāmakeśvara-, Uḍḍāmara- and Rudrayāmala-tantras; registry source_refs).
 
 Ported from an earlier scanner (whole-sequence reversal of the letter tokens) and the
-attestation pattern of an earlier scanner script (`scan`).
+attestation pattern of an earlier scanner (`scan`).
 Reversal is an involution: encode and decode are the same function.
 `scan` finds lines that NAME the operation in a letter or mantra context. It does not find
 covert reversed strings; the method names are also ordinary words ("opposite").

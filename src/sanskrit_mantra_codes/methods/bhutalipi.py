@@ -3,11 +3,10 @@
 Definition (registry): Siddhasārasvata tantra via the Śrīvidyārṇava; the letters are read
 from nine groups in a fixed positional order (last, first, second, penultimate, third).
 
-Not ported as a decoder. The project's decode.py declines to script it without the exact
-source table ("implementing them from memory would silently corrupt the exhaustive sweep"),
-and the group table is in a source whose e-text may not be republished. What is shipped is
-the attestation census (an earlier census script): lines that name
-bhūtalipi. Status in METHODS.md: scanner = attestation only; decoder = gap.
+This toolkit module holds only the attestation census (lines that name bhūtalipi). The encode / decode
+pair is in the engine (`sanskrit_mantra_codes.engine.methods`, class Bhutalipi), which follows the
+Śrīvidyārṇava 3.3-3.6 (Muktabodha M00217 L5003-5013): 42 letters in nine groups (5, 4, 5, the five stop
+groups, 3) and the order "last, first, second, penultimate, third" (variant A).
 """
 from ..scanners.attestation import census_scan
 

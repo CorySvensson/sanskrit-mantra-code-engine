@@ -10,7 +10,7 @@ id,key,name
 9,samputa,Saṃpuṭa (bīja-envelope encasing)
 10,viparita,Viparīta (reversed-order transposition)
 11,katapayadi,Kaṭapayādi
-12,ordinal_position,Ordinal-Position (man_full)
+12,ordinal_position,Ordinal-Position (Mātṛkārṇanighaṇṭu)
 13,varga_reversal,Varga-Reversal (intra-class pairwise)
 14,positional_grid,Positional-Grid / Coordinate (mātṛkā 5×10)
 18,asva_krama_traversal,Aśva-krama / Knight-walk Hamiltonian Traversal (sub-method of positional_grid)

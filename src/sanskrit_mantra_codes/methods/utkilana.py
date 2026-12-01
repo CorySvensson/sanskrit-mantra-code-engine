@@ -6,7 +6,7 @@ The per-mantra operation table is data and is not shipped. `encode` applies a gi
 prefix/suffix (toolkit, trivial); `decode` removes them again.
 
 `scan` is the ported attestation census (utkīl / niṣkīl are specific terms, no context
-requirement). Source: an earlier scanner script.
+requirement). Source: an earlier scanner.
 """
 from ..scanners.attestation import census_scan
 

@@ -1,11 +1,11 @@
 """Ordinal position (registry key: ordinal_position).
 
 Definition: an ordinal number word stands for the letter at that place in the 50-letter
-varṇamālā ("tṛtīya" = the 3rd letter = i). Attested in the Mātṛkārṇanighaṇṭu table (man_full tradition):
-23 of 25 ordinals exact.
+varṇamālā ("tṛtīya" = the 3rd letter = i). Attested in the Mātṛkārṇanighaṇṭu table (table 92): 23 of 25 ordinals exact
+(research corpus count).
 
 Two parts:
-  * `decode(words)` is the decode-pipeline layer Ported from an earlier scanner
+  * `decode(words)` is the decode-pipeline layer, from an earlier scanner
     (word index i -> ATBASH_ALPHABET[i mod 50]). It depends only on the word count and is kept
     for parity with the pipeline.
   * `scan(text)` is the corpus scanner for the method as the registry defines it:
