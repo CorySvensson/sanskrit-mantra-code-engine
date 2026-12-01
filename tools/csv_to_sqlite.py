@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build data/mantra_codes.sqlite from the CSV files (the CSV files are the source of truth). Each CSV becomes one
-table named after the file (nulls/prose_units.csv -> nulls_prose_units). A column is INTEGER or REAL when every
-non-empty value in it parses as one; otherwise TEXT (so a letter column never turns into numbers).
+table named after the file (nulls/prose_units.csv -> nulls_prose_units). A column is INTEGER when every non-empty value
+parses as an integer, REAL when every value reads back exactly as written (so 10.120 stays text), otherwise TEXT.
 
   python tools/csv_to_sqlite.py [--out PATH]
 """
@@ -17,7 +17,8 @@ def column_types(rows, ncol):
     out = []
     for j in range(ncol):
         vals = [r[j] for r in rows if j < len(r) and r[j] != ""]
-        out.append(int if vals and all(_is(int, v) for v in vals) else float if vals and all(_is(float, v) for v in vals) else str)
+        exact = lambda v: _is(float, v) and repr(float(v)) == v   # 10.120 is a verse number, not 10.12: keep it as text
+        out.append(int if vals and all(_is(int, v) for v in vals) else float if vals and all(exact(v) for v in vals) else str)
     return out
 
 def build(out):

@@ -14,7 +14,7 @@ Scanner, two parts:
   1. `concordance(entries, element_words)`: over a cipher table's (code-word, letter) entries,
      how many element-class code-words map to a letter inside the registry group for their
      element? Null: letters permuted among the same entries (label null). This is the direct
-     test of the constraint on the project's codebooks. Entries whose value is not one of the 50
+     test of the constraint on the code tables (data/cipher_entries.csv). Entries whose value is not one of the 50
      mātṛkā letters (placeholders such as "agni-1", bīja values) are dropped.
   2. `scan(text)`: attestation of the apparatus: an element name compounded with a letter noun
      (vāyuvarṇa, vahnyarṇa, bhūmivarṇa, jalavarṇa, ākāśavarṇa, vyomavarṇa ...) or the word

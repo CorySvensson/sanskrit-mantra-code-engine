@@ -67,3 +67,15 @@ def test_bundled_sqlite_matches_csv():
             rows = sum(1 for _ in csv.reader(fh)) - 1
         assert con.execute(f'SELECT COUNT(*) FROM "{table}"').fetchone()[0] == rows, table
     con.close()
+
+
+def test_sqlite_keeps_every_value_as_written(tmp_path):
+    """A value read back from the sqlite copy must print exactly as in the CSV (verse 10.120 must not become 10.12)."""
+    out = tmp_path / "m.sqlite"; csv_to_sqlite.build(str(out)); con = sqlite3.connect(out)
+    for f in CSV:
+        table = os.path.relpath(f, data.data_dir())[:-4].replace(os.sep, "_").replace("-", "_")
+        rows = list(__import__("csv").reader(open(f, encoding="utf-8", newline="")))[1:]
+        got = con.execute(f'SELECT * FROM "{table}"').fetchall()
+        for a, b in zip(rows, got):
+            for x, y in zip(a, b):
+                assert (x == "" and y is None) or str(y) == x, (table, x, y)

@@ -10,7 +10,7 @@ code-word per letter from a codebook you give. The code tables ship in data/ciph
 (`sanskrit_mantra_codes.db.load_codebook(db.default_db())`).
 `scan` is the key-free presence screen (scanners/presence.py),
 which flags a text that uses cipher metalanguage far more than ordinary Sanskrit. It is a
-screen, not a decoder; its recall on the project's labelled positives was 46.3 % (19 / 41).
+screen, not a decoder; its recall on labelled positives in a research corpus was 46.3 % (19 / 41).
 """
 from ..decode import Codebook, smart_tokenize
 from ..scanners.presence import presence_features

@@ -22,7 +22,7 @@ from . import _positional as P
 from .atbash import ATBASH_ALPHABET
 
 KEY = "ordinal_position"
-NAME = "Ordinal-Position (man_full)"
+NAME = "Ordinal-Position (Mātṛkārṇanighaṇṭu)"
 HAS_SCANNER = True
 encode = None
 
