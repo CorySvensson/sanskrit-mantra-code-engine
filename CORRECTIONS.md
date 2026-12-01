@@ -4,7 +4,7 @@ Errors found after release are listed here, with what was changed. Reports are w
 
 ## How the code tables were checked (v0.1.1, 2026-12-01)
 
-Every row of every code table (1-100) was read against the source the table names: the verse or prose list, the
+Every row of every code table (1-100; the family keys 101-103 likewise before v0.2.0) was read against the source the table names: the verse or prose list, the
 commentary's own gloss ("X is Y-kāra"), or worship formulas that state each letter ("kaṃ ... namaḥ"). Each row is now
 one of: confirmed; corrected (letter, or name restored to the source's reading); kept with confidence 0.5 or 0.6
 because the source does not settle it (for example a list with fewer names than letters, or a reading the e-text

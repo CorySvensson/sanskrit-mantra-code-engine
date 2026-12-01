@@ -1,6 +1,6 @@
 # sanskrit-mantra-code-engine
 
-Version 0.1.1 (2026-12-01; corrects the code tables of 0.1.0, see [CORRECTIONS.md](CORRECTIONS.md), which also lists the tables not yet checked row by row). Python package: `sanskrit_mantra_codes` (`pip install .`).
+Version 0.2.0 (2026-11-30): adds three family keys and an optional "X-ānta" decoder channel; benchmarks unchanged from 0.1.1. Version 0.1.1 corrected the code tables of 0.1.0, see [CORRECTIONS.md](CORRECTIONS.md), which also lists the tables not yet checked row by row. Python package: `sanskrit_mantra_codes` (`pip install .`).
 
 A Python library of the letter codes and concealment methods described in Sanskrit mantra literature, with
 decoders benchmarked on stated-plaintext gold sets and a composer that writes metrical verse carrying a payload.
@@ -11,6 +11,10 @@ What is in it:
   the Tantrābhidhāna, Śāradātilaka, Śrīvidyārṇava, Devīrahasya, Mātṛkārṇanighaṇṭu, Uddhārakośa, Prāṇatoṣiṇī and
   others; element and number tables; a reversed-alphabet table; herb and mineral codes; bīja compounds. Each table names its source
   text, its e-text and that e-text's licence.
+- **Family keys (v0.2).** Three tables that read code words differently from the common key, kept out of the pooled
+  decoder and used only when asked for (`decoder.KEY_FAMILY = "pancaratra"` or `"vidyapitha_sakta"`): the letter names
+  of the Jayākhya Saṃhitā 6.32-57 and its copy in the Lakṣmītantra 25 (Pāñcarātra), and the ṭīkā on the 290-syllable
+  mālāmantra of the Jayadrathayāmala (312 entries in all). Each row was read against its verse before release.
 - **The methods.** All 37 registered methods as executable encode / decode pairs: mantroddhāra code words,
   saṃpuṭa (enclosing a mantra between seed syllables), vidarbha and grathana (interleaving), viparīta (reversal),
   vyatyasta (positional swap), rodhana (enclosure), utkīlana (un-sealing), yoga / pallava (prefix and suffix),
@@ -130,6 +134,12 @@ tables (and any table copied from the same book) are removed before its items ar
   equivalence class (phonetic equivalence, varga-element) have a rank-1 rate that varies between processes;
   support, the P1 criterion, does not.
 - **17 of the 37 methods have no stated-plaintext exemplar yet** (P1 prints the list).
+- **Family keys are not yet shown to help their own texts.** Pooling them into the common key lowered P3 (set A top-5
+  0.607 to 0.589, set B rank-1 0.699 to 0.685, measured before the 0.1.1 corrections), so they ship separately; a holdout
+  of Pāñcarātra recipes decoded with the Pāñcarātra key alone is still to be run.
+- **The "X-ānta" channel is off by default** (`decoder.ANTA = True` to use it). It reads "X-ānta" as the letter after X
+  (Padoux 1978: 72 n. 3; Kavaleuskaya 2020: 69, 72). On the Jayadrathayāmala ṭīkā holdout it moves rank-1 from 0 of 7
+  to 1 of 7 seeds and leaves P3 unchanged: too few items to switch it on.
 
 ## Data
 
