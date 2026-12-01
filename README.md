@@ -157,8 +157,10 @@ Tests that need Monier-Williams, vidyut or the Digital Corpus of Sanskrit are sk
   family as the Pāñcarātra family key; whether to move them is still to be measured.
 - **Family keys do not yet help their own texts.** Mixed into the common pool they lowered the scores (top five 0.607 to
   0.589 and code-word first place 0.699 to 0.685, measured before the 0.1.1 corrections), so they are kept apart. Used
-  alone, on six Lakṣmītantra seed descriptions whose seed the 1959 editor states (a test fixed in advance, 2026-12-01),
-  the Pāñcarātra key found the seed in the top five once, the same as the common pool (`test_engine_decoder.py::test_family_key_on_its_own_text`): with only its own 179 terms the
+  alone, on six Lakṣmītantra seed descriptions whose seed the 1959 editor's gloss states (every such single seed;
+  whole mantras left out), the Pāñcarātra key put the right seed first in none and in the top five in one, against one
+  and one for the common pool, and on four of the six it found no code word at all
+  (`test_engine_decoder.py::test_family_key_on_its_own_text`): with only its own 179 terms the
   reader cannot divide printed compounds such as paramātmānamādāya. A mode that takes the family's values where it has
   them and the common vocabulary elsewhere is planned for 0.3.
 - **The "X-anta" reading is off by default** (`decoder.ANTA = True` to use it). It reads "X-anta" as the letter after
