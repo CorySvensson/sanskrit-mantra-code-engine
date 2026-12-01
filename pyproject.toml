@@ -7,13 +7,12 @@ name = "sanskrit-mantra-codes"
 version = "0.2.1"
 description = "Letter codes and concealment methods of Sanskrit mantra literature: executable methods, benchmarked decoders and a metrical verse composer"
 readme = "README.md"
-license = { text = "Apache-2.0" }
+license = { text = "Apache-2.0 for the code; the bundled data files keep their own licences, several non-commercial (see src/sanskrit_mantra_codes/data/LICENSES.md)" }
 requires-python = ">=3.10"
 authors = [{ name = "Cory Svensson", email = "C.J.Svensson@proton.me" }]
 dependencies = []
 classifiers = [
     "Programming Language :: Python :: 3",
-    "License :: OSI Approved :: Apache Software License",
     "Topic :: Text Processing :: Linguistic",
     "Natural Language :: Sanskrit",
 ]
@@ -34,7 +33,7 @@ smc-suitability = "sanskrit_mantra_codes.suitability:main"
 where = ["src"]
 
 [tool.setuptools.package-data]
-sanskrit_mantra_codes = ["data/*.csv", "data/*.md", "data/gold/*.json", "data/nulls/*.csv", "data/unverified/*.csv", "data/*.sqlite"]
+sanskrit_mantra_codes = ["data/*.csv", "data/*.md", "data/gold/*.json", "data/nulls/*.csv", "data/*.sqlite"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

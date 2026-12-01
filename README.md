@@ -39,8 +39,8 @@ Version 0.2.1 (2026-11-30). Python package `sanskrit_mantra_codes`. Changes are 
 - **A verse composer.** Writes anuṣṭubh (śloka) verses that scan and are joined by correct sandhi, with a hidden
   text carried as code words, as an acrostic, as kaṭapayādi digits, as a bhūtasaṃkhyā number, or at agreed
   positions. The hidden text is read back from the printed verse.
-- **Corpus scanners.** One module per method that searches e-texts for its pattern and compares the count with
-  shuffled text (see METHODS.md).
+- **Corpus scanners.** For 32 of the 37 methods, a module that searches e-texts for its pattern; most compare the
+  count with a null (the same count on text in which the pattern has been broken). See METHODS.md.
 
 The library implements the methods and measures them. It makes no claim that any particular text carries a hidden
 message; a scanner hit is a place to read, counted only against shuffled text.
@@ -172,9 +172,10 @@ Tests that need Monier-Williams, vidyut or the Digital Corpus of Sanskrit are sk
 `src/sanskrit_mantra_codes/data/` holds the dataset as CSV files (the source of truth), the frozen gold sets
 and nulls, and `mantra_codes.sqlite`, an SQLite copy built by `tools/csv_to_sqlite.py`. `data/LICENSES.md`
 gives the source and terms of every file. The inline keys (letter-code tables found inside
-individual texts) ship only where each entry was checked by hand against the verses it cites: fifteen tables, from
+individual texts) ship only where they were read against the verses they cite (`checked_against` records how: in full or on sampled
+verses, with any open rows): fifteen tables, from
 the Jayākhya Saṃhitā (6.32-57), the Kubjikāmata (4.41-49, 17.94-109, 18.55, 21, 23.140, 23.152, 24.4-20, 24.70-78, 25.222-231),
-the Svacchandatantra (1.32-36), the Prakāśa Saṃhitā (1.1.86-91), Puruṣottamadeva's Ekākṣarakośa (complete, 38 verses), the Rasasaṃketakalikā (4.78, 4.80, 5.5, 5.40: numbers written as words) and the Saṅgītaratnākara (1.3.6). `inline_keys.csv` names the verses (`checked_against`); in the mappings,
+the Svacchandatantra (1.32-36), the Prakāśa Saṃhitā (1.1.86-91), Puruṣottamadeva's Ekākṣarakośa (complete, 38 verses), the Rasasaṃketakalikā (4.78, 4.80, 5.5, 5.40: numbers written as words) and the Saṅgītaratnākara (1.3.6). In the mappings,
 `verified` = 1 when the verse states the pairing, 0 when it follows from the stated order or the e-text is unclear (the row's note says which). Other tables found
 during extraction are held back until they are re-transcribed from their verses. No benchmark number depends on
 them. Several tables are extracted from e-texts released for
@@ -218,4 +219,6 @@ Contact: C.J.Svensson@proton.me. Citation: see CITATION.cff; DOI (all versions):
 
 ## Licence
 
-Code: Apache License 2.0 (LICENSE, NOTICE). Data: per file, see `src/sanskrit_mantra_codes/data/LICENSES.md`.
+Code: Apache License 2.0 (LICENSE, NOTICE). Data: per file, see `src/sanskrit_mantra_codes/data/LICENSES.md`; much of
+it is for non-commercial use only (CC BY-NC 4.0 and CC BY-NC-SA 4.0), so the package as distributed is not free for
+commercial use.

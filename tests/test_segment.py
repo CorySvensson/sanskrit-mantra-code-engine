@@ -1,7 +1,7 @@
 """Segmenter for unspaced e-texts.
 
 The lexicon here is built from the GRETIL snippets in snippets.py plus a few synthetic words.
-No Muktabodha text is used (the project's real lexicon is not shipped).
+No Muktabodha text is used (a full lexicon is not part of the package).
 """
 from sanskrit_mantra_codes import segment as SEG
 from sanskrit_mantra_codes.scanners import sites

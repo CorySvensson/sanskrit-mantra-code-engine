@@ -3,8 +3,7 @@
 Per method: a positive control (a planted synthetic instance is found and decoded), a negative
 or shuffled control (the null does not produce it, or the planted count beats the null), and
 edge cases (unspaced input, empty input, generic-sense look-alikes). Background text is the
-GRETIL Agni Purāṇa 342 snippet. Tables used here are SYNTHETIC test tables, not the project's
-codebooks (those are data and are not shipped).
+GRETIL Agni Purāṇa 342 snippet. Tables used here are SYNTHETIC test tables, not the shipped code tables.
 """
 import random
 

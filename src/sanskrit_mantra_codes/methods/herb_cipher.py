@@ -4,8 +4,8 @@ Definition: Prapañcasāra 3.53 (as cited and expanded in the Śrīvidyārṇava
 each of the 51 letters a .. kṣa, in order ("ādīnām iti kathitā varṇānāṃ kramavaśād athauṣadhayaḥ").
 A list of plants in sequence can then carry a letter string.
 
-The kośa (plant -> letter) is DATA and is not shipped: the expanded 51-name list is in a
-Muktabodha e-text. Pass it as `table` (plant name -> letter, e.g. {"candana": "a", ...}).
+The kośa (plant -> letter) ships as table 87 of data/cipher_entries.csv (51 names, from a Muktabodha e-text,
+CC BY-NC 4.0). Pass it as `table` (plant name -> letter, e.g. {"candana": "a", ...}).
 
 D2 scanner, built on methods/_table.py:
   * clusters of >= 4 distinct kośa plants with gaps <= 40 characters;

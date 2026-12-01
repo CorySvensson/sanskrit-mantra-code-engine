@@ -1,7 +1,7 @@
-"""Code-word table scanners (herb_cipher, bija_compound, mithuna), release scanner.
+"""Code-word table scanners (herb_cipher, bija_compound, mithuna).
 
-The table (code-word -> letter or bīja) is DATA and is not shipped with this package; the caller
-passes it in. Method:
+The table (code-word -> letter or bīja) is passed in by the caller; the shipped tables are in data/cipher_entries.csv
+(see METHODS.md). Method:
   1. Find every table code-word (character level; in spaced texts a code-word must start a
      token). Inflected forms match because a final a / ā is dropped from stems of 5+ letters.
   2. A cluster is a run of hits with gaps of at most `gap` characters holding at least `k`

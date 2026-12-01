@@ -5,7 +5,8 @@ not single letters. Registry source: the Devīrahasya Uddhārakośa compiled by 
 15+ tantras, which marks such names as anṛta / kṛtrima ("artificial"). Printed bīja lexicons of
 the same kind: the Bījābhidhāna and Bīja-nighaṇṭu (Tantrābhidhāna, Avalon).
 
-The code-name table is DATA and is not shipped (its sources are Muktabodha e-texts). Pass it as
+The code-name tables ship as tables 83 and 85 of data/cipher_entries.csv (from Muktabodha e-texts, CC BY-NC 4.0).
+Pass one as
 `table` (code-name -> bīja). The decode pipeline does the per-word lookup; this module adds the
 corpus scanner, built on methods/_table.py:
   * clusters of >= 3 distinct code-names with gaps <= 40 characters, decoded to a bīja string;

@@ -65,4 +65,4 @@ def test_methods_md_lists_all_34_and_d2():
             rows[m.group(1)] = (m.group(2).strip().lower(), m.group(3).strip().lower())
     assert set(rows) == REGISTERED
     for key in NEW_SCANNERS:
-        assert "release scanner" in rows[key][1], f"{key} must be listed with its release scanner"
+        assert "(new)" in rows[key][1], f"{key} must be listed with its new scanner"
