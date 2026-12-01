@@ -27,7 +27,7 @@ Version 0.2.1 (2026-11-30). Python package `sanskrit_mantra_codes`. Changes are 
   Prāṇatoṣiṇī and others; element and number tables; a reversed-alphabet table; herb and mineral codes; bīja
   compounds.
 - **Family keys.** Three tables that read code words differently from the common key, kept apart and used only when
-  asked for: the letter names of the Jayākhya Saṃhitā 6.32-57 and its copy in Lakṣmītantra 25 (Pāñcarātra), and
+  asked for (`decoder.KEY_FAMILY = "pancaratra"` or `"vidyapitha_sakta"`): the letter names of the Jayākhya Saṃhitā 6.32-57 and its copy in Lakṣmītantra 25 (Pāñcarātra), and
   the ṭīkā on the 290-syllable mālāmantra of the Jayadrathayāmala (312 entries in all).
 - **The methods.** All 37 methods as encode / decode pairs: mantroddhāra code words; saṃpuṭa (enclosing a mantra
   between seed syllables); vidarbha and grathana (interleaving); viparīta (reversal); vyatyasta (swapping positions);
@@ -117,7 +117,7 @@ are read, so the reader cannot simply look the answer up.
 | Metre: the śloka rule on the first 600 verses of the Viṣṇu Purāṇa (573 of śloka shape) | 571 recognised (0.997) | syllable weights shuffled within each verse: 0.002 | `test_engine_grammar.py::test_p4_meter` |
 | Sandhi, whole sentences: 1,000 epic sentences re-joined from the separated words of the Digital Corpus of Sanskrit | 0.752 exact | words simply run together: 0.037 | `::test_p4_sandhi_sentences` (needs DCS) |
 | Sandhi, single junctions: 11,266 word junctions in 2,000 epic sentences | 0.994 (junctions where the sound changes: 0.993, n = 5,200) | no sandhi applied: 0.538 | `::test_p4_sandhi_junctions` (needs DCS) |
-| Composer, code words: 20 random hidden texts of 3-6 letters | 18 composed, 18 scan, 18 read back exactly with the key | without the key: 0.58 of the letters, 9 of 18 verses exactly | `::test_p5_cover_verse` |
+| Composer, code words: 20 random hidden texts of 3-6 letters | 18 composed, 18 scan; every composed verse reads back exactly with the key (the composer returns only verses that do) | without the key: 0.58 of the letters, 9 of 18 verses exactly | `::test_p5_cover_verse` |
 | Composer, acrostic: 30 four-syllable hidden texts | 30 composed, 30 scan, 30 read back from the printed verse | 33 of 48 letters can begin a word in the vocabulary | `::test_p5_acrostic` |
 | Composer, kaṭapayādi number: 30 numbers of 3-10 digits | 28 composed, 28 scan, 28 read back exactly | read from the unjoined words: 25 (sandhi moved 12 of 179 digits) | `::test_p5_katapayadi` |
 | Composer, bhūtasaṃkhyā number: 30 numbers from 10 to 9999 | 28 composed, 28 scan, 27 read back exactly with the key | runs of number words occur in 0.005 of 600 real verses; the keyed reader fires on none | `::test_p5_number` (slow: `SMC_SLOW=1`) |
@@ -158,7 +158,7 @@ Tests that need Monier-Williams, vidyut or the Digital Corpus of Sanskrit are sk
 - **Family keys are not yet shown to help their own texts.** Mixed into the common pool they lowered the scores (top
   five 0.607 to 0.589 and code-word first place 0.699 to 0.685, measured before the 0.1.1 corrections), so they are
   kept apart; a test on Pāñcarātra passages read with the Pāñcarātra key alone is still to be run.
-- **The "X-ānta" reading is off by default** (`decoder.ANTA = True` to use it). It reads "X-ānta" as the letter after
+- **The "X-anta" reading is off by default** (`decoder.ANTA = True` to use it). It reads "X-anta" as the letter after
   X (Padoux 1978: 72 n. 3, on Netra Tantra 2.21 with Kṣemarāja; Kovalevskaya 2020: 69, 72). On the Jayadrathayāmala ṭīkā it moves the first-place count
   from 0 of 7 seeds to 1 of 7, too few items to switch it on.
 

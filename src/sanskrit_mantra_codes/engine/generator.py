@@ -7,7 +7,7 @@ Sense is not attempted (the engine guarantees form and payload, not poetry).
 Check (bench/p5_cover.py): the verse scans as a śloka AND the blind pooled decoder recovers the payload in order.
 Needs vidyut (syllable weights).
 """
-import functools, random
+import functools, random, re
 from . import grammar as G, keys as K, phon as P
 
 FILLERS = ["ca", "tu", "hi", "eva", "api", "tathā", "punaḥ", "sadā", "param", "devi", "śive", "atha", "iti", "vai", "sma",
@@ -142,7 +142,8 @@ def keyed_decode_surface(lines, tid=82):
     return out
 
 def pausa_variants(t):
-    """a printed word-end back to its dictionary (pausa) form: o -> aḥ, r/s/ś/ṣ -> ḥ, d -> t, g -> k, ḍ -> ṭ, b -> p, ṃ -> m, y/v -> i/u."""
+    """a printed word-end back to its dictionary (pausa) form: o -> aḥ, r/s/ś/ṣ -> ḥ, d -> t, g -> k, ḍ -> ṭ, b -> p (voicing, 8.2.39),
+    ṃ -> m, y/v -> i/u."""
     out = [t]
     if t.endswith("o"): out.append(t[:-1] + "aḥ")
     if t[-1:] in ("r", "s", "ś", "ṣ"): out.append(t[:-1] + "ḥ")
@@ -153,7 +154,7 @@ def pausa_variants(t):
     if t.endswith(("ī", "ū")): out += [t[:-1] + "i", t[:-1] + "u"]   # i/u + i/u fused long (6.1.101): left word keeps its short vowel
     if t.endswith("ī"): out.append(t[:-1] + "iḥ")      # -iḥ before r: visarga dropped, vowel lengthened (8.3.14, 6.3.111)
     if t.endswith("ū"): out.append(t[:-1] + "uḥ")
-    if t[-1:] in ("j", "c", "l", "n", "ḍ"): out.append(t[:-1] + "t")   # final t assimilated to the next sound (8.4.40, 8.4.60, 8.4.45, 8.4.41)
+    if t[-1:] in ("j", "c", "l", "n", "ḍ", "ṭ"): out.append(t[:-1] + "t")   # final t assimilated to the next sound (8.4.40, 8.4.60, 8.4.45, 8.4.41)
     return out
 
 def split_known(tok, vocab, depth=6):
@@ -174,7 +175,7 @@ def keyed_decode_unsandhi(lines, tid=82):
     for f in FILLERS: vocab[f] = {"·"}
     out = []
     import itertools
-    for tok in " ".join(lines).replace(" '", " a").replace("'", "").split():
+    for tok in re.sub(r"\s*'", " a", " ".join(lines)).split():
         segs = list(itertools.islice(split_known(tok, vocab), 60))
         if not segs: continue
         # fewest pieces first; then the reading with the most particles (a particle is never a code-word in this key)

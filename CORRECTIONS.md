@@ -16,9 +16,9 @@ Errors found after release are listed here, with what was changed. Reports are w
   (table 8). A Sanskrit word cannot end in h after a vowel, so these are ḥ; corrected.
 - **The composer now checks its own output:** a code-word verse is returned only if the keyed reader recovers the
   hidden text from the printed verse; otherwise it tries again (up to five times) or returns nothing.
-- **New figures:** 18 composed, 18 scan, 18 read back exactly with the key; without the key, 0.58 of the letters and
-  9 of 18 verses exactly (0.1.1-0.2.0 reported 0.38 and 5). All other benchmark figures are unchanged.
-- **Citations for the "X-ānta" reading** now have full references in the README: Padoux 1978 (BEFEO 65), p. 72 n. 3, and
+- **New figures:** 18 composed, 18 scan, and all 18 read back exactly with the key (now guaranteed, see above); without the key, 0.58 of the letters and
+  9 of 18 verses exactly (the 0.1.1-0.2.0 README said 0.38 and 5; that code in fact gave 0.44 and 6). All other benchmark figures are unchanged.
+- **Citations for the "X-anta" reading** now have full references in the README: Padoux 1978 (BEFEO 65), p. 72 n. 3, and
   Kovalevskaya 2020 (Etnografia 2020 no. 4), pp. 69 and 72; both checked against the articles.
 
 ## How the code tables were checked (v0.1.1, 2026-11-30)

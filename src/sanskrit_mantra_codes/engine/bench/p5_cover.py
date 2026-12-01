@@ -2,7 +2,7 @@
 """Benchmark P5 (code-word cover verse): composed cover verses must (1) scan as ślokas (rule validated in P4 on the Viṣṇu Purāṇa),
 (2) decode exactly with the key (the tradition table), and (3) be recovered BLIND by the pooled decoder
 (every tradition table, the key not given): reported per letter and per verse."""
-import os, random, sys, time
+import os, random, re, sys, time
 from .. import generator as Gen, grammar as G, decoder as D, keys as K, phon as P
 def blind(lines):
     """no key: vocabulary = every tradition's code-words (pooled) + particles; undo sandhi; plurality letter per code-word."""
@@ -10,7 +10,7 @@ def blind(lines):
     for f, d in D.index().items(): vocab[f] = d
     for f in Gen.FILLERS: vocab[f] = None
     out = []
-    for tok in " ".join(lines).replace(" '", " a").replace("'", "").split():
+    for tok in re.sub(r"\s*'", " a", " ".join(lines)).split():
         import itertools
         segs = list(itertools.islice(Gen.split_known(tok, vocab), 60))
         if not segs: continue
