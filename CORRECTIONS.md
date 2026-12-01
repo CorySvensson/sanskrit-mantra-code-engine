@@ -18,6 +18,8 @@ Errors found after release are listed here, with what was changed. Reports are w
   hidden text from the printed verse; otherwise it tries again (up to five times) or returns nothing.
 - **New figures:** 18 composed, 18 scan, and all 18 read back exactly with the key (now guaranteed, see above); without the key, 0.58 of the letters and
   9 of 18 verses exactly (the 0.1.1-0.2.0 README said 0.38 and 5; that code in fact gave 0.44 and 6). All other benchmark figures are unchanged.
+- **The family-key test owed since 0.2.0 was run** (fixed in advance, six Lakṣmītantra items): no gain over the common pool;
+  the reason and the planned remedy are in the README ("Limits and failed tests").
 - **Citations for the "X-anta" reading** now have full references in the README: Padoux 1978 (BEFEO 65), p. 72 n. 3, and
   Kovalevskaya 2020 (Etnografia 2020 no. 4), pp. 69 and 72; both checked against the articles.
 
