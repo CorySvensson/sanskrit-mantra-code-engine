@@ -18,6 +18,14 @@ Errors found after release are listed here, with what was changed. Reports are w
   hidden text from the printed verse; otherwise it tries again (up to five times) or returns nothing.
 - **New figures:** 18 composed, 18 scan, and all 18 read back exactly with the key (now guaranteed, see above); without the key, 0.58 of the letters and
   9 of 18 verses exactly (the 0.1.1-0.2.0 README said 0.38 and 5; that code in fact gave 0.44 and 6). All other benchmark figures are unchanged.
+- **The SQLite copy lost trailing zeros in verse numbers** (0.1.0-0.2.0): `inline_keys` stored verse_start / verse_end as
+  numbers, so 10.120 read as 10.12, 24.20 as 24.2, 23.140 as 23.14 (twice) and 24.70 as 24.7. The CSV files were right.
+  A column is now stored as a number only if every value reads back exactly as written, and a test checks every value.
+- **METHODS.md and data/LICENSES.md corrected after an independent review**: the code tables do ship (METHODS said
+  they did not); the engine's encode / decode for bhūtalipi and the three physical methods is described, with the
+  Śrīvidyārṇava 3.3-3.6 as the source of the bhūtalipi grouping and order; licence rows added for the SQLite copy and
+  the checksums; sources described exactly for the name lexicons, paroksa_names, the Ekākṣarakośa key and gold set A;
+  the package metadata no longer presents the bundled non-commercial data as Apache-2.0.
 - **The family-key test owed since 0.2.0 was run** (six Lakṣmītantra items): no gain over the common pool;
   the reason and the planned remedy are in the README ("Limits and failed tests").
 - **Citations for the "X-anta" reading** now have full references in the README: Padoux 1978 (BEFEO 65), p. 72 n. 3, and
