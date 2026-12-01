@@ -30,7 +30,7 @@ NAMES = False  # seed-name lexicon (data/name_lexicon.csv): '<name>-bīja' -> b�
 NAME_EXCLUDE_FILES = frozenset()   # set per item by the evaluator: a book's own files never support its own items
 FORMULA = False  # derivation-formula rows of the inline keys as code-books (keys.formula_codebooks)
 INLINE = False  # inline-key code-books in the key store (set by callers / evaluators)
-ANTA = False  # "X-ānta" = the letter after X (Kovalevskaya 2020: 69, 72); off by default
+ANTA = False  # "X-ānta" = the letter after X (Padoux 1978: 72 n. 3; Kovalevskaya 2020: 69, 72); off by default
 BRIDGE = False  # MW synonym bridge: +0.02 top5 / -0.02 top1 on set A = noise; needs a cleaned gloss dictionary first
 STOP = {"idaṃ", "idam", "etat", "etad", "tat", "tad", "tadeva", "eva", "hi", "ca", "tu", "api", "vā", "iti", "ityapi", "atha", "tataḥ",
         "tena", "tasmāt", "tasmāttena", "tenaiva", "yathā", "sarvadā", "devi", "deva", "śive", "pārvati", "maheśvari", "parameśvari",

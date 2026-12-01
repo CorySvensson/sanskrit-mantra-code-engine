@@ -18,8 +18,8 @@ Errors found after release are listed here, with what was changed. Reports are w
   hidden text from the printed verse; otherwise it tries again (up to five times) or returns nothing.
 - **New figures:** 18 composed, 18 scan, 18 read back exactly with the key; without the key, 0.58 of the letters and
   9 of 18 verses exactly (0.1.1-0.2.0 reported 0.38 and 5). All other benchmark figures are unchanged.
-- **A citation removed:** the "X-ānta" note cited "Padoux 1978: 72 n. 3", which we had not read; it now cites only
-  Kovalevskaya 2020, pp. 69 and 72, checked against the article.
+- **Citations for the "X-ānta" reading** now have full references in the README: Padoux 1978 (BEFEO 65), p. 72 n. 3, and
+  Kovalevskaya 2020 (Etnografia 2020 no. 4), pp. 69 and 72; both checked against the articles.
 
 ## How the code tables were checked (v0.1.1, 2026-11-30)
 

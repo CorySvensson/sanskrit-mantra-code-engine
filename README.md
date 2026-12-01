@@ -159,7 +159,7 @@ Tests that need Monier-Williams, vidyut or the Digital Corpus of Sanskrit are sk
   five 0.607 to 0.589 and code-word first place 0.699 to 0.685, measured before the 0.1.1 corrections), so they are
   kept apart; a test on Pāñcarātra passages read with the Pāñcarātra key alone is still to be run.
 - **The "X-ānta" reading is off by default** (`decoder.ANTA = True` to use it). It reads "X-ānta" as the letter after
-  X (Kovalevskaya 2020: 69, 72). On the Jayadrathayāmala ṭīkā it moves the first-place count
+  X (Padoux 1978: 72 n. 3, on Netra Tantra 2.21 with Kṣemarāja; Kovalevskaya 2020: 69, 72). On the Jayadrathayāmala ṭīkā it moves the first-place count
   from 0 of 7 seeds to 1 of 7, too few items to switch it on.
 
 ## Data
@@ -190,7 +190,9 @@ licence (Apache-2.0) does not cover them.
   CC BY 4.0) for the epic vocabulary and the sandhi benchmarks; the editors of the printed editions those
   e-texts reproduce. The Kubjikāmata keys are read from GRETIL's e-text; the Saṅgītaratnākara key from Wikisource.
 - Scholarship on mantroddhāra: A. Padoux, *Tantric Mantras* (Routledge 2011), pp. 13-14, on the conventional letter
-  names and the teacher's role in reading them; Padoux, *Tāntrikābhidhānakośa* I (2000), s.v. uddhāra.
+  names and the teacher's role in reading them; Padoux, *Tāntrikābhidhānakośa* I (2000), s.v. uddhāra; Padoux, "Contributions à
+  l'étude du mantraśāstra I: la sélection des mantra (mantroddhāra)", *Bulletin de l'École française d'Extrême-Orient* 65
+  (1978), pp. 65-85 ("X-anta" for the letter after X: p. 72 n. 3).
 - A. Kovalevskaya (Kavaleuskaya), "Extraction of Mantras", *Etnografia* 2020 no. 4 (10), pp. 59-79: the code-word and
   letter-grid methods, and "X-anta" for the letter after X (pp. 69, 72).
 - Related Sanskrit computing work: SanskritShala (IIT Kharagpur), Samsaadhanii (University of Hyderabad),
