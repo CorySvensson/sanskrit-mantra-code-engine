@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 title: "sanskrit-mantra-code-engine: letter codes and concealment methods of Sanskrit mantra literature"
 version: 0.2.0
+doi: 10.5281/zenodo.24704292
 license: Apache-2.0
 authors:
   - family-names: Svensson

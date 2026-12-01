@@ -1,5 +1,7 @@
 # sanskrit-mantra-code-engine
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24704292.svg)](https://doi.org/10.5281/zenodo.24704292)
+
 Version 0.2.0 (2026-11-30): adds three family keys and an optional "X-ānta" decoder channel; benchmarks unchanged from 0.1.1. Version 0.1.1 corrected the code tables of 0.1.0, see [CORRECTIONS.md](CORRECTIONS.md), which also lists the tables not yet checked row by row. Python package: `sanskrit_mantra_codes` (`pip install .`).
 
 A Python library of the letter codes and concealment methods described in Sanskrit mantra literature, with
@@ -184,7 +186,7 @@ licence (Apache-2.0) does not cover them.
 ## Author
 
 Cory Svensson. ORCID [0009-0007-1628-6065](https://orcid.org/0009-0007-1628-6065).
-Contact: C.J.Svensson@proton.me. Citation: see CITATION.cff.
+Contact: C.J.Svensson@proton.me. Citation: see CITATION.cff; DOI for all versions [10.5281/zenodo.24704292](https://doi.org/10.5281/zenodo.24704292) (v0.2.0: 10.5281/zenodo.24704293).
 
 ## Licence
 
