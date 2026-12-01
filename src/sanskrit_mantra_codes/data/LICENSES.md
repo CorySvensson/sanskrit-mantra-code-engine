@@ -29,6 +29,7 @@ Abbreviations:
 | gold/engine_holdout_v2.json | letter-name blocks | Prāṇatoṣiṇī Sargakāṇḍa (Muktabodha M00070) | short quotations for benchmarking; CC BY-NC 4.0 |
 | gold/engine_holdout_v3.json | coded verses with the editor's bracketed decode | Merutantra, Venkateshwar edition (Muktabodha M00195) | short quotations for benchmarking; CC BY-NC 4.0 |
 | gold/engine_holdout_v5.json | coded verses with the editor's parenthesised decode | Phetkāriṇītantra (Muktabodha M00190) | short quotations for benchmarking; CC BY-NC 4.0 |
+| gold/engine_holdout_lt_family.json | coded seed verses with the seed stated in the 1959 editor's gloss (fixed before the first run, 2026-12-01) | Lakṣmītantra, Adyar edition 1959 (Muktabodha M00206) | short quotations for benchmarking; CC BY-NC 4.0 |
 | nulls/prose_units.csv | 400 verse units used as a false-positive null | GRETIL Upaniṣad e-texts | CC BY-NC-SA 4.0 |
 | nulls/visnupurana_600.csv | the first 600 verses, used for the metre benchmark and as a null | GRETIL, Viṣṇu Purāṇa critical text | CC BY-NC-SA 4.0 |
 | dcs_epic_vocab_4000.csv | the 4,000 commonest un-sandhied word forms of the first 20,000 Mahābhārata and Rāmāyaṇa sentences (1-5 syllables) | DCS | CC BY 4.0 (attribution: Oliver Hellwig, Digital Corpus of Sanskrit) |

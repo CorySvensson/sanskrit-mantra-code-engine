@@ -1,0 +1,45 @@
+[
+ {
+  "id": "LT24.13",
+  "lines": "M00206 L5398-5399",
+  "gloss": "L5408",
+  "input": "visṛṣṭiṃ pūrvamādāya sūryamante niyojayet saṃnikarṣe pare jāte tadomityuditaṃ mahaḥ",
+  "answer": "oṃ",
+  "note": "the verse itself names om (tadomityuditam)"
+ },
+ {
+  "id": "LT25.36-37",
+  "lines": "M00206 L5777-5778",
+  "gloss": "L5795",
+  "input": "paramātmānamādāya yojayet kālavahninā trailokyaiśvaryadopetamāyāmasminniyojayet",
+  "answer": "hrīṃ"
+ },
+ {
+  "id": "LT26.14",
+  "lines": "M00206 L5888",
+  "gloss": "L5902",
+  "input": "trailokyaiśvaryadopetamaiśvaryaṃ varṇamuddharet",
+  "answer": "aiṃ"
+ },
+ {
+  "id": "LT26.38-39",
+  "lines": "M00206 L5980-5983",
+  "gloss": "L6002",
+  "input": "parāṃ prakṛtimādāya bhāskaraṃ tatra yojayet mardanena samāyojya yojayet kālavahninā bhūṣayenmāyayā piṇḍamante vyāpinamānayet",
+  "answer": "kṣmrīṃ"
+ },
+ {
+  "id": "LT32.3-4",
+  "lines": "M00206 L7364-7366",
+  "gloss": "L7399-7401",
+  "input": "sthūle tu yā parāvasthā paramātmāśrayā tu sā aśeṣabhuvanādhāraviṣṇuvyāpisamāśrayā",
+  "answer": "hrīṃ"
+ },
+ {
+  "id": "LT44.7",
+  "lines": "M00206 L11872",
+  "gloss": "L11908",
+  "input": "sūryānalasthitā viṣṇupiṇḍavyomeśaśekharā",
+  "answer": "hrīṃ"
+ }
+]

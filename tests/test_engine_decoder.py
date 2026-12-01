@@ -46,3 +46,24 @@ def test_seed_sequence_holdouts():
     assert (r3(r["v3_final"]["recall"]), r3(r["v3_final"]["precision"]), r["v3_final"]["coded"]) == (0.302, 0.613, 189)
     assert (r3(r["v5"]["recall"]), r3(r["v5"]["precision"]), r["v5"]["coded"]) == (0.286, 0.635, 140)   # v0.1.1 (v0.1.0 precision 0.656)
     assert (r3(r["v3_dev"]["recall"]), r3(r["v3_test"]["recall"])) == (0.434, 0.377)
+
+
+def test_family_key_on_its_own_text():
+    """Fixed before the first run (2026-12-01): six Lakṣmītantra seed descriptions whose seed the 1959 gloss states, read
+    with the common pool and with the Pāñcarātra family key. Result: no gain (README, "Limits and failed tests")."""
+    import json
+    from sanskrit_mantra_codes.engine import data, decoder as D
+    items = json.load(open(data.path("gold", "engine_holdout_lt_family.json"), encoding="utf-8"))
+    def score(fam):
+        old = D.KEY_FAMILY; D.KEY_FAMILY = fam; D.index.cache_clear()
+        try:
+            ranks = []
+            for it in items:
+                seeds = [s for s, _ in D.decode_bija(it["input"])]
+                ranks.append(seeds.index(it["answer"]) + 1 if it["answer"] in seeds else None)
+        finally:
+            D.KEY_FAMILY = old; D.index.cache_clear()
+        return sum(r == 1 for r in ranks), sum(bool(r and r <= 5) for r in ranks)
+    assert len(items) == 6
+    assert score(None) == (1, 1)
+    assert score("pancaratra") == (0, 1)
